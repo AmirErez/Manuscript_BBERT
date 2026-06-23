@@ -1,0 +1,1704 @@
+cds_id	category	organism	gene	product	in_parks	parks_KO	parks_gene	hmm_score
+mito0001	mito	Arabidopsis_thaliana	nad5	NADH dehydrogenase subunit 5	False			
+mito0002	mito	Arabidopsis_thaliana	cox2	cytochrome c oxidase subunit 2	False			
+mito0003	mito	Arabidopsis_thaliana	ccmB	cytochrome c biogenesis B	False			
+mito0004	mito	Arabidopsis_thaliana	rps3	ribosomal protein S3	False			
+mito0005	mito	Arabidopsis_thaliana	rpl16	ribosomal protein L16	True	K02878	rplP_bact	196.7
+mito0006	mito	Arabidopsis_thaliana	nad9	NADH dehydrogenase subunit 9	False			
+mito0007	mito	Arabidopsis_thaliana	atp6	ATPase subunit 6	False			
+mito0008	mito	Arabidopsis_thaliana	nad1	NADH dehydrogenase subunit 1	False			
+mito0009	mito	Arabidopsis_thaliana	atp1	ATPase subunit 1	False			
+mito0010	mito	Arabidopsis_thaliana	rps7	ribosomal protein S7	True	K02992	rpsG_bact	189.1
+mito0011	mito	Arabidopsis_thaliana	nad2	NADH dehydrogenase subunit 2	False			
+mito0012	mito	Arabidopsis_thaliana	cox1	cytochrome c oxidase subunit 1	False			
+mito0013	mito	Arabidopsis_thaliana	rps4	ribosomal protein S4	False			
+mito0014	mito	Arabidopsis_thaliana	nad6	NADH dehydrogenase subunit 6	False			
+mito0015	mito	Arabidopsis_thaliana	cob	apocytochrome b	False			
+mito0016	mito	Arabidopsis_thaliana	rpl5	ribosomal protein L5	False			
+mito0017	mito	Arabidopsis_thaliana	ccmFC	cytochrome c biogenesis FC	False			
+mito0018	mito	Arabidopsis_thaliana	nad4	NADH dehydrogenase subunit 4	False			
+mito0019	mito	Arabidopsis_thaliana	mttB	transport membrane protein	False			
+mito0020	mito	Arabidopsis_thaliana	rpl2	ribosomal protein L2	False			
+mito0021	mito	Arabidopsis_thaliana	matR	maturase	False			
+mito0022	mito	Arabidopsis_thaliana	nad7	NADH dehydrogenase subunit 7	False			
+mito0023	mito	Arabidopsis_thaliana	atp8	ATPase subunit 8	False			
+mito0024	mito	Arabidopsis_thaliana	atp6	ATPase subunit 6	False			
+mito0025	mito	Arabidopsis_thaliana	atp9	ATPase subunit 9	False			
+mito0026	mito	Arabidopsis_thaliana	nad3	NADH dehydrogenase subunit 3	False			
+mito0027	mito	Arabidopsis_thaliana	rps12	ribosomal protein S12	False			
+mito0028	mito	Arabidopsis_thaliana	ccmFN2	cytochrome c biogenesis FN2	False			
+mito0029	mito	Arabidopsis_thaliana	ccmC	cytochrome c biogenesis C	False			
+mito0030	mito	Arabidopsis_thaliana	ccmFN1	cytochrome c biogenesis FN1	False			
+mito0031	mito	Arabidopsis_thaliana	cox3	cytochrome c oxidase subunit 3	False			
+mito0032	mito	Arabidopsis_thaliana	nad4L	NADH dehydrogenase subunit 4L	False			
+mito0033	mito	Arabidopsis_thaliana	atp4	ATPase subunit 4	False			
+mito0034	mito	Chlamydomonas_reinhardtii	cob	cytochrome b	False			
+mito0035	mito	Chlamydomonas_reinhardtii	nad4	NADH dehydrogenase subunit 4	False			
+mito0036	mito	Chlamydomonas_reinhardtii	nad5	NADH dehydrogenase subunit 5	False			
+mito0037	mito	Chlamydomonas_reinhardtii	cox1	cytochrome oxidase subunit 1	False			
+mito0038	mito	Chlamydomonas_reinhardtii	nad2	NADH dehydrogenase subunit 2	False			
+mito0039	mito	Chlamydomonas_reinhardtii	nad6	NADH dehydrogenase subunit 6	False			
+mito0040	mito	Chlamydomonas_reinhardtii	nad1	NADH dehydrogenase subunit 1	False			
+mito0041	mito	Chlamydomonas_reinhardtii	rtl	reverse transcriptase-like protein	False			
+mito0042	mito	Homo_sapiens	ND1	NADH dehydrogenase subunit 1	False			
+mito0043	mito	Homo_sapiens	ND2	NADH dehydrogenase subunit 2	False			
+mito0044	mito	Homo_sapiens	COX1	cytochrome c oxidase subunit I	False			
+mito0045	mito	Homo_sapiens	COX2	cytochrome c oxidase subunit II	False			
+mito0046	mito	Homo_sapiens	ATP8	ATP synthase F0 subunit 8	False			
+mito0047	mito	Homo_sapiens	ATP6	ATP synthase F0 subunit 6	False			
+mito0048	mito	Homo_sapiens	COX3	cytochrome c oxidase subunit III	False			
+mito0049	mito	Homo_sapiens	ND3	NADH dehydrogenase subunit 3	False			
+mito0050	mito	Homo_sapiens	ND4L	NADH dehydrogenase subunit 4L	False			
+mito0051	mito	Homo_sapiens	ND4	NADH dehydrogenase subunit 4	False			
+mito0052	mito	Homo_sapiens	ND5	NADH dehydrogenase subunit 5	False			
+mito0053	mito	Homo_sapiens	ND6	NADH dehydrogenase subunit 6	False			
+mito0054	mito	Homo_sapiens	CYTB	cytochrome b	False			
+mito0055	mito	Reclinomonas_americana	nad8	NADH dehydrogenase subunit 8	False			
+mito0056	mito	Reclinomonas_americana	rpl11	ribosomal protein L11	False			
+mito0057	mito	Reclinomonas_americana	rpl1	ribosomal protein L1	True	K02863	rplA_bact	125.1
+mito0058	mito	Reclinomonas_americana	rpl10	ribosomal protein L10	True	K02864	Ribosomal_L10	62.4
+mito0059	mito	Reclinomonas_americana	rpoB	RNA polymerase subunit beta	True	K03043	rpoB	843.8
+mito0060	mito	Reclinomonas_americana	rpoC	RNA polymerase subunit beta'	True	K03046	rpoC_TIGR	1062.4
+mito0061	mito	Reclinomonas_americana	rps12	ribosomal protein S12	False			
+mito0062	mito	Reclinomonas_americana	rps7	ribosomal protein S7	True	K02992	rpsG_bact	215.6
+mito0063	mito	Reclinomonas_americana	nad11	NADH dehydrogenase subunit 11	False			
+mito0064	mito	Reclinomonas_americana	nad1	NADH dehydrogenase subunit 1	False			
+mito0065	mito	Reclinomonas_americana	cox11	component involved in Haem biosynthesis	False			
+mito0066	mito	Reclinomonas_americana	cox3	cytochrome c oxidase subunit 3	False			
+mito0067	mito	Reclinomonas_americana	tufA	elongation factor Tu	False			
+mito0068	mito	Reclinomonas_americana	rps10	ribosomal protein S10	False			
+mito0069	mito	Reclinomonas_americana	rpl2	ribosomal protein L2	True	K02886	rplB_bact	370.9
+mito0070	mito	Reclinomonas_americana	rps19	ribosomal protein S19	False			
+mito0071	mito	Reclinomonas_americana	rps3	ribosomal protein S3	False			
+mito0072	mito	Reclinomonas_americana	rpl16	ribosomal protein L16	True	K02878	rplP_bact	190.8
+mito0073	mito	Reclinomonas_americana	rpl14	ribosomal protein L14	False			
+mito0074	mito	Reclinomonas_americana	rpl5	ribosomal protein L5	False			
+mito0075	mito	Reclinomonas_americana	rps14	ribosomal protein S14	False			
+mito0076	mito	Reclinomonas_americana	rps8	ribosomal protein S8	True	K02994	Ribosomal_S8	82.6
+mito0077	mito	Reclinomonas_americana	rpl6	ribosomal protein L6	False			
+mito0078	mito	Reclinomonas_americana	rpl18	ribosomal protein L18	False			
+mito0079	mito	Reclinomonas_americana	secY	SecY-type transporter protein	False			
+mito0080	mito	Reclinomonas_americana	rps13	ribosomal protein S13	False			
+mito0081	mito	Reclinomonas_americana	rps11	ribosomal protein S11	True	K02948	uS11_bact	173.0
+mito0082	mito	Reclinomonas_americana	rpoA	RNA polymerase subunit alpha	True	K03040	rpoA	133.3
+mito0083	mito	Reclinomonas_americana	rps1	ribosomal protein S1	False			
+mito0084	mito	Reclinomonas_americana	atp8	ATP synthase F0 subunit 8	False			
+mito0085	mito	Reclinomonas_americana	rps4	ribosomal protein S4	False			
+mito0086	mito	Reclinomonas_americana	rpl19	ribosomal protein L19	False			
+mito0087	mito	Reclinomonas_americana	atp9	ATP synthase F0 subunit 9	False			
+mito0088	mito	Reclinomonas_americana	tatC	Sec-independent protein translocase component TatC	False			
+mito0089	mito	Reclinomonas_americana	atp3	ATP synthase F1 subunit gamma	False			
+mito0090	mito	Reclinomonas_americana	atp1	ATP synthase F1 subunit alpha	False			
+mito0091	mito	Reclinomonas_americana	nad6	NADH dehydrogenase subunit 6	False			
+mito0092	mito	Reclinomonas_americana	nad7	NADH dehydrogenase subunit 7	False			
+mito0093	mito	Reclinomonas_americana	nad9	NADH dehydrogenase subunit 9	False			
+mito0094	mito	Reclinomonas_americana	nad10	NADH dehydrogenase subunit 10	False			
+mito0095	mito	Reclinomonas_americana	nad3	NADH dehydrogenase subunit 3	False			
+mito0096	mito	Reclinomonas_americana	rpl20	ribosomal protein L20	True	K02887	rplT_bact	167.1
+mito0097	mito	Reclinomonas_americana	rpl27	ribosomal protein L27	False			
+mito0098	mito	Reclinomonas_americana	rpl34	ribosomal protein L34	False			
+mito0099	mito	Reclinomonas_americana	ccmF	heme lyase	False			
+mito0100	mito	Reclinomonas_americana	ccmC	ABC transporter subunit C	False			
+mito0101	mito	Reclinomonas_americana	ccmB	ABC transporter channel subunit	False			
+mito0102	mito	Reclinomonas_americana	ccmA	ABC transporter ATP-binding subunit	False			
+mito0103	mito	Reclinomonas_americana	rpl32	ribosomal protein L32	False			
+mito0104	mito	Reclinomonas_americana	rpoD	transcription initiation factor sigma	False			
+mito0105	mito	Reclinomonas_americana	orf717	Orf717	False			
+mito0106	mito	Reclinomonas_americana	sdh3	succinate:ubiquinone oxidoreductase subunit 3	False			
+mito0107	mito	Reclinomonas_americana	sdh4	succinate:ubiquinone oxidoreductase subunit 4	False			
+mito0108	mito	Reclinomonas_americana	sdh2	succinate:ubiquinone oxidoreductase subunit 2	False			
+mito0109	mito	Reclinomonas_americana	nad4L	NADH dehydrogenase subunit 4L	False			
+mito0110	mito	Reclinomonas_americana	nad5	NADH dehydrogenase subunit 5	False			
+mito0111	mito	Reclinomonas_americana	nad4	NADH dehydrogenase subunit 4	False			
+mito0112	mito	Reclinomonas_americana	nad2	NADH dehydrogenase subunit 2	False			
+mito0113	mito	Reclinomonas_americana	rps2	ribosomal protein S2	False			
+mito0114	mito	Reclinomonas_americana	atp6	ATP synthase F0 subunit 6	False			
+mito0115	mito	Reclinomonas_americana	atp4	ATP synthase subunit b	False			
+mito0116	mito	Reclinomonas_americana	cob	apocytochrome b	False			
+mito0117	mito	Reclinomonas_americana	tatA	SecY-independent protein translocase component TatA	False			
+mito0118	mito	Reclinomonas_americana	cox1	cytochrome c oxidase subunit 1	False			
+mito0119	mito	Reclinomonas_americana	cox2	cytochrome c oxidase subunit 2	False			
+mito0120	mito	Reclinomonas_americana	orf169	Orf169	False			
+mito0121	mito	Reclinomonas_americana	rpl31	ribosomal protein L31	False			
+mito0122	mito	Saccharomyces_cerevisiae	COX1	cytochrome c oxidase subunit 1	False			
+mito0123	mito	Saccharomyces_cerevisiae	AI5_ALPHA	intron-encoded DNA endonuclease aI5 alpha	False			
+mito0124	mito	Saccharomyces_cerevisiae	AI4	intron-encoded DNA endonuclease aI4	False			
+mito0125	mito	Saccharomyces_cerevisiae	AI3	intron-encoded DNA endonuclease aI3	False			
+mito0126	mito	Saccharomyces_cerevisiae	AI2	intron-encoded reverse transcriptase aI2	False			
+mito0127	mito	Saccharomyces_cerevisiae	AI1	intron-encoded reverse transcriptase aI1	False			
+mito0128	mito	Saccharomyces_cerevisiae	AI5_BETA	intron-encoded DNA endonuclease aI5 beta	False			
+mito0129	mito	Saccharomyces_cerevisiae	ATP8	F1F0 ATP synthase subunit 8	False			
+mito0130	mito	Saccharomyces_cerevisiae	ATP6	F1F0 ATP synthase subunit a	False			
+mito0131	mito	Saccharomyces_cerevisiae	COB	cytochrome b	False			
+mito0132	mito	Saccharomyces_cerevisiae	BI4	intron-encoded RNA maturase bI4	False			
+mito0133	mito	Saccharomyces_cerevisiae	BI3	cytochrome b mRNA maturase bI3	False			
+mito0134	mito	Saccharomyces_cerevisiae	BI2	cytochrome b mRNA maturase bI2	False			
+mito0135	mito	Saccharomyces_cerevisiae	OLI1	F0 ATP synthase subunit c	False			
+mito0136	mito	Saccharomyces_cerevisiae	VAR1	mitochondrial 37S ribosomal protein VAR1	False			
+mito0137	mito	Saccharomyces_cerevisiae	SCEI	intron-encoded endonuclease I-SceI	False			
+mito0138	mito	Saccharomyces_cerevisiae	COX2	cytochrome c oxidase subunit 2	False			
+mito0139	mito	Saccharomyces_cerevisiae	Q0255	maturase-like protein	False			
+mito0140	mito	Saccharomyces_cerevisiae	COX3	cytochrome c oxidase subunit 3	False			
+chlo0001	chloroplast	Arabidopsis_thaliana	rps12	ribosomal protein S12	False			
+chlo0002	chloroplast	Arabidopsis_thaliana	psbA	photosystem II protein D1	False			
+chlo0003	chloroplast	Arabidopsis_thaliana	matK	maturase K	False			
+chlo0004	chloroplast	Arabidopsis_thaliana	rps16	ribosomal protein S16	False			
+chlo0005	chloroplast	Arabidopsis_thaliana	psbK	photosystem II protein K	False			
+chlo0006	chloroplast	Arabidopsis_thaliana	psbI	photosystem II protein I	False			
+chlo0007	chloroplast	Arabidopsis_thaliana	atpA	ATP synthase CF1 alpha subunit	False			
+chlo0008	chloroplast	Arabidopsis_thaliana	atpF	ATP synthase CF0 B subunit	False			
+chlo0009	chloroplast	Arabidopsis_thaliana	atpH	ATP synthase CF0 C subunit	False			
+chlo0010	chloroplast	Arabidopsis_thaliana	atpI	ATP synthase CF0 A subunit	False			
+chlo0011	chloroplast	Arabidopsis_thaliana	rps2	ribosomal protein S2	False			
+chlo0012	chloroplast	Arabidopsis_thaliana	rpoC2	RNA polymerase beta'' subunit	True	K03046	rpoC_TIGR	591.3
+chlo0013	chloroplast	Arabidopsis_thaliana	rpoC1	RNA polymerase beta' subunit	True	K03046	rpoC_TIGR	882.3
+chlo0014	chloroplast	Arabidopsis_thaliana	rpoB	RNA polymerase beta subunit	True	K03043	rpoB	1400.8
+chlo0015	chloroplast	Arabidopsis_thaliana	petN	cytochrome b6/f complex subunit VIII	False			
+chlo0016	chloroplast	Arabidopsis_thaliana	psbM	photosystem II protein M	False			
+chlo0017	chloroplast	Arabidopsis_thaliana	psbD	photosystem II protein D2	False			
+chlo0018	chloroplast	Arabidopsis_thaliana	psbC	photosystem II 44 kDa protein	False			
+chlo0019	chloroplast	Arabidopsis_thaliana	psbZ	photosystem II protein Z	False			
+chlo0020	chloroplast	Arabidopsis_thaliana	rps14	ribosomal protein S14	False			
+chlo0021	chloroplast	Arabidopsis_thaliana	psaB	photosystem I P700 chlorophyll a apoprotein A2	False			
+chlo0022	chloroplast	Arabidopsis_thaliana	psaA	photosystem I P700 chlorophyll a apoprotein A1	False			
+chlo0023	chloroplast	Arabidopsis_thaliana	ycf3	photosystem I assembly protein Ycf3	False			
+chlo0024	chloroplast	Arabidopsis_thaliana	rps4	ribosomal protein S4	False			
+chlo0025	chloroplast	Arabidopsis_thaliana	ndhJ	NADH dehydrogenase subunit J	False			
+chlo0026	chloroplast	Arabidopsis_thaliana	ndhK	NADH dehydrogenase subunit K	False			
+chlo0027	chloroplast	Arabidopsis_thaliana	ndhC	NADH dehydrogenase subunit 3	False			
+chlo0028	chloroplast	Arabidopsis_thaliana	atpE	ATP synthase CF1 epsilon subunit	False			
+chlo0029	chloroplast	Arabidopsis_thaliana	atpB	ATP synthase CF1 beta subunit	True	K02112	atpD	925.1
+chlo0030	chloroplast	Arabidopsis_thaliana	rbcL	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	False			
+chlo0031	chloroplast	Arabidopsis_thaliana	accD	acetyl-CoA carboxylase beta subunit	False			
+chlo0032	chloroplast	Arabidopsis_thaliana	psaI	photosystem I subunit VIII	False			
+chlo0033	chloroplast	Arabidopsis_thaliana	ycf4	photosystem I assembly protein Ycf4	False			
+chlo0034	chloroplast	Arabidopsis_thaliana	cemA	envelope membrane protein	False			
+chlo0035	chloroplast	Arabidopsis_thaliana	petA	cytochrome f	False			
+chlo0036	chloroplast	Arabidopsis_thaliana	psbJ	photosystem II protein J	False			
+chlo0037	chloroplast	Arabidopsis_thaliana	psbL	photosystem II protein L	False			
+chlo0038	chloroplast	Arabidopsis_thaliana	psbF	photosystem II protein VI	False			
+chlo0039	chloroplast	Arabidopsis_thaliana	psbE	photosystem II protein V	False			
+chlo0040	chloroplast	Arabidopsis_thaliana	petL	cytochrome b6/f complex subunit VI	False			
+chlo0041	chloroplast	Arabidopsis_thaliana	petG	cytochrome b6/f complex subunit V	False			
+chlo0042	chloroplast	Arabidopsis_thaliana	psaJ	photosystem I subunit IX	False			
+chlo0043	chloroplast	Arabidopsis_thaliana	rpl33	ribosomal protein L33	False			
+chlo0044	chloroplast	Arabidopsis_thaliana	rps18	ribosomal protein S18	False			
+chlo0045	chloroplast	Arabidopsis_thaliana	rpl20	ribosomal protein L20	True	K02887	rplT_bact	115.3
+chlo0046	chloroplast	Arabidopsis_thaliana	rps12	ribosomal protein S12	False			
+chlo0047	chloroplast	Arabidopsis_thaliana	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+chlo0048	chloroplast	Arabidopsis_thaliana	psbB	photosystem II 47 kDa protein	False			
+chlo0049	chloroplast	Arabidopsis_thaliana	psbT	photosystem II protein T	False			
+chlo0050	chloroplast	Arabidopsis_thaliana	psbN	photosystem II protein N	False			
+chlo0051	chloroplast	Arabidopsis_thaliana	psbH	photosystem II protein H	False			
+chlo0052	chloroplast	Arabidopsis_thaliana	petB	cytochrome b6	False			
+chlo0053	chloroplast	Arabidopsis_thaliana	petD	cytochrome b6/f complex subunit IV	False			
+chlo0054	chloroplast	Arabidopsis_thaliana	rpoA	RNA polymerase alpha subunit	True	K03040	rpoA	325.2
+chlo0055	chloroplast	Arabidopsis_thaliana	rps11	ribosomal protein S11	True	K02948	uS11_bact	192.8
+chlo0056	chloroplast	Arabidopsis_thaliana	rpl36	ribosomal protein L36	False			
+chlo0057	chloroplast	Arabidopsis_thaliana	rps8	ribosomal protein S8	True	K02994	Ribosomal_S8	143.2
+chlo0058	chloroplast	Arabidopsis_thaliana	rpl14	ribosomal protein L14	False			
+chlo0059	chloroplast	Arabidopsis_thaliana	rpl16	ribosomal protein L16	True	K02878	rplP_bact	238.5
+chlo0060	chloroplast	Arabidopsis_thaliana	rps3	ribosomal protein S3	False			
+chlo0061	chloroplast	Arabidopsis_thaliana	rpl22	ribosomal protein L22	True	K02890	rplV_bact	162.5
+chlo0062	chloroplast	Arabidopsis_thaliana	rps19	ribosomal protein S19	False			
+chlo0063	chloroplast	Arabidopsis_thaliana	rpl2	ribosomal protein L2	True	K02886	rplB_bact	439.7
+chlo0064	chloroplast	Arabidopsis_thaliana	rpl23	ribosomal protein L23	False			
+chlo0065	chloroplast	Arabidopsis_thaliana	ycf2	Ycf2	False			
+chlo0066	chloroplast	Arabidopsis_thaliana	ndhB	NADH dehydrogenase subunit 2	False			
+chlo0067	chloroplast	Arabidopsis_thaliana	rps7	ribosomal protein S7	True	K02992	rpsG_bact	210.3
+chlo0068	chloroplast	Arabidopsis_thaliana	ycf1	hypothetical protein	False			
+chlo0069	chloroplast	Arabidopsis_thaliana	ndhF	NADH dehydrogenase subunit 5	False			
+chlo0070	chloroplast	Arabidopsis_thaliana	rpl32	ribosomal protein L32	False			
+chlo0071	chloroplast	Arabidopsis_thaliana	ccsA	cytochrome c biogenesis protein	False			
+chlo0072	chloroplast	Arabidopsis_thaliana	ndhD	NADH dehydrogenase subunit 4	False			
+chlo0073	chloroplast	Arabidopsis_thaliana	psaC	photosystem I subunit VII	False			
+chlo0074	chloroplast	Arabidopsis_thaliana	ndhE	NADH dehydrogenase subunit 4L	False			
+chlo0075	chloroplast	Arabidopsis_thaliana	ndhG	NADH dehydrogenase subunit 6	False			
+chlo0076	chloroplast	Arabidopsis_thaliana	ndhI	NADH dehydrogenase subunit I	False			
+chlo0077	chloroplast	Arabidopsis_thaliana	ndhA	NADH dehydrogenase subunit 1	False			
+chlo0078	chloroplast	Arabidopsis_thaliana	ndhH	NADH dehydrogenase subunit 7	False			
+chlo0079	chloroplast	Arabidopsis_thaliana	rps15	ribosomal protein S15	False			
+chlo0080	chloroplast	Arabidopsis_thaliana	ycf1	Ycf1	False			
+chlo0081	chloroplast	Arabidopsis_thaliana	rps7	ribosomal protein S7	True	K02992	rpsG_bact	210.3
+chlo0082	chloroplast	Arabidopsis_thaliana	ndhB	NADH dehydrogenase subunit 2	False			
+chlo0083	chloroplast	Arabidopsis_thaliana	ycf2	Ycf2	False			
+chlo0084	chloroplast	Arabidopsis_thaliana	rpl23	ribosomal protein L23	False			
+chlo0085	chloroplast	Arabidopsis_thaliana	rpl2	ribosomal protein L2	True	K02886	rplB_bact	439.7
+chlo0086	chloroplast	Chlamydomonas_reinhardtii	petA	cytochrome f	False			
+chlo0087	chloroplast	Chlamydomonas_reinhardtii	petD	cytochrome b6/f complex subunit IV	False			
+chlo0088	chloroplast	Chlamydomonas_reinhardtii	chlB	photochlorophyllide reductase subunit B	False			
+chlo0089	chloroplast	Chlamydomonas_reinhardtii	psbK	photosystem II protein K	False			
+chlo0090	chloroplast	Chlamydomonas_reinhardtii	tufA	elongation factor Tu	False			
+chlo0091	chloroplast	Chlamydomonas_reinhardtii	rpl20	ribosomal protein L20	True	K02887	rplT_bact	158.2
+chlo0092	chloroplast	Chlamydomonas_reinhardtii	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+chlo0093	chloroplast	Chlamydomonas_reinhardtii	petB	cytochrome b6	False			
+chlo0094	chloroplast	Chlamydomonas_reinhardtii	chlL	photochlorophyllide reductase subunit L	False			
+chlo0095	chloroplast	Chlamydomonas_reinhardtii	rpl36	ribosomal protein L36	False			
+chlo0096	chloroplast	Chlamydomonas_reinhardtii	rpl23	ribosomal protein L23	False			
+chlo0097	chloroplast	Chlamydomonas_reinhardtii	rpl2	ribosomal protein L2	True	K02886	rplB_bact	400.8
+chlo0098	chloroplast	Chlamydomonas_reinhardtii	rps19	ribosomal protein S19	False			
+chlo0099	chloroplast	Chlamydomonas_reinhardtii	rpl16	ribosomal protein L16	True	K02878	rplP_bact	220.7
+chlo0100	chloroplast	Chlamydomonas_reinhardtii	rpl14	ribosomal protein L14	False			
+chlo0101	chloroplast	Chlamydomonas_reinhardtii	rpl5	ribosomal protein L5	False			
+chlo0102	chloroplast	Chlamydomonas_reinhardtii	rps8	ribosomal protein S8	True	K02994	Ribosomal_S8	158.9
+chlo0103	chloroplast	Chlamydomonas_reinhardtii	psaA	photosystem I P700 chlorophyll a apoprotein A1	False			
+chlo0104	chloroplast	Chlamydomonas_reinhardtii	rps4	ribosomal protein S4	False			
+chlo0105	chloroplast	Chlamydomonas_reinhardtii	psbA	photosystem II protein D1	False			
+chlo0106	chloroplast	Chlamydomonas_reinhardtii	ycf12	hypothetical protein	False			
+chlo0107	chloroplast	Chlamydomonas_reinhardtii	atpE	ATP synthase CF1 epsilon subunit	False			
+chlo0108	chloroplast	Chlamydomonas_reinhardtii	rps7	ribosomal protein S7	True	K02992	rpsG_bact	156.6
+chlo0109	chloroplast	Chlamydomonas_reinhardtii	rps14	ribosomal protein S14	False			
+chlo0110	chloroplast	Chlamydomonas_reinhardtii	psbM	photosystem II protein M	False			
+chlo0111	chloroplast	Chlamydomonas_reinhardtii	psbZ	photosystem II protein Z	False			
+chlo0112	chloroplast	Chlamydomonas_reinhardtii	ccsA	cytochrome c biogenesis protein	False			
+chlo0113	chloroplast	Chlamydomonas_reinhardtii	psbH	photosystem II protein H	False			
+chlo0114	chloroplast	Chlamydomonas_reinhardtii	psbN	photosystem II protein N	False			
+chlo0115	chloroplast	Chlamydomonas_reinhardtii	psbT	photosystem II protein T	False			
+chlo0116	chloroplast	Chlamydomonas_reinhardtii	psbB	photosystem II 47 kDa protein	False			
+chlo0117	chloroplast	Chlamydomonas_reinhardtii	rpoA	RNA polymerase alpha subunit	True	K03040	rpoA	202.2
+chlo0118	chloroplast	Chlamydomonas_reinhardtii	rps2	ribosomal protein S2	False			
+chlo0119	chloroplast	Chlamydomonas_reinhardtii	rps2	ribosomal protein S2	False			
+chlo0120	chloroplast	Chlamydomonas_reinhardtii	rps18	ribosomal protein S18	False			
+chlo0121	chloroplast	Chlamydomonas_reinhardtii	ycf3	photosystem I assembly protein Ycf3	False			
+chlo0122	chloroplast	Chlamydomonas_reinhardtii	ycf4	photosystem I assembly protein Ycf4	False			
+chlo0123	chloroplast	Chlamydomonas_reinhardtii	rps9	ribosomal protein S9	True	K02996	Ribosomal_S9	148.5
+chlo0124	chloroplast	Chlamydomonas_reinhardtii	psbE	photosystem II protein V	False			
+chlo0125	chloroplast	Chlamydomonas_reinhardtii	rpoB-2	RNA polymerase beta subunit II	True	K03043	rpoB	731.3
+chlo0126	chloroplast	Chlamydomonas_reinhardtii	rpoB-1	RNA polymerase beta subunit I	True	K03043	rpoB	664.4
+chlo0127	chloroplast	Chlamydomonas_reinhardtii	psbF	photosystem II protein VI	False			
+chlo0128	chloroplast	Chlamydomonas_reinhardtii	psbL	photosystem II protein L	False			
+chlo0129	chloroplast	Chlamydomonas_reinhardtii	petG	cytochrome b6/f complex subunit V	False			
+chlo0130	chloroplast	Chlamydomonas_reinhardtii	rps3	ribosomal protein S3	False			
+chlo0131	chloroplast	Chlamydomonas_reinhardtii	rpoC2	RNA polymerase beta' subunit	True	K03046	rpoC_TIGR	590.1
+chlo0132	chloroplast	Chlamydomonas_reinhardtii	psaB	photosystem I P700 chlorophyll a apoprotein A2	False			
+chlo0133	chloroplast	Chlamydomonas_reinhardtii	rbcL	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	False			
+chlo0134	chloroplast	Chlamydomonas_reinhardtii	atpA	ATP synthase CF1 alpha subunit	False			
+chlo0135	chloroplast	Chlamydomonas_reinhardtii	psbI	photosystem II protein I	False			
+chlo0136	chloroplast	Chlamydomonas_reinhardtii	cemA	envelope membrane protein	False			
+chlo0137	chloroplast	Chlamydomonas_reinhardtii	atpH	ATP synthase CF0 C subunit	False			
+chlo0138	chloroplast	Chlamydomonas_reinhardtii	atpF	ATP synthase CF0 B subunit	False			
+chlo0139	chloroplast	Chlamydomonas_reinhardtii	rps11	ribosomal protein S11	True	K02948	uS11_bact	145.1
+chlo0140	chloroplast	Chlamydomonas_reinhardtii	chlN	photochlorophyllide reductase subunit N	False			
+chlo0141	chloroplast	Chlamydomonas_reinhardtii	psbA	photosystem II protein D1	False			
+chlo0142	chloroplast	Chlamydomonas_reinhardtii	atpB	ATP synthase CF1 beta subunit	True	K02112	atpD	892.4
+chlo0143	chloroplast	Chlamydomonas_reinhardtii	ORF1995	hypothetical protein	False			
+chlo0144	chloroplast	Chlamydomonas_reinhardtii	rps12	ribosomal protein S12	False			
+chlo0145	chloroplast	Chlamydomonas_reinhardtii	psaJ	photosystem I subunit IX	False			
+chlo0146	chloroplast	Chlamydomonas_reinhardtii	atpI	ATP synthase CF0 A subunit	False			
+chlo0147	chloroplast	Chlamydomonas_reinhardtii	psbJ	photosystem II reaction center protein J	False			
+chlo0148	chloroplast	Chlamydomonas_reinhardtii	psbD	photosystem II protein D2	False			
+chlo0149	chloroplast	Chlamydomonas_reinhardtii	ORF2971	hypothetical protein	False			
+chlo0150	chloroplast	Chlamydomonas_reinhardtii	psbC	photosystem II 44 kDa protein	False			
+chlo0151	chloroplast	Chlamydomonas_reinhardtii	psaC	photosystem I subunit VII	False			
+chlo0152	chloroplast	Chlamydomonas_reinhardtii	petL	cytochrome b6/f complex subunit VI	False			
+chlo0153	chloroplast	Chlamydomonas_reinhardtii	rpoC1b	chloroplast RNA polymerase beta' chain	True	K03046	rpoC_TIGR	501.2
+chlo0154	chloroplast	Chlamydomonas_reinhardtii	rpoC1a	chloroplast RNA polymerase beta' chain	False			
+chlo0155	chloroplast	Marchantia_paleacea	rps12	ribosomal protein S12	False			
+chlo0156	chloroplast	Marchantia_paleacea	rps7	ribosomal protein S7	True	K02992	rpsG_bact	201.6
+chlo0157	chloroplast	Marchantia_paleacea	ndhB	NADH dehydrogenase subunit 2	False			
+chlo0158	chloroplast	Marchantia_paleacea	psbM	photosystem II protein M	False			
+chlo0159	chloroplast	Marchantia_paleacea	MapoCp005	hypothetical protein	False			
+chlo0160	chloroplast	Marchantia_paleacea	rpoB	RNA polymerase beta subunit	True	K03043	rpoB	1414.0
+chlo0161	chloroplast	Marchantia_paleacea	rpoC1	RNA polymerase beta' subunit	True	K03046	rpoC_TIGR	882.7
+chlo0162	chloroplast	Marchantia_paleacea	rpoC2	RNA polymerase beta'' subunit	True	K03046	rpoC_TIGR	579.3
+chlo0163	chloroplast	Marchantia_paleacea	rps2	ribosomal protein S2	False			
+chlo0164	chloroplast	Marchantia_paleacea	atpI	ATP synthase CF0 A subunit	False			
+chlo0165	chloroplast	Marchantia_paleacea	atpH	ATP synthase CF0 C subunit	False			
+chlo0166	chloroplast	Marchantia_paleacea	atpF	ATP synthase CF0 B subunit	False			
+chlo0167	chloroplast	Marchantia_paleacea	atpA	ATP synthase CF1 alpha subunit	False			
+chlo0168	chloroplast	Marchantia_paleacea	ycf12	Ycf12	False			
+chlo0169	chloroplast	Marchantia_paleacea	MapoCp015	hypothetical protein	False			
+chlo0170	chloroplast	Marchantia_paleacea	MapoCp016	photosystem I protein M	False			
+chlo0171	chloroplast	Marchantia_paleacea	psbI	photosystem II protein I	False			
+chlo0172	chloroplast	Marchantia_paleacea	psbK	photosystem II protein K	False			
+chlo0173	chloroplast	Marchantia_paleacea	chlB	photochlorophyllide reductase subunit B	False			
+chlo0174	chloroplast	Marchantia_paleacea	MapoCp020	hypothetical protein	False			
+chlo0175	chloroplast	Marchantia_paleacea	MapoCp021	maturase	False			
+chlo0176	chloroplast	Marchantia_paleacea	psbA	photosystem II protein D1	False			
+chlo0177	chloroplast	Marchantia_paleacea	MapoCp023	hypothetical protein	False			
+chlo0178	chloroplast	Marchantia_paleacea	mbpX	sulfate ABC transporter protein	False			
+chlo0179	chloroplast	Marchantia_paleacea	psbD	photosystem II protein D2	False			
+chlo0180	chloroplast	Marchantia_paleacea	psbC	photosystem II 44 kDa protein	False			
+chlo0181	chloroplast	Marchantia_paleacea	psbZ	photosystem II protein Z	False			
+chlo0182	chloroplast	Marchantia_paleacea	rps14	ribosomal protein S14	False			
+chlo0183	chloroplast	Marchantia_paleacea	psaB	photosystem I P700 chlorophyll a apoprotein A2	False			
+chlo0184	chloroplast	Marchantia_paleacea	psaA	photosystem I P700 chlorophyll a apoprotein A1	False			
+chlo0185	chloroplast	Marchantia_paleacea	rps4	ribosomal protein S4	False			
+chlo0186	chloroplast	Marchantia_paleacea	ndhJ	NADH dehydrogenase subunit J	False			
+chlo0187	chloroplast	Marchantia_paleacea	ndhK	NADH dehydrogenase subunit K	False			
+chlo0188	chloroplast	Marchantia_paleacea	ndhC	NADH dehydrogenase subunit 3	False			
+chlo0189	chloroplast	Marchantia_paleacea	atpE	ATP synthase CF1 epsilon subunit	False			
+chlo0190	chloroplast	Marchantia_paleacea	atpB	ATP synthase CF1 beta subunit	True	K02112	atpD	912.3
+chlo0191	chloroplast	Marchantia_paleacea	rbcL	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	False			
+chlo0192	chloroplast	Marchantia_paleacea	accD	acetyl-CoA carboxylase beta subunit	False			
+chlo0193	chloroplast	Marchantia_paleacea	psaI	photosystem I subunit VIII	False			
+chlo0194	chloroplast	Marchantia_paleacea	ycf4	photosystem I assembly protein Ycf4	False			
+chlo0195	chloroplast	Marchantia_paleacea	cemA	envelope membrane protein	False			
+chlo0196	chloroplast	Marchantia_paleacea	petA	cytochrome f	False			
+chlo0197	chloroplast	Marchantia_paleacea	psbJ	photosystem II protein J	False			
+chlo0198	chloroplast	Marchantia_paleacea	psbL	photosystem II protein L	False			
+chlo0199	chloroplast	Marchantia_paleacea	psbF	photosystem II protein VI	False			
+chlo0200	chloroplast	Marchantia_paleacea	psbE	photosystem II protein V	False			
+chlo0201	chloroplast	Marchantia_paleacea	MapoCp047	hypothetical protein	False			
+chlo0202	chloroplast	Marchantia_paleacea	MapoCp048	hypothetical protein	False			
+chlo0203	chloroplast	Marchantia_paleacea	petG	cytochrome b6/f complex subunit V	False			
+chlo0204	chloroplast	Marchantia_paleacea	psaJ	photosystem I subunit IX	False			
+chlo0205	chloroplast	Marchantia_paleacea	rpl33	ribosomal protein L33	False			
+chlo0206	chloroplast	Marchantia_paleacea	rps18	ribosomal protein S18	False			
+chlo0207	chloroplast	Marchantia_paleacea	rpl20	ribosomal protein L20	True	K02887	rplT_bact	145.1
+chlo0208	chloroplast	Marchantia_paleacea	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+chlo0209	chloroplast	Marchantia_paleacea	psbB	photosystem II 47 kDa protein	False			
+chlo0210	chloroplast	Marchantia_paleacea	psbT	photosystem II protein T	False			
+chlo0211	chloroplast	Marchantia_paleacea	psbN	photosystem II protein N	False			
+chlo0212	chloroplast	Marchantia_paleacea	MapoCp058	hypothetical protein	False			
+chlo0213	chloroplast	Marchantia_paleacea	psbH	photosystem II protein H	False			
+chlo0214	chloroplast	Marchantia_paleacea	petB	cytochrome b6	False			
+chlo0215	chloroplast	Marchantia_paleacea	petD	cytochrome b6/f complex subunit IV	False			
+chlo0216	chloroplast	Marchantia_paleacea	rpoA	RNA polymerase alpha subunit	True	K03040	rpoA	317.8
+chlo0217	chloroplast	Marchantia_paleacea	rps11	ribosomal protein S11	True	K02948	uS11_bact	191.6
+chlo0218	chloroplast	Marchantia_paleacea	rpl36	ribosomal protein L36	False			
+chlo0219	chloroplast	Marchantia_paleacea	infA	translation initiation factor 1	False			
+chlo0220	chloroplast	Marchantia_paleacea	rps8	ribosomal protein S8	True	K02994	Ribosomal_S8	162.7
+chlo0221	chloroplast	Marchantia_paleacea	rpl14	ribosomal protein L14	False			
+chlo0222	chloroplast	Marchantia_paleacea	rpl16	ribosomal protein L16	True	K02878	rplP_bact	225.0
+chlo0223	chloroplast	Marchantia_paleacea	rps3	ribosomal protein S3	False			
+chlo0224	chloroplast	Marchantia_paleacea	rpl22	ribosomal protein L22	True	K02890	rplV_bact	169.3
+chlo0225	chloroplast	Marchantia_paleacea	rps19	ribosomal protein S19	False			
+chlo0226	chloroplast	Marchantia_paleacea	rpl2	ribosomal protein L2	True	K02886	rplB_bact	407.1
+chlo0227	chloroplast	Marchantia_paleacea	rpl23	ribosomal protein L23	False			
+chlo0228	chloroplast	Marchantia_paleacea	ndhF	NADH dehydrogenase subunit 5	False			
+chlo0229	chloroplast	Marchantia_paleacea	rpl21	ribosomal protein L21	True	K02888	L21	66.6
+chlo0230	chloroplast	Marchantia_paleacea	rpl32	ribosomal protein L32	False			
+chlo0231	chloroplast	Marchantia_paleacea	cysT	sulfate transport protein	False			
+chlo0232	chloroplast	Marchantia_paleacea	ccsA	cytochrome c biogenesis protein	False			
+chlo0233	chloroplast	Marchantia_paleacea	ndhD	NADH dehydrogenase subunit 4	False			
+chlo0234	chloroplast	Marchantia_paleacea	psaC	photosystem I subunit VII	False			
+chlo0235	chloroplast	Marchantia_paleacea	ndhE	NADH dehydrogenase subunit 4L	False			
+chlo0236	chloroplast	Marchantia_paleacea	ndhG	NADH dehydrogenase subunit 6	False			
+chlo0237	chloroplast	Marchantia_paleacea	ndhI	NADH dehydrogenase subunit I	False			
+chlo0238	chloroplast	Marchantia_paleacea	ndhA	NADH dehydrogenase subunit 1	False			
+chlo0239	chloroplast	Marchantia_paleacea	ndhH	NADH dehydrogenase subunit 7	False			
+chlo0240	chloroplast	Marchantia_paleacea	rps15	ribosomal protein S15	False			
+chlo0241	chloroplast	Marchantia_paleacea	MapoCp087	hypothetical protein	False			
+chlo0242	chloroplast	Marchantia_paleacea	MapoCp088	hypothetical protein	False			
+chlo0243	chloroplast	Marchantia_paleacea	chlL	photochlorophyllide reductase subunit L	False			
+chlo0244	chloroplast	Oryza_sativa	rps12	ribosomal protein S12	False			
+chlo0245	chloroplast	Oryza_sativa	psbA	photosystem II protein D1	False			
+chlo0246	chloroplast	Oryza_sativa	matK	maturase K	False			
+chlo0247	chloroplast	Oryza_sativa	rps16	ribosomal protein S16	False			
+chlo0248	chloroplast	Oryza_sativa	psbK	photosystem II protein K	False			
+chlo0249	chloroplast	Oryza_sativa	psbI	photosystem II protein I	False			
+chlo0250	chloroplast	Oryza_sativa	OrsajCp007	hypothetical protein	False			
+chlo0251	chloroplast	Oryza_sativa	psbD	photosystem II protein D2	False			
+chlo0252	chloroplast	Oryza_sativa	psbC	photosystem II 44 kDa protein	False			
+chlo0253	chloroplast	Oryza_sativa	psbZ	photosystem II protein Z	False			
+chlo0254	chloroplast	Oryza_sativa	OrsajCp011	hypothetical protein	False			
+chlo0255	chloroplast	Oryza_sativa	OrsajCp012	hypothetical protein	False			
+chlo0256	chloroplast	Oryza_sativa	psbM	photosystem II protein M	False			
+chlo0257	chloroplast	Oryza_sativa	petN	cytochrome b6/f complex subunit VIII	False			
+chlo0258	chloroplast	Oryza_sativa	rpoB	RNA polymerase beta subunit	True	K03043	rpoB	1338.9
+chlo0259	chloroplast	Oryza_sativa	rpoC1	RNA polymerase beta' subunit	True	K03046	rpoC_TIGR	831.2
+chlo0260	chloroplast	Oryza_sativa	rpoC2	RNA polymerase beta'' subunit	True	K03046	rpoC_TIGR	575.2
+chlo0261	chloroplast	Oryza_sativa	rps2	ribosomal protein S2	False			
+chlo0262	chloroplast	Oryza_sativa	atpI	ATP synthase CF0 A subunit	False			
+chlo0263	chloroplast	Oryza_sativa	atpH	ATP synthase CF0 C subunit	False			
+chlo0264	chloroplast	Oryza_sativa	atpF	ATP synthase CF0 B subunit	False			
+chlo0265	chloroplast	Oryza_sativa	atpA	ATP synthase CF1 alpha subunit	False			
+chlo0266	chloroplast	Oryza_sativa	rps14	ribosomal protein S14	False			
+chlo0267	chloroplast	Oryza_sativa	psaB	photosystem I P700 chlorophyll a apoprotein A2	False			
+chlo0268	chloroplast	Oryza_sativa	psaA	photosystem I P700 chlorophyll a apoprotein A1	False			
+chlo0269	chloroplast	Oryza_sativa	ycf3	photosystem I assembly protein Ycf3	False			
+chlo0270	chloroplast	Oryza_sativa	rps4	ribosomal protein S4	False			
+chlo0271	chloroplast	Oryza_sativa	ndhJ	NADH dehydrogenase subunit J	False			
+chlo0272	chloroplast	Oryza_sativa	ndhK	NADH dehydrogenase subunit K	False			
+chlo0273	chloroplast	Oryza_sativa	ndhC	NADH dehydrogenase subunit 3	False			
+chlo0274	chloroplast	Oryza_sativa	atpE	ATP synthase CF1 epsilon subunit	False			
+chlo0275	chloroplast	Oryza_sativa	atpB	ATP synthase CF1 beta subunit	True	K02112	atpD	923.9
+chlo0276	chloroplast	Oryza_sativa	rbcL	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	False			
+chlo0277	chloroplast	Oryza_sativa	OrsajCp034	ORF42	False			
+chlo0278	chloroplast	Oryza_sativa	OrsajCp035	hypothetical protein	False			
+chlo0279	chloroplast	Oryza_sativa	OrsajCp036	acetyl-CoA carboxylase beta subunit	False			
+chlo0280	chloroplast	Oryza_sativa	psaI	photosystem I subunit VIII	False			
+chlo0281	chloroplast	Oryza_sativa	ycf4	photosystem I assembly protein Ycf4	False			
+chlo0282	chloroplast	Oryza_sativa	OrsajCp039	hypothetical protein	False			
+chlo0283	chloroplast	Oryza_sativa	cemA	envelope membrane protein	False			
+chlo0284	chloroplast	Oryza_sativa	petA	cytochrome f	False			
+chlo0285	chloroplast	Oryza_sativa	psbJ	photosystem II protein J	False			
+chlo0286	chloroplast	Oryza_sativa	psbL	photosystem II protein L	False			
+chlo0287	chloroplast	Oryza_sativa	psbF	photosystem II protein VI	False			
+chlo0288	chloroplast	Oryza_sativa	psbE	photosystem II protein V	False			
+chlo0289	chloroplast	Oryza_sativa	petL	cytochrome b6/f complex subunit VI	False			
+chlo0290	chloroplast	Oryza_sativa	petG	cytochrome b6/f complex subunit V	False			
+chlo0291	chloroplast	Oryza_sativa	OrsajCp048	photosystem I subunit IX	False			
+chlo0292	chloroplast	Oryza_sativa	rpl33	ribosomal protein L33	False			
+chlo0293	chloroplast	Oryza_sativa	rps18	ribosomal protein S18	False			
+chlo0294	chloroplast	Oryza_sativa	rpl20	ribosomal protein L20	True	K02887	rplT_bact	105.7
+chlo0295	chloroplast	Oryza_sativa	rps12	ribosomal protein S12	False			
+chlo0296	chloroplast	Oryza_sativa	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+chlo0297	chloroplast	Oryza_sativa	psbB	photosystem II 47 kDa protein	False			
+chlo0298	chloroplast	Oryza_sativa	psbT	photosystem II protein T	False			
+chlo0299	chloroplast	Oryza_sativa	psbN	photosystem II protein N	False			
+chlo0300	chloroplast	Oryza_sativa	psbH	photosystem II protein H	False			
+chlo0301	chloroplast	Oryza_sativa	petB	cytochrome b6	False			
+chlo0302	chloroplast	Oryza_sativa	petD	cytochrome b6/f complex subunit IV	False			
+chlo0303	chloroplast	Oryza_sativa	rpoA	RNA polymerase alpha subunit	True	K03040	rpoA	319.5
+chlo0304	chloroplast	Oryza_sativa	rps11	ribosomal protein S11	True	K02948	uS11_bact	170.7
+chlo0305	chloroplast	Oryza_sativa	rpl36	ribosomal protein L36	False			
+chlo0306	chloroplast	Oryza_sativa	infA	translation initiation factor 1	False			
+chlo0307	chloroplast	Oryza_sativa	rps8	ribosomal protein S8	True	K02994	Ribosomal_S8	137.9
+chlo0308	chloroplast	Oryza_sativa	rpl14	ribosomal protein L14	False			
+chlo0309	chloroplast	Oryza_sativa	rpl16	ribosomal protein L16	True	K02878	rplP_bact	234.1
+chlo0310	chloroplast	Oryza_sativa	rps3	ribosomal protein S3	False			
+chlo0311	chloroplast	Oryza_sativa	rpl22	ribosomal protein L22	True	K02890	rplV_bact	117.6
+chlo0312	chloroplast	Oryza_sativa	rpl2	ribosomal protein L2	True	K02886	rplB_bact	424.9
+chlo0313	chloroplast	Oryza_sativa	OrsajCp070	hypothetical protein	False			
+chlo0314	chloroplast	Oryza_sativa	rpl23	ribosomal protein L23	False			
+chlo0315	chloroplast	Oryza_sativa	OrsajCp072	hypothetical protein	False			
+chlo0316	chloroplast	Oryza_sativa	OrsajCp074	hypothetical protein	False			
+chlo0317	chloroplast	Oryza_sativa	ndhB	NADH dehydrogenase subunit 2	False			
+chlo0318	chloroplast	Oryza_sativa	rps7	ribosomal protein S7	True	K02992	rpsG_bact	194.0
+chlo0319	chloroplast	Oryza_sativa	OrsajCp077	hypothetical protein	False			
+chlo0320	chloroplast	Oryza_sativa	OrsajCp078	hypothetical protein	False			
+chlo0321	chloroplast	Oryza_sativa	OrsajCp079	hypothetical protein	False			
+chlo0322	chloroplast	Oryza_sativa	OrsajCp081	hypothetical protein	False			
+chlo0323	chloroplast	Oryza_sativa	OrsajCp082	hypothetical protein	False			
+chlo0324	chloroplast	Oryza_sativa	rps15	ribosomal protein S15	False			
+chlo0325	chloroplast	Oryza_sativa	OrsajCp084	hypothetical protein	False			
+chlo0326	chloroplast	Oryza_sativa	ndhF	NADH dehydrogenase subunit 5	False			
+chlo0327	chloroplast	Oryza_sativa	rpl32	ribosomal protein L32	False			
+chlo0328	chloroplast	Oryza_sativa	ccsA	cytochrome c biogenesis protein	False			
+chlo0329	chloroplast	Oryza_sativa	ndhD	NADH dehydrogenase subunit 4	False			
+chlo0330	chloroplast	Oryza_sativa	psaC	photosystem I subunit VII	False			
+chlo0331	chloroplast	Oryza_sativa	ndhE	NADH dehydrogenase subunit 4L	False			
+chlo0332	chloroplast	Oryza_sativa	ndhG	NADH dehydrogenase subunit 6	False			
+chlo0333	chloroplast	Oryza_sativa	ndhI	NADH dehydrogenase subunit I	False			
+chlo0334	chloroplast	Oryza_sativa	ndhA	NADH dehydrogenase subunit 1	False			
+chlo0335	chloroplast	Oryza_sativa	ndhH	NADH dehydrogenase subunit 7	False			
+chlo0336	chloroplast	Oryza_sativa	rps15	ribosomal protein S15	False			
+chlo0337	chloroplast	Oryza_sativa	OrsajCp096	hypothetical protein	False			
+chlo0338	chloroplast	Oryza_sativa	OrsajCp097	hypothetical protein	False			
+chlo0339	chloroplast	Oryza_sativa	OrsajCp099	hypothetical protein	False			
+chlo0340	chloroplast	Oryza_sativa	OrsajCp100	hypothetical protein	False			
+chlo0341	chloroplast	Oryza_sativa	OrsajCp101	hypothetical protein	False			
+chlo0342	chloroplast	Oryza_sativa	rps7	ribosomal protein S7	True	K02992	rpsG_bact	194.0
+chlo0343	chloroplast	Oryza_sativa	ndhB	NADH dehydrogenase subunit 2	False			
+chlo0344	chloroplast	Oryza_sativa	OrsajCp105	hypothetical protein	False			
+chlo0345	chloroplast	Oryza_sativa	OrsajCp107	hypothetical protein	False			
+chlo0346	chloroplast	Oryza_sativa	rpl23	ribosomal protein L23	False			
+chlo0347	chloroplast	Oryza_sativa	rpl2	ribosomal protein L2	True	K02886	rplB_bact	424.9
+chlo0348	chloroplast	Oryza_sativa	OrsajCp110	hypothetical protein	False			
+chlo0349	chloroplast	Oryza_sativa	rps19	ribosomal protein S19	False			
+chlo0350	chloroplast	Zea_mays	rps12	ribosomal protein S12	False			
+chlo0351	chloroplast	Zea_mays	psbA	photosystem II protein D1	False			
+chlo0352	chloroplast	Zea_mays	matK	maturase K	False			
+chlo0353	chloroplast	Zea_mays	rps16	ribosomal protein S16	False			
+chlo0354	chloroplast	Zea_mays	psbK	photosystem II protein K	False			
+chlo0355	chloroplast	Zea_mays	psbI	photosystem II protein I	False			
+chlo0356	chloroplast	Zea_mays	psbD	photosystem II protein D2	False			
+chlo0357	chloroplast	Zea_mays	psbC	photosystem II 44 kDa protein	False			
+chlo0358	chloroplast	Zea_mays	psbZ	photosystem II protein Z	False			
+chlo0359	chloroplast	Zea_mays	ZemaCp010	hypothetical protein	False			
+chlo0360	chloroplast	Zea_mays	psbM	photosystem II protein M	False			
+chlo0361	chloroplast	Zea_mays	petN	cytochrome b6/f complex subunit VIII	False			
+chlo0362	chloroplast	Zea_mays	rpoB	RNA polymerase beta subunit	True	K03043	rpoB	1335.8
+chlo0363	chloroplast	Zea_mays	rpoC1	RNA polymerase beta' subunit	True	K03046	rpoC_TIGR	829.8
+chlo0364	chloroplast	Zea_mays	rpoC2	RNA polymerase beta'' subunit	True	K03046	rpoC_TIGR	581.5
+chlo0365	chloroplast	Zea_mays	rps2	ribosomal protein S2	False			
+chlo0366	chloroplast	Zea_mays	atpI	ATP synthase CF0 A subunit	False			
+chlo0367	chloroplast	Zea_mays	atpH	ATP synthase CF0 C subunit	False			
+chlo0368	chloroplast	Zea_mays	atpF	ATP synthase CF0 B subunit	False			
+chlo0369	chloroplast	Zea_mays	atpA	ATP synthase CF1 alpha subunit	False			
+chlo0370	chloroplast	Zea_mays	rps14	ribosomal protein S14	False			
+chlo0371	chloroplast	Zea_mays	psaB	photosystem I P700 chlorophyll a apoprotein A2	False			
+chlo0372	chloroplast	Zea_mays	psaA	photosystem I P700 chlorophyll a apoprotein A1	False			
+chlo0373	chloroplast	Zea_mays	ycf3	photosystem I assembly protein Ycf3	False			
+chlo0374	chloroplast	Zea_mays	rps4	ribosomal protein S4	False			
+chlo0375	chloroplast	Zea_mays	ndhJ	NADH dehydrogenase subunit J	False			
+chlo0376	chloroplast	Zea_mays	ndhK	NADH dehydrogenase subunit K	False			
+chlo0377	chloroplast	Zea_mays	ndhC	NADH dehydrogenase subunit 3	False			
+chlo0378	chloroplast	Zea_mays	atpE	ATP synthase CF1 epsilon subunit	False			
+chlo0379	chloroplast	Zea_mays	atpB	ATP synthase CF1 beta subunit	True	K02112	atpD	919.1
+chlo0380	chloroplast	Zea_mays	rbcL	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	False			
+chlo0381	chloroplast	Zea_mays	psaI	photosystem I subunit VIII	False			
+chlo0382	chloroplast	Zea_mays	ycf4	photosystem I assembly protein Ycf4	False			
+chlo0383	chloroplast	Zea_mays	cemA	envelope membrane protein	False			
+chlo0384	chloroplast	Zea_mays	petA	cytochrome f	False			
+chlo0385	chloroplast	Zea_mays	psbJ	photosystem II protein J	False			
+chlo0386	chloroplast	Zea_mays	psbL	photosystem II protein L	False			
+chlo0387	chloroplast	Zea_mays	psbF	photosystem II protein VI	False			
+chlo0388	chloroplast	Zea_mays	psbE	photosystem II protein V	False			
+chlo0389	chloroplast	Zea_mays	petL	cytochrome b6/f complex subunit VI	False			
+chlo0390	chloroplast	Zea_mays	petG	cytochrome b6/f complex subunit V	False			
+chlo0391	chloroplast	Zea_mays	psaJ	photosystem I subunit IX	False			
+chlo0392	chloroplast	Zea_mays	rpl33	ribosomal protein L33	False			
+chlo0393	chloroplast	Zea_mays	rps18	ribosomal protein S18	False			
+chlo0394	chloroplast	Zea_mays	rpl20	ribosomal protein L20	True	K02887	rplT_bact	116.4
+chlo0395	chloroplast	Zea_mays	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+chlo0396	chloroplast	Zea_mays	psbB	photosystem II 47 kDa protein	False			
+chlo0397	chloroplast	Zea_mays	psbT	photosystem II protein T	False			
+chlo0398	chloroplast	Zea_mays	psbN	photosystem II protein N	False			
+chlo0399	chloroplast	Zea_mays	psbH	photosystem II protein H	False			
+chlo0400	chloroplast	Zea_mays	petB	cytochrome b6	False			
+chlo0401	chloroplast	Zea_mays	petD	cytochrome b6/f complex subunit IV	False			
+chlo0402	chloroplast	Zea_mays	rpoA	RNA polymerase alpha subunit	True	K03040	rpoA	320.3
+chlo0403	chloroplast	Zea_mays	rps11	ribosomal protein S11	True	K02948	uS11_bact	171.9
+chlo0404	chloroplast	Zea_mays	rpl36	ribosomal protein L36	False			
+chlo0405	chloroplast	Zea_mays	infA	translation initiation factor 1	False			
+chlo0406	chloroplast	Zea_mays	rps8	ribosomal protein S8	True	K02994	Ribosomal_S8	137.5
+chlo0407	chloroplast	Zea_mays	rpl14	ribosomal protein L14	False			
+chlo0408	chloroplast	Zea_mays	rpl16	ribosomal protein L16	True	K02878	rplP_bact	231.7
+chlo0409	chloroplast	Zea_mays	rps3	ribosomal protein S3	False			
+chlo0410	chloroplast	Zea_mays	rpl22	ribosomal protein L22	True	K02890	rplV_bact	117.4
+chlo0411	chloroplast	Zea_mays	rps19	ribosomal protein S19	False			
+chlo0412	chloroplast	Zea_mays	ZemaCp064	hypothetical protein	False			
+chlo0413	chloroplast	Zea_mays	rpl2	ribosomal protein L2	True	K02886	rplB_bact	428.6
+chlo0414	chloroplast	Zea_mays	ZemaCp066	hypothetical protein	False			
+chlo0415	chloroplast	Zea_mays	rpl23	ribosomal protein L23	False			
+chlo0416	chloroplast	Zea_mays	ZemaCp068	hypothetical protein	False			
+chlo0417	chloroplast	Zea_mays	ZemaCp069	hypothetical protein	False			
+chlo0418	chloroplast	Zea_mays	ZemaCp070	hypothetical protein	False			
+chlo0419	chloroplast	Zea_mays	ZemaCp071	hypothetical protein	False			
+chlo0420	chloroplast	Zea_mays	ZemaCp072	hypothetical protein	False			
+chlo0421	chloroplast	Zea_mays	ZemaCp073	hypothetical protein	False			
+chlo0422	chloroplast	Zea_mays	ZemaCp074	hypothetical protein	False			
+chlo0423	chloroplast	Zea_mays	ndhB	NADH dehydrogenase subunit 2	False			
+chlo0424	chloroplast	Zea_mays	rps7	ribosomal protein S7	True	K02992	rpsG_bact	195.6
+chlo0425	chloroplast	Zea_mays	ZemaCp077	hypothetical protein	False			
+chlo0426	chloroplast	Zea_mays	ZemaCp156	hypothetical protein	False			
+chlo0427	chloroplast	Zea_mays	ZemaCp157	hypothetical protein	False			
+chlo0428	chloroplast	Zea_mays	ZemaCp080	hypothetical protein	False			
+chlo0429	chloroplast	Zea_mays	ZemaCp081	hypothetical protein	False			
+chlo0430	chloroplast	Zea_mays	rps15	ribosomal protein S15	False			
+chlo0431	chloroplast	Zea_mays	ndhF	NADH dehydrogenase subunit 5	False			
+chlo0432	chloroplast	Zea_mays	rpl32	ribosomal protein L32	False			
+chlo0433	chloroplast	Zea_mays	ccsA	cytochrome c biogenesis protein	False			
+chlo0434	chloroplast	Zea_mays	ndhD	NADH dehydrogenase subunit 4	False			
+chlo0435	chloroplast	Zea_mays	psaC	photosystem I subunit VII	False			
+chlo0436	chloroplast	Zea_mays	ndhE	NADH dehydrogenase subunit 4L	False			
+chlo0437	chloroplast	Zea_mays	ndhG	NADH dehydrogenase subunit 6	False			
+chlo0438	chloroplast	Zea_mays	ndhI	NADH dehydrogenase subunit I	False			
+chlo0439	chloroplast	Zea_mays	ndhA	NADH dehydrogenase subunit 1	False			
+chlo0440	chloroplast	Zea_mays	ndhH	NADH dehydrogenase subunit 7	False			
+chlo0441	chloroplast	Zea_mays	rps15	ribosomal protein S15	False			
+chlo0442	chloroplast	Zea_mays	ZemaCp094	hypothetical protein	False			
+chlo0443	chloroplast	Zea_mays	ZemaCp095	hypothetical protein	False			
+chlo0444	chloroplast	Zea_mays	ZemaCp158	hypothetical protein	False			
+chlo0445	chloroplast	Zea_mays	ZemaCp159	hypothetical protein	False			
+chlo0446	chloroplast	Zea_mays	ZemaCp098	hypothetical protein	False			
+chlo0447	chloroplast	Zea_mays	ZemaCp099	hypothetical protein	False			
+chlo0448	chloroplast	Zea_mays	rps7	ribosomal protein S7	True	K02992	rpsG_bact	195.6
+chlo0449	chloroplast	Zea_mays	ndhB	NADH dehydrogenase subunit 2	False			
+chlo0450	chloroplast	Zea_mays	ZemaCp102	hypothetical protein	False			
+chlo0451	chloroplast	Zea_mays	ZemaCp103	hypothetical protein	False			
+chlo0452	chloroplast	Zea_mays	ZemaCp104	hypothetical protein	False			
+chlo0453	chloroplast	Zea_mays	ZemaCp105	hypothetical protein	False			
+chlo0454	chloroplast	Zea_mays	ZemaCp106	hypothetical protein	False			
+chlo0455	chloroplast	Zea_mays	ZemaCp107	hypothetical protein	False			
+chlo0456	chloroplast	Zea_mays	rpl23	ribosomal protein L23	False			
+chlo0457	chloroplast	Zea_mays	rpl2	ribosomal protein L2	True	K02886	rplB_bact	428.6
+chlo0458	chloroplast	Zea_mays	ZemaCp110	hypothetical protein	False			
+chlo0459	chloroplast	Zea_mays	ZemaCp111	hypothetical protein	False			
+chlo0460	chloroplast	Zea_mays	rps19	ribosomal protein S19	False			
+othe0001	other_organelle	Bigelowiella_natans_plastid	atpI	ATP synthase CF0 A chain	False			
+othe0002	other_organelle	Bigelowiella_natans_plastid	atpH	ATP synthase CF0 C chain	False			
+othe0003	other_organelle	Bigelowiella_natans_plastid	atpF	ATP synthase CF0 B chain subunit I	False			
+othe0004	other_organelle	Bigelowiella_natans_plastid	atpA	ATP synthase CF1 alpha chain	False			
+othe0005	other_organelle	Bigelowiella_natans_plastid	psbD	photosystem II D2 protein	False			
+othe0006	other_organelle	Bigelowiella_natans_plastid	psbC	photosystem II 43 kDa protein	False			
+othe0007	other_organelle	Bigelowiella_natans_plastid	chlI	Mg-protoporphyrin IX	False			
+othe0008	other_organelle	Bigelowiella_natans_plastid	petA	apocytochrome F	False			
+othe0009	other_organelle	Bigelowiella_natans_plastid	petG	cytochrome b6-F	False			
+othe0010	other_organelle	Bigelowiella_natans_plastid	rpl23	50S ribosomal protein L23	False			
+othe0011	other_organelle	Bigelowiella_natans_plastid	rpl2	50S ribosomal protein L2	True	K02886	rplB_bact	246.8
+othe0012	other_organelle	Bigelowiella_natans_plastid	rps19	30S ribosomal protein S19	False			
+othe0013	other_organelle	Bigelowiella_natans_plastid	rps3	30S ribosomal protein S3	False			
+othe0014	other_organelle	Bigelowiella_natans_plastid	rpl16	50S ribosomal protein L16	True	K02878	rplP_bact	206.0
+othe0015	other_organelle	Bigelowiella_natans_plastid	rpl14	50S ribosomal protein L14	False			
+othe0016	other_organelle	Bigelowiella_natans_plastid	rpl5	50S ribosomal protein L5	False			
+othe0017	other_organelle	Bigelowiella_natans_plastid	rps18	50S ribosomal protein S18	False			
+othe0018	other_organelle	Bigelowiella_natans_plastid	tufA	elongation factor Tu	False			
+othe0019	other_organelle	Bigelowiella_natans_plastid	rpl19	50S ribosomal protein L19	False			
+othe0020	other_organelle	Bigelowiella_natans_plastid	ycf4	Ycf4 protein	False			
+othe0021	other_organelle	Bigelowiella_natans_plastid	psaA	P700 apoprotein subunit Ia	False			
+othe0022	other_organelle	Bigelowiella_natans_plastid	petB	cytochrome b6	False			
+othe0023	other_organelle	Bigelowiella_natans_plastid	petD	cytochrome b6-f complex subunit 4	False			
+othe0024	other_organelle	Bigelowiella_natans_plastid	psbM	photosystem II protein M	False			
+othe0025	other_organelle	Bigelowiella_natans_plastid	psaC	photosystem I iron-sulphur center	False			
+othe0026	other_organelle	Bigelowiella_natans_plastid	ycf1	Ycf1 protein	False			
+othe0027	other_organelle	Bigelowiella_natans_plastid	psbm2	photosystem II protein M	False			
+othe0028	other_organelle	Bigelowiella_natans_plastid	petD2	cytochrome b6-f complex subunit 4	False			
+othe0029	other_organelle	Bigelowiella_natans_plastid	petB2	cytochrome b6	False			
+othe0030	other_organelle	Bigelowiella_natans_plastid	psaA2	P700 apoprotein subunit Ia	False			
+othe0031	other_organelle	Bigelowiella_natans_plastid	psbA	photosystem II D1 protein	False			
+othe0032	other_organelle	Bigelowiella_natans_plastid	psaB	P700 apoprotein subunit Ib	False			
+othe0033	other_organelle	Bigelowiella_natans_plastid	rpoA	RNA polymerase alpha subunit	True	K03040	rpoA	160.7
+othe0034	other_organelle	Bigelowiella_natans_plastid	rps11	30S ribosomal protein S11	True	K02948	uS11_bact	161.1
+othe0035	other_organelle	Bigelowiella_natans_plastid	rpl36	30S ribosomal protein L36	False			
+othe0036	other_organelle	Bigelowiella_natans_plastid	rps8	30S ribosomal protein S8	True	K02994	Ribosomal_S8	130.0
+othe0037	other_organelle	Bigelowiella_natans_plastid	rpl20	50S ribosomal protein L20	True	K02887	rplT_bact	75.6
+othe0038	other_organelle	Bigelowiella_natans_plastid	rps4	30S ribosomal protein S4	False			
+othe0039	other_organelle	Bigelowiella_natans_plastid	rps7	30S ribosomal protein S7	True	K02992	rpsG_bact	174.4
+othe0040	other_organelle	Bigelowiella_natans_plastid	rps12	30S ribosomal protein S12	False			
+othe0041	other_organelle	Bigelowiella_natans_plastid	psaJ	photosystem I protein J	False			
+othe0042	other_organelle	Bigelowiella_natans_plastid	psbI	photosystem II protein I	False			
+othe0043	other_organelle	Bigelowiella_natans_plastid	atpB	ATP synthase CF1 beta chain	True	K02112	atpD	848.2
+othe0044	other_organelle	Bigelowiella_natans_plastid	atpE	ATP syntahse CF1 epsilon chain	False			
+othe0045	other_organelle	Bigelowiella_natans_plastid	ycf3	Ycf3 protein	False			
+othe0046	other_organelle	Bigelowiella_natans_plastid	rbcL	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	False			
+othe0047	other_organelle	Bigelowiella_natans_plastid	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+othe0048	other_organelle	Bigelowiella_natans_plastid	psbB	photosystem II P680 chlorophyll A apoprotein	False			
+othe0049	other_organelle	Bigelowiella_natans_plastid	psbT	photosystem II protein T	False			
+othe0050	other_organelle	Bigelowiella_natans_plastid	psbN	photosystem II protein N	False			
+othe0051	other_organelle	Bigelowiella_natans_plastid	psbH	photosystem II protein H	False			
+othe0052	other_organelle	Bigelowiella_natans_plastid	rps2	30S ribosomal protein S2	False			
+othe0053	other_organelle	Bigelowiella_natans_plastid	rpoC2	RNA polymerase beta prime subunit	True	K03046	rpoC_TIGR	506.3
+othe0054	other_organelle	Bigelowiella_natans_plastid	rpoC1	RNA polymerase gamma subunit	True	K03046	rpoC_TIGR	669.2
+othe0055	other_organelle	Bigelowiella_natans_plastid	rpoB	RNA polymerase beta subunit	True	K03043	rpoB	1185.4
+othe0056	other_organelle	Bigelowiella_natans_plastid	psbK	photosystem II protein K	False			
+othe0057	other_organelle	Bigelowiella_natans_plastid	rps14	30S ribosomal protein S14	False			
+othe0058	other_organelle	Bigelowiella_natans_plastid	psbJ	photosystem I protein J	False			
+othe0059	other_organelle	Bigelowiella_natans_plastid	psbL	photosystem II protein L	False			
+othe0060	other_organelle	Bigelowiella_natans_plastid	psbF	cytochrome b559 b subunit	False			
+othe0061	other_organelle	Bigelowiella_natans_plastid	psbE	cytochrome b559 a subunit	False			
+othe0062	other_organelle	Cyanophora_paradoxa_cyanelle	orf27	Ycf27	False			
+othe0063	other_organelle	Cyanophora_paradoxa_cyanelle	dnaK	heat shock protein 70	True	K04043	prok_dnaK	916.7
+othe0064	other_organelle	Cyanophora_paradoxa_cyanelle	groEL	chaperonin GroEL	False			
+othe0065	other_organelle	Cyanophora_paradoxa_cyanelle	groES-A	GroES	False			
+othe0066	other_organelle	Cyanophora_paradoxa_cyanelle	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+othe0067	other_organelle	Cyanophora_paradoxa_cyanelle	ycf37	hypothetical protein	False			
+othe0068	other_organelle	Cyanophora_paradoxa_cyanelle	ycf34	hypothetical protein	False			
+othe0069	other_organelle	Cyanophora_paradoxa_cyanelle	acpP	acyl carrier protein	False			
+othe0070	other_organelle	Cyanophora_paradoxa_cyanelle	ycf4	photosystem I assembly protein Ycf4	False			
+othe0071	other_organelle	Cyanophora_paradoxa_cyanelle	rps14	ribosomal protein S14	False			
+othe0072	other_organelle	Cyanophora_paradoxa_cyanelle	chlB	photochlorophyllide reductase subunit B	False			
+othe0073	other_organelle	Cyanophora_paradoxa_cyanelle	psaA	photosystem I P700 chlorophyll a apoprotein A1	False			
+othe0074	other_organelle	Cyanophora_paradoxa_cyanelle	psaB	photosystem I P700 chlorophyll a apoprotein A2	False			
+othe0075	other_organelle	Cyanophora_paradoxa_cyanelle	psaJ	photosystem I subunit IX	False			
+othe0076	other_organelle	Cyanophora_paradoxa_cyanelle	psaF	photosystem I subunit III	False			
+othe0077	other_organelle	Cyanophora_paradoxa_cyanelle	ycf3	photosystem I assembly protein Ycf3	False			
+othe0078	other_organelle	Cyanophora_paradoxa_cyanelle	petX	hypothetical protein	False			
+othe0079	other_organelle	Cyanophora_paradoxa_cyanelle	rpl19	ribosomal protein L19	False			
+othe0080	other_organelle	Cyanophora_paradoxa_cyanelle	ycf39	Ycf39	False			
+othe0081	other_organelle	Cyanophora_paradoxa_cyanelle	apcB	allophycocyanin beta subunit	False			
+othe0082	other_organelle	Cyanophora_paradoxa_cyanelle	apcA	allophycocyanin alpha subunit	False			
+othe0083	other_organelle	Cyanophora_paradoxa_cyanelle	apcE	phycobillisome linker protein	False			
+othe0084	other_organelle	Cyanophora_paradoxa_cyanelle	rpl35	ribosomal protein L35	False			
+othe0085	other_organelle	Cyanophora_paradoxa_cyanelle	rpl20	ribosomal protein L20	True	K02887	rplT_bact	164.6
+othe0086	other_organelle	Cyanophora_paradoxa_cyanelle	hemA	glutamyl-tRNA reductase	False			
+othe0087	other_organelle	Cyanophora_paradoxa_cyanelle	orf206	hypothetical protein	False			
+othe0088	other_organelle	Cyanophora_paradoxa_cyanelle	psbN	photosystem II protein N	False			
+othe0089	other_organelle	Cyanophora_paradoxa_cyanelle	psbT	photosystem II protein T	False			
+othe0090	other_organelle	Cyanophora_paradoxa_cyanelle	psbB	photosystem II 47 kDa protein	False			
+othe0091	other_organelle	Cyanophora_paradoxa_cyanelle	ycf38	hypothetical protein	False			
+othe0092	other_organelle	Cyanophora_paradoxa_cyanelle	psbH	photosystem II protein H	False			
+othe0093	other_organelle	Cyanophora_paradoxa_cyanelle	orf182	hypothetical protein	False			
+othe0094	other_organelle	Cyanophora_paradoxa_cyanelle	rpl11	ribosomal protein L11	False			
+othe0095	other_organelle	Cyanophora_paradoxa_cyanelle	rpl1	ribosomal protein L1	True	K02863	rplA_bact	304.5
+othe0096	other_organelle	Cyanophora_paradoxa_cyanelle	rpl12	ribosomal protein L12	False			
+othe0097	other_organelle	Cyanophora_paradoxa_cyanelle	petD	cytochrome b6/f complex subunit IV	False			
+othe0098	other_organelle	Cyanophora_paradoxa_cyanelle	petB	cytochrome b6	False			
+othe0099	other_organelle	Cyanophora_paradoxa_cyanelle	ycf29	putative OmpR transcriptional regulator	False			
+othe0100	other_organelle	Cyanophora_paradoxa_cyanelle	orf333	hypothetical protein	False			
+othe0101	other_organelle	Cyanophora_paradoxa_cyanelle	psbE	photosystem II protein V	False			
+othe0102	other_organelle	Cyanophora_paradoxa_cyanelle	psbF	photosystem II protein VI	False			
+othe0103	other_organelle	Cyanophora_paradoxa_cyanelle	psbL	photosystem II protein L	False			
+othe0104	other_organelle	Cyanophora_paradoxa_cyanelle	psbJ	photosystem II protein J	False			
+othe0105	other_organelle	Cyanophora_paradoxa_cyanelle	psaI	photosystem I subunit VIII	False			
+othe0106	other_organelle	Cyanophora_paradoxa_cyanelle	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+othe0107	other_organelle	Cyanophora_paradoxa_cyanelle	apcD	allophycocyanin gamma subunit	False			
+othe0108	other_organelle	Cyanophora_paradoxa_cyanelle	nadA	quinolinate synthetase	False			
+othe0109	other_organelle	Cyanophora_paradoxa_cyanelle	preA	prenyl transferase	False			
+othe0110	other_organelle	Cyanophora_paradoxa_cyanelle	secY	preprotein translocase subunit SecY	True	K03076	3a0501s007	299.6
+othe0111	other_organelle	Cyanophora_paradoxa_cyanelle	rps5	ribosomal protein S5	True	K02988	rpsE_bact	207.5
+othe0112	other_organelle	Cyanophora_paradoxa_cyanelle	rpl18	ribosomal protein L18	False			
+othe0113	other_organelle	Cyanophora_paradoxa_cyanelle	rpl6	ribosomal protein L6	False			
+othe0114	other_organelle	Cyanophora_paradoxa_cyanelle	rps8	ribosomal protein S8	True	K02994	Ribosomal_S8	155.9
+othe0115	other_organelle	Cyanophora_paradoxa_cyanelle	rpl5	ribosomal protein L5	False			
+othe0116	other_organelle	Cyanophora_paradoxa_cyanelle	rpl14	ribosomal protein L14	False			
+othe0117	other_organelle	Cyanophora_paradoxa_cyanelle	rps17	ribosomal protein S17	False			
+othe0118	other_organelle	Cyanophora_paradoxa_cyanelle	rpl16	ribosomal protein L16	True	K02878	rplP_bact	232.0
+othe0119	other_organelle	Cyanophora_paradoxa_cyanelle	rps3	ribosomal protein S3	False			
+othe0120	other_organelle	Cyanophora_paradoxa_cyanelle	rpl22	ribosomal protein L22	True	K02890	rplV_bact	160.9
+othe0121	other_organelle	Cyanophora_paradoxa_cyanelle	rps19	ribosomal protein S19	False			
+othe0122	other_organelle	Cyanophora_paradoxa_cyanelle	rpl2	ribosomal protein L2	True	K02886	rplB_bact	398.6
+othe0123	other_organelle	Cyanophora_paradoxa_cyanelle	rpl3	ribosomal protein L3	True	K02906	L3_bact	287.8
+othe0124	other_organelle	Cyanophora_paradoxa_cyanelle	orf102	hypothetical protein	False			
+othe0125	other_organelle	Cyanophora_paradoxa_cyanelle	rpl33	ribosomal protein L33	False			
+othe0126	other_organelle	Cyanophora_paradoxa_cyanelle	rps18	ribosomal protein S18	False			
+othe0127	other_organelle	Cyanophora_paradoxa_cyanelle	ycf9	Ycf9	False			
+othe0128	other_organelle	Cyanophora_paradoxa_cyanelle	petF	ferredoxin	False			
+othe0129	other_organelle	Cyanophora_paradoxa_cyanelle	rps10	ribosomal protein S10	False			
+othe0130	other_organelle	Cyanophora_paradoxa_cyanelle	tufA	elongation factor Tu	False			
+othe0131	other_organelle	Cyanophora_paradoxa_cyanelle	rps7	ribosomal protein S7	True	K02992	rpsG_bact	186.0
+othe0132	other_organelle	Cyanophora_paradoxa_cyanelle	rps12	ribosomal protein S12	False			
+othe0133	other_organelle	Cyanophora_paradoxa_cyanelle	orf108	hypothetical protein	False			
+othe0134	other_organelle	Cyanophora_paradoxa_cyanelle	ycf36	hypothetical protein	False			
+othe0135	other_organelle	Cyanophora_paradoxa_cyanelle	rps4	ribosomal protein S4	False			
+othe0136	other_organelle	Cyanophora_paradoxa_cyanelle	ycf12	hypothetical protein	False			
+othe0137	other_organelle	Cyanophora_paradoxa_cyanelle	chlI	Mg-protoporyphyrin IX chelatase	False			
+othe0138	other_organelle	Cyanophora_paradoxa_cyanelle	orf163	hypothetical protein	False			
+othe0139	other_organelle	Cyanophora_paradoxa_cyanelle	petN	cytochrome b6/f complex subunit VIII	False			
+othe0140	other_organelle	Cyanophora_paradoxa_cyanelle	rps20	ribosomal protein S20	True	K02968	S20	80.5
+othe0141	other_organelle	Cyanophora_paradoxa_cyanelle	ycf16	sulfate ABC transporter protein	False			
+othe0142	other_organelle	Cyanophora_paradoxa_cyanelle	ycf24	putative ABC transporter	False			
+othe0143	other_organelle	Cyanophora_paradoxa_cyanelle	petG	cytochrome b6/f complex subunit V	False			
+othe0144	other_organelle	Cyanophora_paradoxa_cyanelle	hisH	imidazole glycerol phosphate synthase subunit hisH	False			
+othe0145	other_organelle	Cyanophora_paradoxa_cyanelle	atpA	ATP synthase CF1 alpha subunit	False			
+othe0146	other_organelle	Cyanophora_paradoxa_cyanelle	atpD	ATP synthase CF1 delta subunit	False			
+othe0147	other_organelle	Cyanophora_paradoxa_cyanelle	atpF	ATP synthase CF0 B chain	False			
+othe0148	other_organelle	Cyanophora_paradoxa_cyanelle	atpG	ATP synthase CF0 B' subunit	False			
+othe0149	other_organelle	Cyanophora_paradoxa_cyanelle	atpH	ATP synthase CF0 C subunit	False			
+othe0150	other_organelle	Cyanophora_paradoxa_cyanelle	rps2	ribosomal protein S2	False			
+othe0151	other_organelle	Cyanophora_paradoxa_cyanelle	rpoC2	RNA polymerase beta'' subunit	True	K03046	rpoC_TIGR	888.7
+othe0152	other_organelle	Cyanophora_paradoxa_cyanelle	rpoC1	RNA polymerase beta' subunit	True	K03046	rpoC_TIGR	1029.9
+othe0153	other_organelle	Cyanophora_paradoxa_cyanelle	rpoB	RNA polymerase beta subunit	True	K03043	rpoB	1634.2
+othe0154	other_organelle	Cyanophora_paradoxa_cyanelle	rps16	ribosomal protein S16	False			
+othe0155	other_organelle	Cyanophora_paradoxa_cyanelle	rpl28	ribosomal protein L28	False			
+othe0156	other_organelle	Cyanophora_paradoxa_cyanelle	psbW	photosystem II protein W	False			
+othe0157	other_organelle	Cyanophora_paradoxa_cyanelle	psaE	photosystem I subunit IV	False			
+othe0158	other_organelle	Cyanophora_paradoxa_cyanelle	ycf17	hypothetical protein	False			
+othe0159	other_organelle	Cyanophora_paradoxa_cyanelle	psbI	photosystem II protein I	False			
+othe0160	other_organelle	Cyanophora_paradoxa_cyanelle	petL	hypothetical protein	False			
+othe0161	other_organelle	Cyanophora_paradoxa_cyanelle	psbA	photosystem II protein D1	False			
+othe0162	other_organelle	Cyanophora_paradoxa_cyanelle	rbcS	ribulose-1,5-bisphosphate carboxylase/oxygenase small subunit	False			
+othe0163	other_organelle	Cyanophora_paradoxa_cyanelle	rbcL	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	False			
+othe0164	other_organelle	Cyanophora_paradoxa_cyanelle	atpB	ATP synthase CF1 beta subunit	True	K02112	atpD	889.9
+othe0165	other_organelle	Cyanophora_paradoxa_cyanelle	atpE	ATP synthase CF1 epsilon subunit	False			
+othe0166	other_organelle	Cyanophora_paradoxa_cyanelle	orf27	hypothetical protein	False			
+othe0167	other_organelle	Cyanophora_paradoxa_cyanelle	petA	cytochrome f	False			
+othe0168	other_organelle	Cyanophora_paradoxa_cyanelle	orf180	hypothetical protein	False			
+othe0169	other_organelle	Cyanophora_paradoxa_cyanelle	psaM	photosystem I subunit M	False			
+othe0170	other_organelle	Cyanophora_paradoxa_cyanelle	psbD	photosystem II protein D2	False			
+othe0171	other_organelle	Cyanophora_paradoxa_cyanelle	psbC	photosystem II 44 kDa protein	False			
+othe0172	other_organelle	Cyanophora_paradoxa_cyanelle	psbK	photosystem II protein K	False			
+othe0173	other_organelle	Cyanophora_paradoxa_cyanelle	psbM	photosystem II protein M	False			
+othe0174	other_organelle	Cyanophora_paradoxa_cyanelle	orf48	hypothetical protein	False			
+othe0175	other_organelle	Cyanophora_paradoxa_cyanelle	psbX	photosystem II protein X	False			
+othe0176	other_organelle	Cyanophora_paradoxa_cyanelle	orf188	hypothetical protein	False			
+othe0177	other_organelle	Cyanophora_paradoxa_cyanelle	ycf33	hypothetical protein	False			
+othe0178	other_organelle	Cyanophora_paradoxa_cyanelle	rps9	ribosomal protein S9	True	K02996	Ribosomal_S9	179.6
+othe0179	other_organelle	Cyanophora_paradoxa_cyanelle	rpoA	RNA polymerase alpha subunit	True	K03040	rpoA	372.6
+othe0180	other_organelle	Cyanophora_paradoxa_cyanelle	rps11	ribosomal protein S11	True	K02948	uS11_bact	191.5
+othe0181	other_organelle	Cyanophora_paradoxa_cyanelle	rps13	ribosomal protein S13	False			
+othe0182	other_organelle	Cyanophora_paradoxa_cyanelle	rpl36	ribosomal protein L36	False			
+othe0183	other_organelle	Cyanophora_paradoxa_cyanelle	psbV	photosystem II cytochrome c550	False			
+othe0184	other_organelle	Cyanophora_paradoxa_cyanelle	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+othe0185	other_organelle	Cyanophora_paradoxa_cyanelle	groES-B	GroES	False			
+othe0186	other_organelle	Cyanophora_paradoxa_cyanelle	groEL	chaperonin GroEL	False			
+othe0187	other_organelle	Cyanophora_paradoxa_cyanelle	dnaK	heat shock protein 70	True	K04043	prok_dnaK	916.7
+othe0188	other_organelle	Cyanophora_paradoxa_cyanelle	trpG	anthranilate synthase component 2	False			
+othe0189	other_organelle	Cyanophora_paradoxa_cyanelle	CypaCp129	hypothetical protein	False			
+othe0190	other_organelle	Cyanophora_paradoxa_cyanelle	ccsA	cytochrome c biogenesis protein	False			
+othe0191	other_organelle	Cyanophora_paradoxa_cyanelle	rps6	ribosomal protein S6	True	K02990	S6	67.5
+othe0192	other_organelle	Cyanophora_paradoxa_cyanelle	ftsW	plastid division protein	False			
+othe0193	other_organelle	Cyanophora_paradoxa_cyanelle	psaC	photosystem I subunit VII	False			
+othe0194	other_organelle	Cyanophora_paradoxa_cyanelle	ycf23	hypothetical protein	False			
+othe0195	other_organelle	Cyanophora_paradoxa_cyanelle	CypaCp135	hypothetical protein	False			
+othe0196	other_organelle	Cyanophora_paradoxa_cyanelle	CypaCp136	sulfate ABC transporter protein	False			
+othe0197	other_organelle	Cyanophora_paradoxa_cyanelle	CypaCp137	hypothetical protein	False			
+othe0198	other_organelle	Cyanophora_paradoxa_cyanelle	CypaCp138	hypothetical protein	False			
+othe0199	other_organelle	Cyanophora_paradoxa_cyanelle	apcF	allophycocyanin beta 18 subunit	False			
+othe0200	other_organelle	Cyanophora_paradoxa_cyanelle	rpl34	ribosomal protein L34	False			
+othe0201	other_organelle	Cyanophora_paradoxa_cyanelle	ycf35	Ycf35	False			
+othe0202	other_organelle	Cyanophora_paradoxa_cyanelle	cpcB	phycocyanin beta subunit	False			
+othe0203	other_organelle	Cyanophora_paradoxa_cyanelle	cpcA	phycocyanin alpha subunit	False			
+othe0204	other_organelle	Cyanophora_paradoxa_cyanelle	preA	prenyl transferase	False			
+othe0205	other_organelle	Cyanophora_paradoxa_cyanelle	rbcR	LysR transcriptional regulator	False			
+othe0206	other_organelle	Cyanophora_paradoxa_cyanelle	ycf32	hypothetical protein	False			
+othe0207	other_organelle	Cyanophora_paradoxa_cyanelle	ycf21	hypothetical protein	False			
+othe0208	other_organelle	Cyanophora_paradoxa_cyanelle	chlL	photochlorophyllide reductase subunit L	False			
+othe0209	other_organelle	Cyanophora_paradoxa_cyanelle	chlN	photochlorophyllide reductase subunit N	False			
+othe0210	other_organelle	Cyanophora_paradoxa_cyanelle	rpl21	ribosomal protein L21	True	K02888	L21	98.7
+othe0211	other_organelle	Paulinella_chromatophora_chromatophore	dnaA	chromosomal replication initiation protein	True	K02313	DnaA	530.2
+othe0212	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0003	K+-dependent Na+/Ca+ exchanger related-protein	False			
+othe0213	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0004	low affinity sulfate transporter	False			
+othe0214	other_organelle	Paulinella_chromatophora_chromatophore	pyrC	dihydroorotase	False			
+othe0215	other_organelle	Paulinella_chromatophora_chromatophore	ndhL	NADH dehydrogenase subunit; NdhL	False			
+othe0216	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0008	hypothetical protein	False			
+othe0217	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0009	hypothetical protein	False			
+othe0218	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0010	hypothetical protein	False			
+othe0219	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0011	hypothetical protein	False			
+othe0220	other_organelle	Paulinella_chromatophora_chromatophore	hisI	histidine biosynthesis bifunctional protein HisIE	False			
+othe0221	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0013	cation efflux family protein	False			
+othe0222	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0014	hypothetical protein	False			
+othe0223	other_organelle	Paulinella_chromatophora_chromatophore	hemL	glutamate-1-semialdehyde aminotransferase	False			
+othe0224	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0016	hypothetical protein	False			
+othe0225	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0017	hypothetical protein	False			
+othe0226	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0018	short chain dehydrogenase	False			
+othe0227	other_organelle	Paulinella_chromatophora_chromatophore	map	methionine aminopeptidase	False			
+othe0228	other_organelle	Paulinella_chromatophora_chromatophore	rpl19	50S ribosomal protein L19	False			
+othe0229	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0022	hypothetical protein	False			
+othe0230	other_organelle	Paulinella_chromatophora_chromatophore	gltX	glutamyl-tRNA synthetase	False			
+othe0231	other_organelle	Paulinella_chromatophora_chromatophore	cysS	cysteinyl-tRNA synthetase	True	K01883	cysS	580.3
+othe0232	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0026	1-deoxy-D-xylulose 5-phosphate reductoisomerase	False			
+othe0233	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0027	Thioredoxin reductase	False			
+othe0234	other_organelle	Paulinella_chromatophora_chromatophore	infA	Translation initiation factor IF-1	False			
+othe0235	other_organelle	Paulinella_chromatophora_chromatophore	ycf39	putative chaperon-like protein for quinone binding in photosystem II	False			
+othe0236	other_organelle	Paulinella_chromatophora_chromatophore	ilvN	acetolactate synthase III small subunit	False			
+othe0237	other_organelle	Paulinella_chromatophora_chromatophore	ppiB	probable peptidyl-prolyl cis-trans isomerase, cyclophilin type	False			
+othe0238	other_organelle	Paulinella_chromatophora_chromatophore	ycf4	photosystem I assembly protein Ycf4	False			
+othe0239	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0033	Photosystem II D2 protein	False			
+othe0240	other_organelle	Paulinella_chromatophora_chromatophore	psbC	Photosynthetic II protein PsbC	False			
+othe0241	other_organelle	Paulinella_chromatophora_chromatophore	apcD	allophycocyanin alpha-B chain	False			
+othe0242	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0036	23S rRNA methyltransferase/RumA	False			
+othe0243	other_organelle	Paulinella_chromatophora_chromatophore	pheT	Phenylalanyl-tRNA synthetase beta subunit	True	K01890	pheT_bact	563.3
+othe0244	other_organelle	Paulinella_chromatophora_chromatophore	rpl33	50S ribosomal protein L33	False			
+othe0245	other_organelle	Paulinella_chromatophora_chromatophore	rps18	30S ribosomal protein S18	False			
+othe0246	other_organelle	Paulinella_chromatophora_chromatophore	rnb	probable ribonuclease II	False			
+othe0247	other_organelle	Paulinella_chromatophora_chromatophore	metG	methionine--tRNA ligase	True	K01874	metG	555.7
+othe0248	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0042	hypothetical protein	False			
+othe0249	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0043	hypothetical protein	False			
+othe0250	other_organelle	Paulinella_chromatophora_chromatophore	pxcA	proton extrusion protein PcxA	False			
+othe0251	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0045	hypothetical protein	False			
+othe0252	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0046	thioredoxin peroxidase	False			
+othe0253	other_organelle	Paulinella_chromatophora_chromatophore	engA	GTP-binding protein EngA	True	K03977	GTPase_EngA	581.1
+othe0254	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0049	possible cobalt transport protein	False			
+othe0255	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0050	hypothetical protein	False			
+othe0256	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0051	hypothetical protein	False			
+othe0257	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0052	hypothetical protein	False			
+othe0258	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0053	hypothetical protein	False			
+othe0259	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0054	hypothetical protein	False			
+othe0260	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0056	DNA binding protein HU	False			
+othe0261	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0057	hypothetical protein	False			
+othe0262	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0059	hypothetical protein	False			
+othe0263	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0060	hypothetical protein	False			
+othe0264	other_organelle	Paulinella_chromatophora_chromatophore	pnp	polyribonucleotide nucleotidyltransferase	True	K00962	PNPase	928.9
+othe0265	other_organelle	Paulinella_chromatophora_chromatophore	rps14	30S ribosomal protein S14	False			
+othe0266	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0063	Peptidase M50, putative membrane-associated zinc metallopeptidase	True	K11749	TIGR00054	278.0
+othe0267	other_organelle	Paulinella_chromatophora_chromatophore	serS	seryl-tRNA synthetase	True	K01875	serS	512.4
+othe0268	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0065	NifU-like protein	False			
+othe0269	other_organelle	Paulinella_chromatophora_chromatophore	lepA	GTP-binding protein LepA	True	K03596	lepA	1072.6
+othe0270	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0067	hypothetical protein	False			
+othe0271	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0068	putative tRNA (guanosine-2'-O-) - methyltransferase	False			
+othe0272	other_organelle	Paulinella_chromatophora_chromatophore	fmu	Sun protein (Fmu protein)	False			
+othe0273	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0070	putative penicillin binding protein	False			
+othe0274	other_organelle	Paulinella_chromatophora_chromatophore	chlG	bacteriochlorophyll a synthase	False			
+othe0275	other_organelle	Paulinella_chromatophora_chromatophore	gerCb	ubiquinone/menaquinone biosynthesis methyltransferase	False			
+othe0276	other_organelle	Paulinella_chromatophora_chromatophore	glyQ	Glycyl-tRNA synthetase, alpha subunit	False			
+othe0277	other_organelle	Paulinella_chromatophora_chromatophore	ilvC	Acetohydroxy acid isomeroreductase	False			
+othe0278	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0076	ATP-dependent Clp protease proteolytic subunit	False			
+othe0279	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0077	ATP-dependent Clp protease proteolytic subunit	False			
+othe0280	other_organelle	Paulinella_chromatophora_chromatophore	clpP	ATP-dependent Clp protease proteolytic subunit	False			
+othe0281	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0080	Oxygen-independent coproporphyrinogen III oxidase	False			
+othe0282	other_organelle	Paulinella_chromatophora_chromatophore	ftsZ	cell division protein FtsZ	True	K03531	ftsZ	502.8
+othe0283	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0082	hypothetical protein	False			
+othe0284	other_organelle	Paulinella_chromatophora_chromatophore	ddl	D-alanine--D-alanine ligase	False			
+othe0285	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0084	hypothetical protein	False			
+othe0286	other_organelle	Paulinella_chromatophora_chromatophore	codA	possible cytosine deaminase	False			
+othe0287	other_organelle	Paulinella_chromatophora_chromatophore	phdD	dihydrolipoamide dehydrogenase	False			
+othe0288	other_organelle	Paulinella_chromatophora_chromatophore	spoU	tRNA/rRNA methyltransferase (SpoU)	False			
+othe0289	other_organelle	Paulinella_chromatophora_chromatophore	murZ	UDP-N-glucosamine 1-carboxyvinyltransferase	False			
+othe0290	other_organelle	Paulinella_chromatophora_chromatophore	argD	acetylornithine aminotransferase	False			
+othe0291	other_organelle	Paulinella_chromatophora_chromatophore	folC	putative bifunctional Dihydrofolate/Folylpolyglutamate synthase	False			
+othe0292	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0094	hypothetical protein	False			
+othe0293	other_organelle	Paulinella_chromatophora_chromatophore	rpoC2	DNA-directed RNA polymerase beta' subunit	True	K03046	rpoC_TIGR	569.0
+othe0294	other_organelle	Paulinella_chromatophora_chromatophore	rpoC1	DNA-directed RNA polymerase gamma chain	True	K03046	rpoC_TIGR	1039.1
+othe0295	other_organelle	Paulinella_chromatophora_chromatophore	rpoB	DNA-directed RNA polymerase beta subunit	True	K03043	rpoB	1732.7
+othe0296	other_organelle	Paulinella_chromatophora_chromatophore	rpsT	30S ribosomal protein S20	True	K02968	S20	81.6
+othe0297	other_organelle	Paulinella_chromatophora_chromatophore	rpiA	Ribose 5-phosphate isomerase	False			
+othe0298	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0100	Serine protease, trypsin family:Chymotrypsin serine protease	False			
+othe0299	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0101	hypothetical protein	False			
+othe0300	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0102	hypothetical protein	True	K09748	DUF150	89.1
+othe0301	other_organelle	Paulinella_chromatophora_chromatophore	nusA	transcription elongation factor NusA	True	K02600	NusA	402.6
+othe0302	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0104	hypothetical protein	False			
+othe0303	other_organelle	Paulinella_chromatophora_chromatophore	infB	translation initiation factor IF-2	True	K02519	IF-2	977.0
+othe0304	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0106	hypothetical protein	False			
+othe0305	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0107	putative oxidoreductase	False			
+othe0306	other_organelle	Paulinella_chromatophora_chromatophore	accD	acetyl-CoA carboxylase beta subunit	False			
+othe0307	other_organelle	Paulinella_chromatophora_chromatophore	prk	Phosphoribulokinase	False			
+othe0308	other_organelle	Paulinella_chromatophora_chromatophore	proB	gamma-glutamyl kinase	False			
+othe0309	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0111	HAD-superfamily phosphatase subfamily IIIA	False			
+othe0310	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0112	hypothetical protein	False			
+othe0311	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0113	Holliday junction resolvase YqgF	True	K07447	RNAse_H_YqgF	81.7
+othe0312	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0114	hypothetical protein	False			
+othe0313	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0115	hypothetical protein	False			
+othe0314	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0116	hypothetical protein	False			
+othe0315	other_organelle	Paulinella_chromatophora_chromatophore	pgsA	CDP-diacylglycerol-glycerol-3-phosphate 3-phosphatidyltransferase	False			
+othe0316	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0118	putative transcripton factor	False			
+othe0317	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0119	hypothetical protein	False			
+othe0318	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0120	hypothetical protein	False			
+othe0319	other_organelle	Paulinella_chromatophora_chromatophore	aroB	3-dehydroquinate synthase	False			
+othe0320	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0122	hypothetical protein	False			
+othe0321	other_organelle	Paulinella_chromatophora_chromatophore	phoH	PhoH-like phosphate starvation-inducible protein	False			
+othe0322	other_organelle	Paulinella_chromatophora_chromatophore	rps16	30S ribosomal protein S16	False			
+othe0323	other_organelle	Paulinella_chromatophora_chromatophore	ffh	signal recognition particle protein (SRP54)	True	K03106	ffh	593.6
+othe0324	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0126	Cell division protein Ftn2	False			
+othe0325	other_organelle	Paulinella_chromatophora_chromatophore	odpA	Pyruvate dehydrogenase E1 alpha subunit	False			
+othe0326	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0128	tRNA (5-methylaminomethyl-2-thiouridylate)- methyltransferase	False			
+othe0327	other_organelle	Paulinella_chromatophora_chromatophore	int	possible apolipoprotein n-acyltransferase	False			
+othe0328	other_organelle	Paulinella_chromatophora_chromatophore	pyrB	Aspartate and ornithine carbamoyltransferase family protein	False			
+othe0329	other_organelle	Paulinella_chromatophora_chromatophore	ftsH	cell division protein	False			
+othe0330	other_organelle	Paulinella_chromatophora_chromatophore	pheS	Phenylalanyl-tRNA synthetase, alpha subunit	False			
+othe0331	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0133	hypothetical protein	False			
+othe0332	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0134	putative riboflavin kinase/FAD synthase	True	K11753	ribF	293.4
+othe0333	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0135	hypothetical protein	False			
+othe0334	other_organelle	Paulinella_chromatophora_chromatophore	ispF	2C-methyl-D-erythritol 2,4-cyclodiphosphate synthase	False			
+othe0335	other_organelle	Paulinella_chromatophora_chromatophore	trmD	tRNA (guanine-N(1)-)-methyltransferase	False			
+othe0336	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0138	hypothetical protein	False			
+othe0337	other_organelle	Paulinella_chromatophora_chromatophore	ytfC	FKBP-type peptidyl-prolyl cis-trans isomerase (PPIase)	False			
+othe0338	other_organelle	Paulinella_chromatophora_chromatophore	sodB	superoxide dismutase	False			
+othe0339	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0142	hypothetical protein	False			
+othe0340	other_organelle	Paulinella_chromatophora_chromatophore	dacB	putative D-Ala-D-Ala carboxypeptidase 3 (S13) family protein	False			
+othe0341	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0144	hypothetical protein	False			
+othe0342	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0145	coenzyme A biosynthesis protein	False			
+othe0343	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0146	hypothetical protein	False			
+othe0344	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0147	hypothetical protein	False			
+othe0345	other_organelle	Paulinella_chromatophora_chromatophore	ilvE	branched-chain amino acid aminotransferase	False			
+othe0346	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0149	hypothetical protein	False			
+othe0347	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0150	hypothetical protein	False			
+othe0348	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0151	hypothetical protein	False			
+othe0349	other_organelle	Paulinella_chromatophora_chromatophore	nifS	possible cysteine desulfurase (class-V aminotransferase family protein)	False			
+othe0350	other_organelle	Paulinella_chromatophora_chromatophore	dapF	Diaminopimelate epimerase	False			
+othe0351	other_organelle	Paulinella_chromatophora_chromatophore	leuS	t-RNA synthetase, class Ia:Leucyl-tRNA synthetase	True	K01869	leuS_bact	1168.4
+othe0352	other_organelle	Paulinella_chromatophora_chromatophore	pgi	glucose-6-phosphate isomerase	False			
+othe0353	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0156	hypothetical protein	False			
+othe0354	other_organelle	Paulinella_chromatophora_chromatophore	cyp	Cyclophilin-type peptidyl-prolyl cis-trans isomerase	False			
+othe0355	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0158	hypothetical protein	False			
+othe0356	other_organelle	Paulinella_chromatophora_chromatophore	dnaJ	Heat shock protein DnaJ-like protein	False			
+othe0357	other_organelle	Paulinella_chromatophora_chromatophore	dnaK	molecular chaperone DnaK, heat shock protein	True	K04043	prok_dnaK	828.0
+othe0358	other_organelle	Paulinella_chromatophora_chromatophore	pstC	Phosphate ABC transporter, permease protein PstC	False			
+othe0359	other_organelle	Paulinella_chromatophora_chromatophore	pstA	putative phosphate ABC transporter	False			
+othe0360	other_organelle	Paulinella_chromatophora_chromatophore	pstB	putative phosphate ABC transporter, ATP binding subunit	False			
+othe0361	other_organelle	Paulinella_chromatophora_chromatophore	petF	Ferredoxin	False			
+othe0362	other_organelle	Paulinella_chromatophora_chromatophore	hisS	Histidine--tRNA ligase	False			
+othe0363	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0167	ferredoxin	False			
+othe0364	other_organelle	Paulinella_chromatophora_chromatophore	htpG	heat shock protein 90	False			
+othe0365	other_organelle	Paulinella_chromatophora_chromatophore	rpl28	50S ribosomal protein L28	False			
+othe0366	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0170	hypothetical protein	False			
+othe0367	other_organelle	Paulinella_chromatophora_chromatophore	ycf49	hypothetical protein	False			
+othe0368	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0172	hypothetical protein	False			
+othe0369	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0173	1-deoxy-D-xylulose-5-phosphate synthase	False			
+othe0370	other_organelle	Paulinella_chromatophora_chromatophore	ilvA	threonine dehydratase	False			
+othe0371	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0175	YGGT family, conserved hypothetical integral membrane protein	False			
+othe0372	other_organelle	Paulinella_chromatophora_chromatophore	pykF	pyruvate kinase	False			
+othe0373	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0177	hypothetical protein	False			
+othe0374	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0178	hypothetical protein	False			
+othe0375	other_organelle	Paulinella_chromatophora_chromatophore	clpP	ATP-dependent Clp protease, proteolytic subunit ClpP	False			
+othe0376	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0180	FtsH ATP-dependent protease-like protein	False			
+othe0377	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0181	hypothetical protein	False			
+othe0378	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0182	hypothetical protein	False			
+othe0379	other_organelle	Paulinella_chromatophora_chromatophore	ycf35	hypothetical protein	False			
+othe0380	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0184	3Fe-4S ferredoxin	False			
+othe0381	other_organelle	Paulinella_chromatophora_chromatophore	gidB	putative glucose inhibited division protein B	True	K03501	rsmG_gidB	156.1
+othe0382	other_organelle	Paulinella_chromatophora_chromatophore	dnaJ	DnaJ-like protein	False			
+othe0383	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0187	biotin biosynthesis protein BioC	False			
+othe0384	other_organelle	Paulinella_chromatophora_chromatophore	bioF	putative 8-amino-7-oxononanoate synthase	False			
+othe0385	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0189	Hemolysin A	False			
+othe0386	other_organelle	Paulinella_chromatophora_chromatophore	glnB	nitrogen regulatory protein P-II	False			
+othe0387	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0191	putative c-type cytochrome biogenesis protein	False			
+othe0388	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0192	putative c-type cytochrome biogenesis protein CcdA	False			
+othe0389	other_organelle	Paulinella_chromatophora_chromatophore	ftsW	Cell division protein FtsW	False			
+othe0390	other_organelle	Paulinella_chromatophora_chromatophore	apcC	linker polypeptide, allophycocyanin-associated	False			
+othe0391	other_organelle	Paulinella_chromatophora_chromatophore	apcB	allophycocyanin, beta subunit	False			
+othe0392	other_organelle	Paulinella_chromatophora_chromatophore	apcA	allophycocyanin alpha chain	False			
+othe0393	other_organelle	Paulinella_chromatophora_chromatophore	apcE	anchor polypeptide LCM	False			
+othe0394	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0198	possible methyltransferase	False			
+othe0395	other_organelle	Paulinella_chromatophora_chromatophore	atp1	possible H+-transporting ATP synthase	False			
+othe0396	other_organelle	Paulinella_chromatophora_chromatophore	atpI	ATP synthase subunit A	False			
+othe0397	other_organelle	Paulinella_chromatophora_chromatophore	atpH	ATP synthase subunit C	False			
+othe0398	other_organelle	Paulinella_chromatophora_chromatophore	atpG	ATP synthase subunit B'	False			
+othe0399	other_organelle	Paulinella_chromatophora_chromatophore	atpF	ATP synthase subunit B	False			
+othe0400	other_organelle	Paulinella_chromatophora_chromatophore	atpD	ATP synthase, delta (OSCP) subunit	False			
+othe0401	other_organelle	Paulinella_chromatophora_chromatophore	atpA	ATP synthase subunit A	False			
+othe0402	other_organelle	Paulinella_chromatophora_chromatophore	atpC	ATP synthase subunit C	False			
+othe0403	other_organelle	Paulinella_chromatophora_chromatophore	petF	Ferredoxin	False			
+othe0404	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0208	hypothetical protein	False			
+othe0405	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0209	possible GTPase	False			
+othe0406	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0210	hypothetical protein	False			
+othe0407	other_organelle	Paulinella_chromatophora_chromatophore	pepP	putative aminopeptidase P	False			
+othe0408	other_organelle	Paulinella_chromatophora_chromatophore	ycf65	hypothetical protein	False			
+othe0409	other_organelle	Paulinella_chromatophora_chromatophore	atpE	ATP synthase subunit epsilon	False			
+othe0410	other_organelle	Paulinella_chromatophora_chromatophore	atpB	ATP synthase subunit B	True	K02112	atpD	879.0
+othe0411	other_organelle	Paulinella_chromatophora_chromatophore	groES	co-chaperonin GroES	False			
+othe0412	other_organelle	Paulinella_chromatophora_chromatophore	groEL	chaperonin GroEL	False			
+othe0413	other_organelle	Paulinella_chromatophora_chromatophore	secG	preprotein translocase, SecG subunit	True	K03075	secG	51.9
+othe0414	other_organelle	Paulinella_chromatophora_chromatophore	yibO	phosphoglyceromutase	False			
+othe0415	other_organelle	Paulinella_chromatophora_chromatophore	ftrV	putative ferredoxin-thioredoxin reductase, variable chain	False			
+othe0416	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0220	putative DnaK-type molecular chaperone (HSP70 family protein)	False			
+othe0417	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0221	DNA-directed RNA polymerase omega subunit	False			
+othe0418	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0222	hypothetical protein	False			
+othe0419	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0223	possible DNA polymerase III, epsilon subunit	False			
+othe0420	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0225	hypothetical protein	False			
+othe0421	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0226	hypothetical protein	False			
+othe0422	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0227	ABC transporter, multidrug efflux family protein	False			
+othe0423	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0228	hypothetical protein	False			
+othe0424	other_organelle	Paulinella_chromatophora_chromatophore	carA	carbamoyl-phosphate synthase small subunit	False			
+othe0425	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0230	hypothetical protein	False			
+othe0426	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0231	tRNA/rRNA methyltransferase (SpoU):RNA methyltransferase TrmH	True	K03218	rRNA_methyl_3	360.5
+othe0427	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0232	hypothetical protein	False			
+othe0428	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0233	glutamyl-tRNA (Gln) amidotransferase subunit A	False			
+othe0429	other_organelle	Paulinella_chromatophora_chromatophore	dnaE	DNA polymerase III subunit alpha	False			
+othe0430	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0235	hypothetical protein	False			
+othe0431	other_organelle	Paulinella_chromatophora_chromatophore	rps15	30S ribosomal protein S15	False			
+othe0432	other_organelle	Paulinella_chromatophora_chromatophore	ruvA	putative holliday junction DNA helicase RuvA	True	K03550	ruvA	164.3
+othe0433	other_organelle	Paulinella_chromatophora_chromatophore	dnaG	DNA primase	True	K02316	dnaG	490.5
+othe0434	other_organelle	Paulinella_chromatophora_chromatophore	feoB	ferrous iron transport protein B	False			
+othe0435	other_organelle	Paulinella_chromatophora_chromatophore	ksgA	putative rRNA (adenine-N6,N6)- dimethyltransferase	True	K02528	ksgA	253.1
+othe0436	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0241	Putative 4-diphosphocytidyl -2C-methyl-D- erythritol kinase (CMK)	False			
+othe0437	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0242	hypothetical protein	False			
+othe0438	other_organelle	Paulinella_chromatophora_chromatophore	odpB	pyruvate dehydrogenase E1 beta subunit	False			
+othe0439	other_organelle	Paulinella_chromatophora_chromatophore	psbW	putative photosystem II reaction center Psb28	False			
+othe0440	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0245	hypothetical protein	False			
+othe0441	other_organelle	Paulinella_chromatophora_chromatophore	ycf53	hypothetical protein	False			
+othe0442	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0247	generic methyl-transferase	False			
+othe0443	other_organelle	Paulinella_chromatophora_chromatophore	glnA	Glutamine synthetase, glutamate--ammonia ligase	False			
+othe0444	other_organelle	Paulinella_chromatophora_chromatophore	apcF	phycobilisome core component-allophycocyanin beta-18 subunit	False			
+othe0445	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0250	cytidine/deoxycytidylate deaminase family protein	False			
+othe0446	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0251	hypothetical protein	False			
+othe0447	other_organelle	Paulinella_chromatophora_chromatophore	lspA	lipoprotein signal peptidase	False			
+othe0448	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0253	hypothetical protein	False			
+othe0449	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0254	hypothetical protein	False			
+othe0450	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0255	phycocyanobilin:ferredoxin oxidoreductase	False			
+othe0451	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0256	hypothetical protein	False			
+othe0452	other_organelle	Paulinella_chromatophora_chromatophore	rps2	30S ribosomal protein S2	False			
+othe0453	other_organelle	Paulinella_chromatophora_chromatophore	tsf	elongation factor Ts	True	K02357	tsf	172.1
+othe0454	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0259	hypothetical protein	False			
+othe0455	other_organelle	Paulinella_chromatophora_chromatophore	sir	Ferredoxin-sulfite reductase	False			
+othe0456	other_organelle	Paulinella_chromatophora_chromatophore	glyS	putative Glycyl-tRNA synthetase, beta subunit	False			
+othe0457	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0262	Geranylgeranyl reductase	False			
+othe0458	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0263	putative carboxypeptidase	False			
+othe0459	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0264	tyrosine binding protein	True	K06207	TypA_BipA	971.5
+othe0460	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0265	hypothetical protein	False			
+othe0461	other_organelle	Paulinella_chromatophora_chromatophore	ccsA	possible heme transporter	False			
+othe0462	other_organelle	Paulinella_chromatophora_chromatophore	cfxE	ribulose-phosphate 3-epimerase	False			
+othe0463	other_organelle	Paulinella_chromatophora_chromatophore	glpX	Fructose-1,6-bisphosphatase/sedoheptulose-1,7- bis phosphatase	False			
+othe0464	other_organelle	Paulinella_chromatophora_chromatophore	hemA	glutamyl-tRNA reductase	False			
+othe0465	other_organelle	Paulinella_chromatophora_chromatophore	glgC	glucose-1-phosphate adenylyltransferase	False			
+othe0466	other_organelle	Paulinella_chromatophora_chromatophore	gnd	6-phosphogluconate dehydrogenase	False			
+othe0467	other_organelle	Paulinella_chromatophora_chromatophore	ilvD	dihydroxy-acid dehydratase	False			
+othe0468	other_organelle	Paulinella_chromatophora_chromatophore	upp	uracil phosphoribosyltransferase	False			
+othe0469	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0281	inositol monophosphate family protein	False			
+othe0470	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0282	possible Fe-S oxidoreductase	False			
+othe0471	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0283	hypothetical protein	False			
+othe0472	other_organelle	Paulinella_chromatophora_chromatophore	psbU	photosystem II complex extrinsic protein precursor PsuB	False			
+othe0473	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0285	hypothetical protein	False			
+othe0474	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0286	hypothetical protein	False			
+othe0475	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0287	hypothetical protein	False			
+othe0476	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0288	6-pyruvoyl-tetrahydropterin synthase-like protein	False			
+othe0477	other_organelle	Paulinella_chromatophora_chromatophore	aroK	shikimate kinase	False			
+othe0478	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0290	hypothetical protein	False			
+othe0479	other_organelle	Paulinella_chromatophora_chromatophore	ycf33	hypothetical protein	False			
+othe0480	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0292	ribosome-binding factor A	True	K02834	rbfA	128.6
+othe0481	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0293	hypothetical protein	False			
+othe0482	other_organelle	Paulinella_chromatophora_chromatophore	crtQ	zeta-carotene desaturase	False			
+othe0483	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0295	Uncharacterized HesB family conserved protein	False			
+othe0484	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0296	hypothetical protein	False			
+othe0485	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0297	hypothetical protein	False			
+othe0486	other_organelle	Paulinella_chromatophora_chromatophore	cysM	cysteine synthase A	False			
+othe0487	other_organelle	Paulinella_chromatophora_chromatophore	psbD	photosystem II D2 protein	False			
+othe0488	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0300	possible ABC transporter, ATP-binding component	False			
+othe0489	other_organelle	Paulinella_chromatophora_chromatophore	dnaX	DNA polymerase III subunit delta	False			
+othe0490	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0303	putative P-type ATPase transporter for copper	False			
+othe0491	other_organelle	Paulinella_chromatophora_chromatophore	ycf3	Photosystem I assembly protein Ycf3	False			
+othe0492	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0305	DNA repair protein RadA	True	K04485	sms	586.8
+othe0493	other_organelle	Paulinella_chromatophora_chromatophore	ycf27	two-component response regulator	False			
+othe0494	other_organelle	Paulinella_chromatophora_chromatophore	plsX	fatty acid/phospholipid synthesis protein	False			
+othe0495	other_organelle	Paulinella_chromatophora_chromatophore	fabH	3-oxoacyl-(acyl carrier protein) synthase	False			
+othe0496	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0309	Malonyl CoA-acyl carrier protein transacylase	False			
+othe0497	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0310	1-acyl-sn-glycerol-3-phosphate acyltransferase	False			
+othe0498	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0311	hypothetical protein	False			
+othe0499	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0312	putative RNA-binding protein (RRM domain)	False			
+othe0500	other_organelle	Paulinella_chromatophora_chromatophore	pys	phytoene synthase	False			
+othe0501	other_organelle	Paulinella_chromatophora_chromatophore	pds	phytoene desaturase	False			
+othe0502	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0315	hypothetical protein	False			
+othe0503	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0316	hypothetical protein	False			
+othe0504	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0317	putative Rubisco transcriptional regulator	False			
+othe0505	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0318	hypothetical protein	False			
+othe0506	other_organelle	Paulinella_chromatophora_chromatophore	ndhF	NADH dehydrogenase subunit L	False			
+othe0507	other_organelle	Paulinella_chromatophora_chromatophore	ndhD	NAD(P)H-quinone oxidoreductase subunit 4	False			
+othe0508	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0321	putative sugar-phosphate nucleotidyl transferase	False			
+othe0509	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0322	possible transcriptional regulator	False			
+othe0510	other_organelle	Paulinella_chromatophora_chromatophore	ndhE	NADH dehydrogenase kappa subunit	False			
+othe0511	other_organelle	Paulinella_chromatophora_chromatophore	ndhG	NADH dehydrogenase subunit J	False			
+othe0512	other_organelle	Paulinella_chromatophora_chromatophore	ndhI	NADH dehydrogenase subunit I	False			
+othe0513	other_organelle	Paulinella_chromatophora_chromatophore	ndhA	NADH dehydrogenase subunit H	False			
+othe0514	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0327	hypothetical protein	False			
+othe0515	other_organelle	Paulinella_chromatophora_chromatophore	hrcA	Negative regulator of class I heat shock protein	False			
+othe0516	other_organelle	Paulinella_chromatophora_chromatophore	cysC	Adenylylsulfate kinase	False			
+othe0517	other_organelle	Paulinella_chromatophora_chromatophore	chlM	Mg-protoporphyrin IX methyl transferase	False			
+othe0518	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0331	two component transcriptional regulator, LuxR family protein	False			
+othe0519	other_organelle	Paulinella_chromatophora_chromatophore	mraW	methyltransferase	False			
+othe0520	other_organelle	Paulinella_chromatophora_chromatophore	ndhH	NADH dehydrogenase (ubiquinone)	False			
+othe0521	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0334	hypothetical protein	False			
+othe0522	other_organelle	Paulinella_chromatophora_chromatophore	menE	O-succinylbenzoate--CoA ligase	False			
+othe0523	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0336	putative O-succinylbenzoate synthase	False			
+othe0524	other_organelle	Paulinella_chromatophora_chromatophore	menA	1,4-dihydroxy-2-naphthoate octaprenyltransferase	False			
+othe0525	other_organelle	Paulinella_chromatophora_chromatophore	menF	Isochorismate synthase	False			
+othe0526	other_organelle	Paulinella_chromatophora_chromatophore	gshB	glutathione synthetase	False			
+othe0527	other_organelle	Paulinella_chromatophora_chromatophore	prfB	peptide chain release factor 2	True	K02836	prfB	543.9
+othe0528	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0341	hypothetical protein	False			
+othe0529	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0342	hypothetical protein	True	K07042	TIGR00043	133.2
+othe0530	other_organelle	Paulinella_chromatophora_chromatophore	dgkA	Prokaryotic diacylglycerol kinase	False			
+othe0531	other_organelle	Paulinella_chromatophora_chromatophore	trpG	glutamine amidotransferase of anthranilate synthase orpara-aminobenzoate synthase	False			
+othe0532	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0345	Aminotransferase class-I	False			
+othe0533	other_organelle	Paulinella_chromatophora_chromatophore	argS	arginyl-tRNA synthetase	True	K01887	argS	652.7
+othe0534	other_organelle	Paulinella_chromatophora_chromatophore	thdF	tRNA modification GTPase	False			
+othe0535	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0348	metal dependent phosphohydrolase	False			
+othe0536	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0349	Pseudouridine synthase, RluD	False			
+othe0537	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0350	hypothetical protein	False			
+othe0538	other_organelle	Paulinella_chromatophora_chromatophore	pgk	Phosphoglycerate kinase	False			
+othe0539	other_organelle	Paulinella_chromatophora_chromatophore	murG	Undecaprenyl-PP-MurNAc-pentapeptide-UDPGlcNAc GlcNAc transferase	False			
+othe0540	other_organelle	Paulinella_chromatophora_chromatophore	pyrD	dihydroorotate dehydrogenase	False			
+othe0541	other_organelle	Paulinella_chromatophora_chromatophore	rpl12	50S ribosomal protein L7/L12	False			
+othe0542	other_organelle	Paulinella_chromatophora_chromatophore	rplJ	50S ribosomal protein L10	True	K02864	Ribosomal_L10	142.0
+othe0543	other_organelle	Paulinella_chromatophora_chromatophore	rpl1	50S ribosomal protein L1	True	K02863	rplA_bact	309.6
+othe0544	other_organelle	Paulinella_chromatophora_chromatophore	rpl11	50S ribosomal protein L11	False			
+othe0545	other_organelle	Paulinella_chromatophora_chromatophore	nusG	transcription antitermination protein NusG	True	K02601	nusG	192.9
+othe0546	other_organelle	Paulinella_chromatophora_chromatophore	secE	Preprotein translocase subunit SecE	True	K03073	secE_bact	46.3
+othe0547	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0360	putative ATP-dependent Clp protease, Hsp 100, ATP-binding subunit ClpB	False			
+othe0548	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0361	lactoylglutathione lyase	False			
+othe0549	other_organelle	Paulinella_chromatophora_chromatophore	eno	Enolase	False			
+othe0550	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0363	hypothetical protein	False			
+othe0551	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0364	aspartyl/glutamyl-tRNA amidotransferase subunit B	False			
+othe0552	other_organelle	Paulinella_chromatophora_chromatophore	ndkR	Nucleoside-diphosphate kinase	False			
+othe0553	other_organelle	Paulinella_chromatophora_chromatophore	speA	arginine decarboxylase	False			
+othe0554	other_organelle	Paulinella_chromatophora_chromatophore	alaS	alanyl-tRNA synthetase	True	K01872	alaS	1040.6
+othe0555	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0368	flavoprotein	False			
+othe0556	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0369	putative flavoprotein	False			
+othe0557	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0370	hypothetical protein	False			
+othe0558	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0371	Stearoyl-CoA 9-desaturase	False			
+othe0559	other_organelle	Paulinella_chromatophora_chromatophore	rpl9	50S ribosomal protein L9	True	K02939	L9	110.4
+othe0560	other_organelle	Paulinella_chromatophora_chromatophore	dnaB	DnaB helicase:RecA bacterial DNA recombination protein	False			
+othe0561	other_organelle	Paulinella_chromatophora_chromatophore	gidA	glucose-inhibited division protein A	False			
+othe0562	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0375	hypothetical protein	False			
+othe0563	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0376	hypothetical protein	False			
+othe0564	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0377	hypothetical protein	False			
+othe0565	other_organelle	Paulinella_chromatophora_chromatophore	valS	t-RNA synthetase, class Ia:Valyl-tRNA	False			
+othe0566	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0379	hypothetical protein	False			
+othe0567	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0381	hypothetical protein	False			
+othe0568	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0382	spermidine synthase	False			
+othe0569	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0383	agmatinase, putative	False			
+othe0570	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0384	putative Glycine cleavage T-protein (aminomethyl transferase)	False			
+othe0571	other_organelle	Paulinella_chromatophora_chromatophore	aspS	aspartyl-tRNA synthetase	True	K01876	aspS_bact	871.5
+othe0572	other_organelle	Paulinella_chromatophora_chromatophore	pyrG	CTP synthetase	True	K01937	PyrG	817.7
+othe0573	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0387	possible p-aminobenzoate synthetase	False			
+othe0574	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0388	aminotransferase class IV	False			
+othe0575	other_organelle	Paulinella_chromatophora_chromatophore	cbiF	uroporphyrin-III C-methyltransferase	False			
+othe0576	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0390	hypothetical protein	False			
+othe0577	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0391	3-deoxy-7-phosphoheptulonate synthase	False			
+othe0578	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0392	hypothetical protein	False			
+othe0579	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0393	hypothetical protein	False			
+othe0580	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0394	NAD binding site:D-amino acid oxidase	False			
+othe0581	other_organelle	Paulinella_chromatophora_chromatophore	pstS	ABC transporter, substrate binding protein, phosphate	False			
+othe0582	other_organelle	Paulinella_chromatophora_chromatophore	dnaK	molecular chaperone DnaK	True	K04043	prok_dnaK	928.7
+othe0583	other_organelle	Paulinella_chromatophora_chromatophore	aroE	shikimate / quinate 5-dehydrogenase	False			
+othe0584	other_organelle	Paulinella_chromatophora_chromatophore	rps6	30S ribosomal protein S6	True	K02990	S6	106.5
+othe0585	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0399	hypothetical protein	False			
+othe0586	other_organelle	Paulinella_chromatophora_chromatophore	mraY	Phospho-N-acetylmuramoyl- pentapeptidetransferase	True	K01000	mraY	338.8
+othe0587	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0401	membrane bound transcriptional regulator-like protein	False			
+othe0588	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0402	possible protein kinase: ABC1 family protein	False			
+othe0589	other_organelle	Paulinella_chromatophora_chromatophore	thrC	threonine synthase	False			
+othe0590	other_organelle	Paulinella_chromatophora_chromatophore	dnaN	DNA polymerase III subunit beta	True	K02338	dnan	373.8
+othe0591	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0405	hypothetical protein	False			
+othe0592	other_organelle	Paulinella_chromatophora_chromatophore	gyrA	DNA gyrase/topoisomerase IV, subunit A	False			
+othe0593	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0407	4Fe-4S cluster binding protein	False			
+othe0594	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0408	hypothetical protein	False			
+othe0595	other_organelle	Paulinella_chromatophora_chromatophore	nusB	transcription antitermination protein NusB	True	K03625	nusB	97.0
+othe0596	other_organelle	Paulinella_chromatophora_chromatophore	ftsY	signal recognition particle-docking protein FtsY	True	K03110	ftsY	424.4
+othe0597	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0411	hypothetical protein	False			
+othe0598	other_organelle	Paulinella_chromatophora_chromatophore	grpE	Heat shock protein GrpE	True	K03687	GrpE	158.8
+othe0599	other_organelle	Paulinella_chromatophora_chromatophore	dnaJ	DnaJ protein	False			
+othe0600	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0414	GTPase EngC	False			
+othe0601	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0415	hypothetical protein	False			
+othe0602	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0416	UDP-N-acetylenolpyruvoylglucosamine reductase	False			
+othe0603	other_organelle	Paulinella_chromatophora_chromatophore	murC	UDP-N-acetylmuramate--alanine ligase	True	K01924	murC	465.2
+othe0604	other_organelle	Paulinella_chromatophora_chromatophore	gap2	Glyceraldehyde 3-phosphate dehydrogenase NADP+; phosphorylating)	False			
+othe0605	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0419	putative thiamine monophosphate kinase	False			
+othe0606	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0420	putative cyclophilin-type peptidyl-prolyl cis- trans isomerase	False			
+othe0607	other_organelle	Paulinella_chromatophora_chromatophore	efp	elongation factor P	False			
+othe0608	other_organelle	Paulinella_chromatophora_chromatophore	accB	acetyl-CoA carboxylase, biotin carboxyl carrier protein	False			
+othe0609	other_organelle	Paulinella_chromatophora_chromatophore	pdxA	4-hydroxythreonine-4-phosphate dehydrogenase	False			
+othe0610	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0424	hypothetical protein	False			
+othe0611	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0426	soluble hydrogenase small subunit	False			
+othe0612	other_organelle	Paulinella_chromatophora_chromatophore	guaA	bifunctional GMP synthase/glutamine amidotransferase protein	False			
+othe0613	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0428	hypothetical protein	False			
+othe0614	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0429	Putative penicillin-binding protein	False			
+othe0615	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0430	SqdX	False			
+othe0616	other_organelle	Paulinella_chromatophora_chromatophore	sqdB	sulfolipid (UDP-sulfoquinovose) biosynthesis protein	False			
+othe0617	other_organelle	Paulinella_chromatophora_chromatophore	ycf37	TPR repeat protein	False			
+othe0618	other_organelle	Paulinella_chromatophora_chromatophore	rpl20	50S ribosomal protein L20	True	K02887	rplT_bact	168.3
+othe0619	other_organelle	Paulinella_chromatophora_chromatophore	rpmI	50S ribosomal protein L35	False			
+othe0620	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0435	Glycosyl transferase, family 2	False			
+othe0621	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0436	DNA polymerase, gamma and tau subunits	True	K02343	dnaX_nterm	485.0
+othe0622	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0437	Clp protease proteolytic subunit	False			
+othe0623	other_organelle	Paulinella_chromatophora_chromatophore	tig	trigger factor	True	K03545	tig	243.4
+othe0624	other_organelle	Paulinella_chromatophora_chromatophore	asd	aspartate-semialdehyde dehydrogenase	False			
+othe0625	other_organelle	Paulinella_chromatophora_chromatophore	dapA	dihydrodipicolinate synthase	False			
+othe0626	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0441	hypothetical protein	False			
+othe0627	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0442	possible MesJ-like protein	True	K04075	lysidine_TilS_N	220.7
+othe0628	other_organelle	Paulinella_chromatophora_chromatophore	ycf23	hypothetical protein	False			
+othe0629	other_organelle	Paulinella_chromatophora_chromatophore	lysC	aspartate kinase	False			
+othe0630	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0445	hypothetical protein	True	K02340	holA	129.0
+othe0631	other_organelle	Paulinella_chromatophora_chromatophore	infC	translation initiation factor IF-3	True	K02520	infC	256.2
+othe0632	other_organelle	Paulinella_chromatophora_chromatophore	miaA	tRNA delta-2-isopentenylpyrophosphate (IPP) transferase	False			
+othe0633	other_organelle	Paulinella_chromatophora_chromatophore	gyrB	DNA topoisomerase IV subunit B	True	K02470	gyrB	1107.8
+othe0634	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0449	Glutathione peroxidase	False			
+othe0635	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0450	MgtE family, putative magnesium transport protein	False			
+othe0636	other_organelle	Paulinella_chromatophora_chromatophore	rpoD	type II alternative RNA polymerase sigma factor, sigma-70 family protein	False			
+othe0637	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0452	hypothetical protein	False			
+othe0638	other_organelle	Paulinella_chromatophora_chromatophore	ahcY	S-adenosyl-L-homocysteine hydrolase	False			
+othe0639	other_organelle	Paulinella_chromatophora_chromatophore	ssb	single-strand DNA-binding protein	False			
+othe0640	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0455	Rod shape determining protein	False			
+othe0641	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0456	putative rod shape-determining protein	False			
+othe0642	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0457	two component transcriptional regulator, winged helix family protein	False			
+othe0643	other_organelle	Paulinella_chromatophora_chromatophore	lysS	lysyl-tRNA synthetase	False			
+othe0644	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0459	hypothetical protein	False			
+othe0645	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0460	hypothetical protein	False			
+othe0646	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0461	hypothetical protein	False			
+othe0647	other_organelle	Paulinella_chromatophora_chromatophore	smpB	SsrA-binding protein	True	K03664	smpB	180.1
+othe0648	other_organelle	Paulinella_chromatophora_chromatophore	ruvB	Holliday junction DNA helicase RuvB	True	K03551	ruvB	471.6
+othe0649	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0464	TPR repeat protein	False			
+othe0650	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0465	transketolase	False			
+othe0651	other_organelle	Paulinella_chromatophora_chromatophore	fabF	3-oxoacyl-(acyl-carrier-protein) synthase II	False			
+othe0652	other_organelle	Paulinella_chromatophora_chromatophore	acpP	acyl carrier protein	False			
+othe0653	other_organelle	Paulinella_chromatophora_chromatophore	psaC	Photosystem I subunit VII	False			
+othe0654	other_organelle	Paulinella_chromatophora_chromatophore	glmS	D-fructose-6-phosphate amidotransferase	False			
+othe0655	other_organelle	Paulinella_chromatophora_chromatophore	rfbM	GDP-mannose pyrophosphorylase	False			
+othe0656	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0471	16S rRNA-processing protein	True	K02860	16S_RimM	151.2
+othe0657	other_organelle	Paulinella_chromatophora_chromatophore	rnc	putative ribonuclease III	False			
+othe0658	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0474	Kef-type K+ transport system	False			
+othe0659	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0475	hypothetical protein	False			
+othe0660	other_organelle	Paulinella_chromatophora_chromatophore	ho1	Heme oxygenase	False			
+othe0661	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0477	hypothetical protein	False			
+othe0662	other_organelle	Paulinella_chromatophora_chromatophore	pcnB	tRNA nucleotidyltransferase/poly(A) polymerase	False			
+othe0663	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0479	hypothetical protein	False			
+othe0664	other_organelle	Paulinella_chromatophora_chromatophore	galE	UDP-glucose-4-epimerase	False			
+othe0665	other_organelle	Paulinella_chromatophora_chromatophore	hisS	histidyl-tRNA synthetase	True	K01892	hisS	328.9
+othe0666	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0483	hypothetical protein	False			
+othe0667	other_organelle	Paulinella_chromatophora_chromatophore	secA	preprotein translocase, SecA subunit	True	K03070	secA	1249.7
+othe0668	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0485	hypothetical protein	False			
+othe0669	other_organelle	Paulinella_chromatophora_chromatophore	mutS	DNA mismatch repair protein	False			
+othe0670	other_organelle	Paulinella_chromatophora_chromatophore	psbZ	Photosystem II reaction center protein PsbZ	False			
+othe0671	other_organelle	Paulinella_chromatophora_chromatophore	psbJ	photosystem II reaction center protein PsbJ	False			
+othe0672	other_organelle	Paulinella_chromatophora_chromatophore	psbL	cytochrome b559 subunit beta	False			
+othe0673	other_organelle	Paulinella_chromatophora_chromatophore	psbF	cytochrome b559, beta subunit	False			
+othe0674	other_organelle	Paulinella_chromatophora_chromatophore	psbE	cytochrome b559 subunit alpha	False			
+othe0675	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0492	plant photosystem II stability/assembly factor- like protein	False			
+othe0676	other_organelle	Paulinella_chromatophora_chromatophore	ndhC	NADH dehydrogenase alpha subunit	False			
+othe0677	other_organelle	Paulinella_chromatophora_chromatophore	ndhK	NADH dehydrogenase beta subunit	False			
+othe0678	other_organelle	Paulinella_chromatophora_chromatophore	ndhJ	NADH dehydrogenase subunit J	False			
+othe0679	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0497	hypothetical protein	False			
+othe0680	other_organelle	Paulinella_chromatophora_chromatophore	chlD	Magnesium chelatase ATPase subunit D	False			
+othe0681	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0499	possible 2-amino-4-hydroxy-6- hydroxymethyldihydropteridinepyrophosphokinase	False			
+othe0682	other_organelle	Paulinella_chromatophora_chromatophore	envM	enoyl-(acyl-carrier-protein) reductase (NADH)	False			
+othe0683	other_organelle	Paulinella_chromatophora_chromatophore	hisB	imidazoleglycerol-phosphate dehydratase	False			
+othe0684	other_organelle	Paulinella_chromatophora_chromatophore	pyrE	Orotate phosphoribosyltransferase	False			
+othe0685	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0504	hypothetical protein	False			
+othe0686	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0505	Glycosyl transferase WecB/TagA/CpsF	False			
+othe0687	other_organelle	Paulinella_chromatophora_chromatophore	psbK	photosystem II reaction center protein PsbK precursor	False			
+othe0688	other_organelle	Paulinella_chromatophora_chromatophore	tgt	Queuine tRNA-ribosyltransferase	False			
+othe0689	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0508	two-component sensor histidine kinase	False			
+othe0690	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0509	hypothetical protein	False			
+othe0691	other_organelle	Paulinella_chromatophora_chromatophore	purH	phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase	False			
+othe0692	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0511	hypothetical protein	False			
+othe0693	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0512	4-hydroxy-3-methylbut-2-enyl diphosphate reductase	False			
+othe0694	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0513	integral membrane protein MviN	False			
+othe0695	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0514	possible Cytochrome c oxidase subunit Va	False			
+othe0696	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0515	hypothetical protein	False			
+othe0697	other_organelle	Paulinella_chromatophora_chromatophore	gylA	serine hydroxymethyltransferase	False			
+othe0698	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0518	Glycosyl transferase, family 4	False			
+othe0699	other_organelle	Paulinella_chromatophora_chromatophore	leuC	isopropylmalate isomerase large subunit	False			
+othe0700	other_organelle	Paulinella_chromatophora_chromatophore	leuD	3-isopropylmalate dehydratase small subunit	False			
+othe0701	other_organelle	Paulinella_chromatophora_chromatophore	psbI	photosystem II protein I	False			
+othe0702	other_organelle	Paulinella_chromatophora_chromatophore	psbH	photosystem II reaction center protein PsbH	False			
+othe0703	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0523	cob(I)alamin adenosyltransferase	False			
+othe0704	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0524	Deoxycytidine deaminase	False			
+othe0705	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0525	alternative thymidylate synthase	False			
+othe0706	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0526	thioredoxin-like protein TxlA	False			
+othe0707	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0527	hypothetical protein	False			
+othe0708	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0528	Phosphotransferase superclass	False			
+othe0709	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0529	Possible bicarbonate transporter, ICT family	False			
+othe0710	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0530	tRNA (guanine-N(7)-)-methyltransferase	False			
+othe0711	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0531	hypothetical protein	False			
+othe0712	other_organelle	Paulinella_chromatophora_chromatophore	ileS	isoleucyl-tRNA synthetase	True	K01870	ileS	1133.3
+othe0713	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0533	hypothetical protein	False			
+othe0714	other_organelle	Paulinella_chromatophora_chromatophore	bhy	beta-carotene hydroxylase	False			
+othe0715	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0536	glutamyl-tRNA (Gln) amidotransferase subunit C	False			
+othe0716	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0537	hypothetical protein	False			
+othe0717	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0539	hypothetical protein	False			
+othe0718	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0540	hypothetical protein	False			
+othe0719	other_organelle	Paulinella_chromatophora_chromatophore	psbO	Photosystem II manganese-stabilizing polypeptide	False			
+othe0720	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0543	ATP-sulfurylase	False			
+othe0721	other_organelle	Paulinella_chromatophora_chromatophore	ftsH	cell division protein ftsH	False			
+othe0722	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0545	hypothetical protein	False			
+othe0723	other_organelle	Paulinella_chromatophora_chromatophore	aroC	chorismate synthase	False			
+othe0724	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0547	Photosystem q(b) protein	False			
+othe0725	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0548	hypothetical protein	False			
+othe0726	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0549	aspartate aminotransferase	False			
+othe0727	other_organelle	Paulinella_chromatophora_chromatophore	rne	ribonuclease E	False			
+othe0728	other_organelle	Paulinella_chromatophora_chromatophore	pheA	Prephenate dehydratase	False			
+othe0729	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0552	probable sterol-C-methyltransferase	False			
+othe0730	other_organelle	Paulinella_chromatophora_chromatophore	rps10	30S ribosomal protein S10	False			
+othe0731	other_organelle	Paulinella_chromatophora_chromatophore	tufA	elongation factor Tu	False			
+othe0732	other_organelle	Paulinella_chromatophora_chromatophore	fus	elongation factor EF-2	False			
+othe0733	other_organelle	Paulinella_chromatophora_chromatophore	rps7	30S ribosomal protein S7	True	K02992	rpsG_bact	200.5
+othe0734	other_organelle	Paulinella_chromatophora_chromatophore	rps12	30S ribosomal protein S12	False			
+othe0735	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0558	hypothetical protein	False			
+othe0736	other_organelle	Paulinella_chromatophora_chromatophore	lipA	lipoyl synthase	False			
+othe0737	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0560	Proline-rich region	False			
+othe0738	other_organelle	Paulinella_chromatophora_chromatophore	psaA	Photosystem I psaA	False			
+othe0739	other_organelle	Paulinella_chromatophora_chromatophore	psaB	photosystem I core protein PsaB	False			
+othe0740	other_organelle	Paulinella_chromatophora_chromatophore	psaL	Photosystem I reaction centre subunit XI PsaL	False			
+othe0741	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0564	hypothetical protein	False			
+othe0742	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0565	hypothetical protein	False			
+othe0743	other_organelle	Paulinella_chromatophora_chromatophore	alr	alanine racemase	False			
+othe0744	other_organelle	Paulinella_chromatophora_chromatophore	prfA	peptide chain release factor 1	True	K02835	prfA	507.7
+othe0745	other_organelle	Paulinella_chromatophora_chromatophore	rpl31	50S ribosomal protein L31	False			
+othe0746	other_organelle	Paulinella_chromatophora_chromatophore	rps9	30S ribosomal protein S9	True	K02996	Ribosomal_S9	176.2
+othe0747	other_organelle	Paulinella_chromatophora_chromatophore	rpl13	50S ribosomal protein L13	True	K02871	rplM_bact	245.3
+othe0748	other_organelle	Paulinella_chromatophora_chromatophore	truA	tRNA pseudouridine synthase A	False			
+othe0749	other_organelle	Paulinella_chromatophora_chromatophore	rpl17	50S ribosomal protein L17	True	K02879	L17	196.6
+othe0750	other_organelle	Paulinella_chromatophora_chromatophore	rpoA	DNA-directed RNA polymerase alpha subunit	True	K03040	rpoA	332.6
+othe0751	other_organelle	Paulinella_chromatophora_chromatophore	rps11	30S ribosomal protein S11	True	K02948	uS11_bact	198.2
+othe0752	other_organelle	Paulinella_chromatophora_chromatophore	rps13	30S ribosomal protein S13	False			
+othe0753	other_organelle	Paulinella_chromatophora_chromatophore	rpl36	50S ribosomal protein L36	False			
+othe0754	other_organelle	Paulinella_chromatophora_chromatophore	adk	Adenylate kinase	False			
+othe0755	other_organelle	Paulinella_chromatophora_chromatophore	secY	preprotein translocase SecY	True	K03076	3a0501s007	453.1
+othe0756	other_organelle	Paulinella_chromatophora_chromatophore	rpl15	50S ribosomal protein L15	True	K02876	rplO_bact	170.8
+othe0757	other_organelle	Paulinella_chromatophora_chromatophore	rps5	30S ribosomal protein S5	True	K02988	rpsE_bact	207.6
+othe0758	other_organelle	Paulinella_chromatophora_chromatophore	rpl18	50S ribosomal protein L18	False			
+othe0759	other_organelle	Paulinella_chromatophora_chromatophore	rpl6	50S ribosomal protein L6	False			
+othe0760	other_organelle	Paulinella_chromatophora_chromatophore	rps8	30S ribosomal protein S8	True	K02994	Ribosomal_S8	180.1
+othe0761	other_organelle	Paulinella_chromatophora_chromatophore	rpl5	50S ribosomal protein L5	False			
+othe0762	other_organelle	Paulinella_chromatophora_chromatophore	rpl24	50S ribosomal protein L24	True	K02895	rplX_bact	108.4
+othe0763	other_organelle	Paulinella_chromatophora_chromatophore	rpl14	50S ribosomal protein L14	False			
+othe0764	other_organelle	Paulinella_chromatophora_chromatophore	rps17	30S ribosomal protein S17	False			
+othe0765	other_organelle	Paulinella_chromatophora_chromatophore	rpl29	50S ribosomal protein L29	False			
+othe0766	other_organelle	Paulinella_chromatophora_chromatophore	rpl16	50S ribosomal protein L16	True	K02878	rplP_bact	206.4
+othe0767	other_organelle	Paulinella_chromatophora_chromatophore	rps3	30S ribosomal protein S3	False			
+othe0768	other_organelle	Paulinella_chromatophora_chromatophore	rpl22	50S ribosomal protein L22	True	K02890	rplV_bact	141.1
+othe0769	other_organelle	Paulinella_chromatophora_chromatophore	rps19	30S ribosomal protein S19	False			
+othe0770	other_organelle	Paulinella_chromatophora_chromatophore	rpl2	50S ribosomal protein L2	True	K02886	rplB_bact	379.9
+othe0771	other_organelle	Paulinella_chromatophora_chromatophore	rpl23	50S ribosomal protein L23	False			
+othe0772	other_organelle	Paulinella_chromatophora_chromatophore	rpl4	50S ribosomal protein L4	True	K02926	rplD_bact	239.9
+othe0773	other_organelle	Paulinella_chromatophora_chromatophore	rpl3	50S ribosomal protein L3	True	K02906	L3_bact	288.7
+othe0774	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0598	hypothetical protein	False			
+othe0775	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0599	putative ldpA protein	False			
+othe0776	other_organelle	Paulinella_chromatophora_chromatophore	ycf45	hypothetical protein	False			
+othe0777	other_organelle	Paulinella_chromatophora_chromatophore	recA	recombinase A	True	K03553	tigrfam_recA	637.7
+othe0778	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0603	hypothetical protein	False			
+othe0779	other_organelle	Paulinella_chromatophora_chromatophore	tyrA	prephenate dehydrogenase	False			
+othe0780	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0605	hypothetical protein	False			
+othe0781	other_organelle	Paulinella_chromatophora_chromatophore	cobA	cob(I)yrinic acid a,c-diamide adenosyltransferase	False			
+othe0782	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0607	S-adenosylmethionine decarboxylase proenzyme	False			
+othe0783	other_organelle	Paulinella_chromatophora_chromatophore	recF	putative DNA repair and genetic recombination protein RecF	False			
+othe0784	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0610	hypothetical protein	False			
+othe0785	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0611	hypothetical protein	False			
+othe0786	other_organelle	Paulinella_chromatophora_chromatophore	trpE	Anthranilate synthase	False			
+othe0787	other_organelle	Paulinella_chromatophora_chromatophore	psaD	Photosystem I reaction center subunit II (PsaD)	False			
+othe0788	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0614	hypothetical protein	False			
+othe0789	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0615	hypothetical protein	False			
+othe0790	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0616	MRP protein-like protein	False			
+othe0791	other_organelle	Paulinella_chromatophora_chromatophore	hemF	coproporphyrinogen III oxidase	False			
+othe0792	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0618	hypothetical protein	False			
+othe0793	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0619	hypothetical protein	False			
+othe0794	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0621	hypothetical protein	False			
+othe0795	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0623	putative bifunctional enzyme; pantothenate synthetase/cytidylatekinase	False			
+othe0796	other_organelle	Paulinella_chromatophora_chromatophore	cpcF	phycocyanin alpha phycocyanobilin lyase; CpcF	False			
+othe0797	other_organelle	Paulinella_chromatophora_chromatophore	cpcE	phycocyanin alpha phycocyanobilin lyase; CpcE	False			
+othe0798	other_organelle	Paulinella_chromatophora_chromatophore	cpcA	Phycocyanin, alpha subunit	False			
+othe0799	other_organelle	Paulinella_chromatophora_chromatophore	cpcB	phycocyanin beta subunit	False			
+othe0800	other_organelle	Paulinella_chromatophora_chromatophore	cpcC	phycobilisome linker polypeptide	False			
+othe0801	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0629	hypothetical protein	False			
+othe0802	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0631	Putative carbohydrate kinase, FGGY family protein	False			
+othe0803	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0632	hypothetical protein	False			
+othe0804	other_organelle	Paulinella_chromatophora_chromatophore	rps1	30S ribosomal protein S1	True	K02945	rpsA	301.8
+othe0805	other_organelle	Paulinella_chromatophora_chromatophore	psbT	Photosystem II reaction center T protein psbT	False			
+othe0806	other_organelle	Paulinella_chromatophora_chromatophore	psbB	photosystem II chlorophyll-binding protein	False			
+othe0807	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0636	possible ferredoxin (2Fe-2S)	False			
+othe0808	other_organelle	Paulinella_chromatophora_chromatophore	psbM	photosystem II protein	False			
+othe0809	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0638	hypothetical protein	False			
+othe0810	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0639	modification methylase, HemK family protein	False			
+othe0811	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0640	Putative translation factor (SUA5)	False			
+othe0812	other_organelle	Paulinella_chromatophora_chromatophore	minE	possible septum site-determining protein MinE	False			
+othe0813	other_organelle	Paulinella_chromatophora_chromatophore	minD	putative septum site-determining protein MinD	False			
+othe0814	other_organelle	Paulinella_chromatophora_chromatophore	minC	possible septum site-determining protein	False			
+othe0815	other_organelle	Paulinella_chromatophora_chromatophore	ctpA	PDZ domain (also known as DHR or GLGF):Tail specific protease	False			
+othe0816	other_organelle	Paulinella_chromatophora_chromatophore	petB	cytochrome b6	False			
+othe0817	other_organelle	Paulinella_chromatophora_chromatophore	petD	Cytochrome b6-f complex subunit 4 (17 kDa polypeptide)	False			
+othe0818	other_organelle	Paulinella_chromatophora_chromatophore	def	peptide deformylase	False			
+othe0819	other_organelle	Paulinella_chromatophora_chromatophore	nifS	putative cysteine desulfurase or selenocysteine lyase	False			
+othe0820	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0655	ABC transporter, membrane component	False			
+othe0821	other_organelle	Paulinella_chromatophora_chromatophore	sufC	FeS assembly ATPase SufC	False			
+othe0822	other_organelle	Paulinella_chromatophora_chromatophore	sufB	FeS assembly protein SufB	False			
+othe0823	other_organelle	Paulinella_chromatophora_chromatophore	ftrC	ferredoxin-thioredoxin reductase catalytic chain	False			
+othe0824	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0659	hypothetical protein	False			
+othe0825	other_organelle	Paulinella_chromatophora_chromatophore	cpcG	phycobilisome rod-core linker polypeptide cpcG (L-RC 28.5)	False			
+othe0826	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0661	hypothetical protein	False			
+othe0827	other_organelle	Paulinella_chromatophora_chromatophore	cysH	phosphoadenosine phosphosulfate reductase	False			
+othe0828	other_organelle	Paulinella_chromatophora_chromatophore	ndh	putative NADH dehydrogenase, transport associated	False			
+othe0829	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0664	putative sodium/sulfate transporter, DASS family protein	False			
+othe0830	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0665	possible sodium transporter, Trk family protein	False			
+othe0831	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0666	putative potassium channel, VIC family protein	False			
+othe0832	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0667	hypothetical protein	False			
+othe0833	other_organelle	Paulinella_chromatophora_chromatophore	rps21	30S ribosomal protein S21	False			
+othe0834	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0669	ATPase	False			
+othe0835	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0670	hypothetical protein	False			
+othe0836	other_organelle	Paulinella_chromatophora_chromatophore	psbX	Photosystem II PsbX protein	False			
+othe0837	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0672	YGGT family, conserved hypothetical integral membrane protein	False			
+othe0838	other_organelle	Paulinella_chromatophora_chromatophore	accC	acetyl-CoA carboxylase	False			
+othe0839	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0675	hypothetical protein	False			
+othe0840	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0676	Chromosome segregation protein	False			
+othe0841	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0677	Putative RNA methylase family protein	False			
+othe0842	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0678	Heat shock protein DnaJ-like protein	False			
+othe0843	other_organelle	Paulinella_chromatophora_chromatophore	hemB	delta-aminolevulinic acid dehydratase	False			
+othe0844	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0680	possible ring-cleaving dioxygenase	False			
+othe0845	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0681	GTP1/Obg family GTP-binding protein	False			
+othe0846	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0682	ATPase	False			
+othe0847	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0683	hypothetical protein	False			
+othe0848	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0684	hypothetical protein	False			
+othe0849	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0685	hypothetical protein	False			
+othe0850	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0686	Photosystem q(b) protein	False			
+othe0851	other_organelle	Paulinella_chromatophora_chromatophore	menB	Naphthoate synthase	False			
+othe0852	other_organelle	Paulinella_chromatophora_chromatophore	menD	Menaquinone biosynthesis protein	False			
+othe0853	other_organelle	Paulinella_chromatophora_chromatophore	lepB	Peptidase S26A, signal peptidase I	False			
+othe0854	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0691	hypothetical protein	False			
+othe0855	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0692	Carboxylyase-related protein	False			
+othe0856	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0693	2-phosphosulfolactate phosphatase	False			
+othe0857	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0694	Cell wall hydrolase/autolysin	False			
+othe0858	other_organelle	Paulinella_chromatophora_chromatophore	murI	Glutamate racemase	False			
+othe0859	other_organelle	Paulinella_chromatophora_chromatophore	preA	polyprenyl synthetase; solanesyl diphosphate synthase (sds)	False			
+othe0860	other_organelle	Paulinella_chromatophora_chromatophore	murD	UDP-N-acetylmuramoyl-L-alanyl-D- glutamatesynthetase	True	K01925	murD	406.0
+othe0861	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0699	hypothetical protein	False			
+othe0862	other_organelle	Paulinella_chromatophora_chromatophore	petF	Ferredoxin (2Fe-2S)	False			
+othe0863	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0701	hypothetical protein	False			
+othe0864	other_organelle	Paulinella_chromatophora_chromatophore	psbV	Cytochrome c-550	False			
+othe0865	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0703	Ribonuclease Z	False			
+othe0866	other_organelle	Paulinella_chromatophora_chromatophore	truB	putative tRNA pseudouridine 55 synthase	True	K03177	TruB	284.5
+othe0867	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0705	hypothetical protein	False			
+othe0868	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0706	hypothetical protein	False			
+othe0869	other_organelle	Paulinella_chromatophora_chromatophore	rpl27	50S ribosomal protein L27	False			
+othe0870	other_organelle	Paulinella_chromatophora_chromatophore	rpl21	50S ribosomal protein L21	True	K02888	L21	110.2
+othe0871	other_organelle	Paulinella_chromatophora_chromatophore	dfr	multi-sensor signal transduction histidine kinase	False			
+othe0872	other_organelle	Paulinella_chromatophora_chromatophore	fabZ	(3R)-hydroxymyristoyl ACP dehydratase	False			
+othe0873	other_organelle	Paulinella_chromatophora_chromatophore	lap	leucyl aminopeptidase	False			
+othe0874	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0712	hypothetical protein	False			
+othe0875	other_organelle	Paulinella_chromatophora_chromatophore	tyrS	tyrosyl-tRNA synthetase	False			
+othe0876	other_organelle	Paulinella_chromatophora_chromatophore	pyrF	orotidine 5'-phosphate decarboxylase	False			
+othe0877	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0715	Glycosyl transferase group 1	False			
+othe0878	other_organelle	Paulinella_chromatophora_chromatophore	recO	Recombination protein O (RecO)	False			
+othe0879	other_organelle	Paulinella_chromatophora_chromatophore	deoC	Putative deoxyribose-phosphate aldolase (DeoC)	False			
+othe0880	other_organelle	Paulinella_chromatophora_chromatophore	lipB	lipoate-protein ligase B	False			
+othe0881	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0720	putative long-chain-fatty-acid--CoA ligase	False			
+othe0882	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0721	hypothetical protein	False			
+othe0883	other_organelle	Paulinella_chromatophora_chromatophore	odhB	dihydrolipoamide acetyltransferase	False			
+othe0884	other_organelle	Paulinella_chromatophora_chromatophore	queA	Queuosine biosynthesis protein	False			
+othe0885	other_organelle	Paulinella_chromatophora_chromatophore	rps4	30S ribosomal protein S4	False			
+othe0886	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0725	ribonucleotide reductase (Class II)	False			
+othe0887	other_organelle	Paulinella_chromatophora_chromatophore	murE	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6- diaminopimelate ligase	False			
+othe0888	other_organelle	Paulinella_chromatophora_chromatophore	ycf46	AAA ATPase superfamily:AAA-protein	False			
+othe0889	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0728	putative inner membrane protein translocase component YidC	False			
+othe0890	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0729	hypothetical protein	False			
+othe0891	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0730	bacterial ribonuclease P protein component of ribozyme	False			
+othe0892	other_organelle	Paulinella_chromatophora_chromatophore	rpl34	50S ribosomal protein L34	False			
+othe0893	other_organelle	Paulinella_chromatophora_chromatophore	aroH	chorismate mutase	False			
+othe0894	other_organelle	Paulinella_chromatophora_chromatophore	sppA	signal peptide peptidase SppA (protease IV)	False			
+othe0895	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0734	putative SMR family transporter, possible pecM- like protein	False			
+othe0896	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0735	putative UDP-glucose:tetrahydrobiopterin glucosyltransferase	False			
+othe0897	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0736	hypothetical protein	False			
+othe0898	other_organelle	Paulinella_chromatophora_chromatophore	im30	chloroplast membrane-associated 30 kD protein-like protein	False			
+othe0899	other_organelle	Paulinella_chromatophora_chromatophore	trxA	thioredoxin	False			
+othe0900	other_organelle	Paulinella_chromatophora_chromatophore	birA	putative Biotin--acetyl-CoA-carboxylase ligase	False			
+othe0901	other_organelle	Paulinella_chromatophora_chromatophore	ndhB	NAD(P)H-quinone oxidoreductase subunit 2	False			
+othe0902	other_organelle	Paulinella_chromatophora_chromatophore	topA	DNA topoisomerase I	False			
+othe0903	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0742	hypothetical protein	False			
+othe0904	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0743	hypothetical protein	False			
+othe0905	other_organelle	Paulinella_chromatophora_chromatophore	ctaE	possible cytochrome c oxidase subunit III	False			
+othe0906	other_organelle	Paulinella_chromatophora_chromatophore	ctaD	cytochrome c oxidase subunit I	False			
+othe0907	other_organelle	Paulinella_chromatophora_chromatophore	ctaC	possible cytochrome c oxidase subunit II	False			
+othe0908	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0747	hypothetical protein	False			
+othe0909	other_organelle	Paulinella_chromatophora_chromatophore	ctaB	putative protoheme IX farnesyltransferase	False			
+othe0910	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0749	putative multidrug efflux ABC transporter	False			
+othe0911	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0750	putative multidrug efflux ABC transporter	False			
+othe0912	other_organelle	Paulinella_chromatophora_chromatophore	fabG	3-oxoacyl-(acyl-carrier-protein) reductase	False			
+othe0913	other_organelle	Paulinella_chromatophora_chromatophore	ispD	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase	False			
+othe0914	other_organelle	Paulinella_chromatophora_chromatophore	ubiA	probable 4-hydroxybenzoate- octaprenyltransferase	False			
+othe0915	other_organelle	Paulinella_chromatophora_chromatophore	lgt	prolipoprotein diacylglyceryl transferase	False			
+othe0916	other_organelle	Paulinella_chromatophora_chromatophore	petA	apocytochrome f precursor	False			
+othe0917	other_organelle	Paulinella_chromatophora_chromatophore	petC	plastoquinol--plastocyanin reductase	False			
+othe0918	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0757	Sec-independent protein translocase TatC	False			
+othe0919	other_organelle	Paulinella_chromatophora_chromatophore	gmk	Guanylate kinase	True	K00942	guanyl_kin	234.3
+othe0920	other_organelle	Paulinella_chromatophora_chromatophore	psaJ	photosystem I reaction center subunit IX	False			
+othe0921	other_organelle	Paulinella_chromatophora_chromatophore	psaF	Photosystem I reaction center subunit III (PsaF)	False			
+othe0922	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0761	probable o-sialoglycoprotein endopeptidase	True	K25706	T6A_TsaD_YgjD	448.7
+othe0923	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0762	UDP-N-acetylglucosamine 2-epimerase	False			
+othe0924	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0763	hypothetical protein	False			
+othe0925	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0764	possible SufE protein	False			
+othe0926	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0765	hypothetical protein	False			
+othe0927	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0766	Holliday junction resolvase RuvC	False			
+othe0928	other_organelle	Paulinella_chromatophora_chromatophore	chlI	Magnesium chelatase ATPase subunit I	False			
+othe0929	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0768	possible beta-lactamase family protein	False			
+othe0930	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0769	probable tRNA/rRNA methyltransferase	False			
+othe0931	other_organelle	Paulinella_chromatophora_chromatophore	petG	cytochrome b6-f complex subunit V	False			
+othe0932	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0771	hypothetical protein	True	K08316	TIGR00095	155.1
+othe0933	other_organelle	Paulinella_chromatophora_chromatophore	trxA	Thioredoxin	False			
+othe0934	other_organelle	Paulinella_chromatophora_chromatophore	guaB	inositol-5-monophosphate dehydrogenase	False			
+othe0935	other_organelle	Paulinella_chromatophora_chromatophore	gyrA	DNA gyrase subunit A	True	K02469	gyrA	1230.6
+othe0936	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0775	lycopene cyclase	False			
+othe0937	other_organelle	Paulinella_chromatophora_chromatophore	leuA	2-isopropylmalate synthase	False			
+othe0938	other_organelle	Paulinella_chromatophora_chromatophore	folD	Methylenetetrahydrofolate dehydrogenase (NADP+)	False			
+othe0939	other_organelle	Paulinella_chromatophora_chromatophore	crtE	geranylgeranyl pyrophosphate synthase	False			
+othe0940	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0779	hypothetical protein	False			
+othe0941	other_organelle	Paulinella_chromatophora_chromatophore	petH	ferredoxin--NADP reductase (FNR)	False			
+othe0942	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0781	hypothetical protein	False			
+othe0943	other_organelle	Paulinella_chromatophora_chromatophore	prsA	ribose-phosphate pyrophosphokinase	False			
+othe0944	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0784	possible LytR-membrane bound transcriptional regulator	False			
+othe0945	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0785	hypothetical protein	False			
+othe0946	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0786	Pseudouridine synthase, Rsu	False			
+othe0947	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0787	hypothetical protein	False			
+othe0948	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0788	possible kinase	False			
+othe0949	other_organelle	Paulinella_chromatophora_chromatophore	cad	Orn/Lys/Arg decarboxylase family 1	False			
+othe0950	other_organelle	Paulinella_chromatophora_chromatophore	cdsA	Phosphatidate cytidylyltransferase:Putative integral membrane protein	False			
+othe0951	other_organelle	Paulinella_chromatophora_chromatophore	gldA	putative glycerol dehydrogenase	False			
+othe0952	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0792	endopeptidase Clp ATP-binding chain C	False			
+othe0953	other_organelle	Paulinella_chromatophora_chromatophore	rimI	putative ribosomal-protein-alanine acetyltransferase	False			
+othe0954	other_organelle	Paulinella_chromatophora_chromatophore	lysA	diaminopimelate decarboxylase	False			
+othe0955	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0795	hypothetical protein	False			
+othe0956	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0796	Undecaprenyl pyrophosphate synthetase (UPPS)	False			
+othe0957	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0797	hypothetical protein	False			
+othe0958	other_organelle	Paulinella_chromatophora_chromatophore	recR	RecR protein	True	K06187	recR	316.7
+othe0959	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0799	Photosystem II oxygen evolving complex protein PsbP	False			
+othe0960	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0800	hypothetical protein	False			
+othe0961	other_organelle	Paulinella_chromatophora_chromatophore	deaD	putative ATP-dependent RNA helicase	False			
+othe0962	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0802	hypothetical protein	False			
+othe0963	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0803	hypothetical protein	False			
+othe0964	other_organelle	Paulinella_chromatophora_chromatophore	ubiH	possible 2-octaprenyl-6-methoxyphenol 4- monoxygenase; UbiH	False			
+othe0965	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0805	hypothetical protein	False			
+othe0966	other_organelle	Paulinella_chromatophora_chromatophore	dapB	dihydrodipicolinate reductase	False			
+othe0967	other_organelle	Paulinella_chromatophora_chromatophore	chlH	cobaltochelatase	False			
+othe0968	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0808	dihydropteroate synthase	False			
+othe0969	other_organelle	Paulinella_chromatophora_chromatophore	tpi	triosephosphate isomerase	False			
+othe0970	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0810	hypothetical protein	False			
+othe0971	other_organelle	Paulinella_chromatophora_chromatophore	carB	carbamoyl-phosphate synthase, large subunit	False			
+othe0972	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0812	hypothetical protein	False			
+othe0973	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0813	putative iojap protein	True	K09710	rsfS_iojap_ybeB	142.8
+othe0974	other_organelle	Paulinella_chromatophora_chromatophore	ycf36	hypothetical protein	False			
+othe0975	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0815	hypothetical protein	False			
+othe0976	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0817	small-conductance mechanosensitive channel	False			
+othe0977	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0818	Glucose-methanol-choline (GMC) oxidoreductase:NAD binding site	False			
+othe0978	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0819	hypothetical protein	False			
+othe0979	other_organelle	Paulinella_chromatophora_chromatophore	rbpA	RNA-binding protein RbpD	False			
+othe0980	other_organelle	Paulinella_chromatophora_chromatophore	ycf32	hypothetical protein	False			
+othe0981	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0824	Carotenoid isomerase	False			
+othe0982	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0825	two-component response regulator	False			
+othe0983	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0826	Glutaredoxin-related protein	False			
+othe0984	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0827	BolA-like protein	False			
+othe0985	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0828	hypothetical protein	False			
+othe0986	other_organelle	Paulinella_chromatophora_chromatophore	pdxJ	pyridoxal phosphate biosynthetic protein	False			
+othe0987	other_organelle	Paulinella_chromatophora_chromatophore	ycf54	hypothetical protein	False			
+othe0988	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0832	ribonucleotide reductase (Class II)	False			
+othe0989	other_organelle	Paulinella_chromatophora_chromatophore	prfC	peptide chain release factor 3	False			
+othe0990	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0834	possible ABC transporter, ATP-binding component	False			
+othe0991	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0835	hypothetical protein	False			
+othe0992	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0836	hypothetical protein	False			
+othe0993	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0837	hypothetical protein	False			
+othe0994	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0838	hypothetical protein	False			
+othe0995	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0839	hypothetical protein	False			
+othe0996	other_organelle	Paulinella_chromatophora_chromatophore	gcpE	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase	False			
+othe0997	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0841	hypothetical protein	False			
+othe0998	other_organelle	Paulinella_chromatophora_chromatophore	fmt	methionyl-tRNA formyltransferase	True	K00604	fmt	265.3
+othe0999	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0843	possible modulator of DNA gyrase	False			
+othe1000	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0844	putative modulator of DNA gyrase; TldD	False			
+othe1001	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0845	Magnesium-protoporphyrin IX monomethyl ester aerobic oxidative cyclase	False			
+othe1002	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0846	hypothetical protein	False			
+othe1003	other_organelle	Paulinella_chromatophora_chromatophore	ubiX	putative 3-octaprenyl-4-hydroxybenzoate carboxy- lyase	False			
+othe1004	other_organelle	Paulinella_chromatophora_chromatophore	zam	putative acetazolamide conferring resistance protein Zam	False			
+othe1005	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0849	hypothetical protein	False			
+othe1006	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0850	hypothetical protein	False			
+othe1007	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0851	hypothetical protein	False			
+othe1008	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0852	hypothetical protein	False			
+othe1009	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0853	hypothetical protein	False			
+othe1010	other_organelle	Paulinella_chromatophora_chromatophore	rpl32	50S ribosomal protein L32	False			
+othe1011	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0855	hypothetical protein	False			
+othe1012	other_organelle	Paulinella_chromatophora_chromatophore	cbbA	fructose-bisphosphate aldolase	False			
+othe1013	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0857	hypothetical protein	False			
+othe1014	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0858	hypothetical protein	False			
+othe1015	other_organelle	Paulinella_chromatophora_chromatophore	psbA	Photosystem q(b) protein	False			
+othe1016	other_organelle	Paulinella_chromatophora_chromatophore	priA	primosomal protein N' (replication factor Y)	False			
+othe1017	other_organelle	Paulinella_chromatophora_chromatophore	rpoDI	RNA polymerase sigma factor	False			
+othe1018	other_organelle	Paulinella_chromatophora_chromatophore	hemC	porphobilinogen deaminase	False			
+othe1019	other_organelle	Paulinella_chromatophora_chromatophore	ppa	putative inorganic pyrophosphatase	False			
+othe1020	other_organelle	Paulinella_chromatophora_chromatophore	clpB	ATPase	False			
+othe1021	other_organelle	Paulinella_chromatophora_chromatophore	petE	plastocyanin precursor	False			
+othe1022	other_organelle	Paulinella_chromatophora_chromatophore	hemE	uroporphyrinogen decarboxylase	False			
+othe1023	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0867	hypothetical protein	False			
+othe1024	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0868	hypothetical protein	False			
+othe1025	other_organelle	Paulinella_chromatophora_chromatophore	proA	gamma-glutamyl phosphate reductase	False			
+othe1026	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0870	possible dihydroneopterin aldolase	False			
+othe1027	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0871	NAD(P)H-quinone oxidoreductase subunit 4	False			
+othe1028	other_organelle	Paulinella_chromatophora_chromatophore	thrB	Homoserine kinase	False			
+othe1029	other_organelle	Paulinella_chromatophora_chromatophore	glk	Putative glucokinase	False			
+othe1030	other_organelle	Paulinella_chromatophora_chromatophore	thrS	Threonyl-tRNA synthetase, class IIa	False			
+othe1031	other_organelle	Paulinella_chromatophora_chromatophore	trpS	tryptophanyl-tRNA synthetase	False			
+othe1032	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0876	hypothetical protein	False			
+othe1033	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0878	hypothetical protein	False			
+othe1034	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0879	hypothetical protein	False			
+othe1035	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0880	hypothetical protein	False			
+othe1036	other_organelle	Paulinella_chromatophora_chromatophore	purA	adenylosuccinate synthetase	False			
+othe1037	other_organelle	Paulinella_chromatophora_chromatophore	psbZ	possible Photosystem II Psb27 protein	False			
+othe1038	other_organelle	Paulinella_chromatophora_chromatophore	proS	prolyl-tRNA synthetase	False			
+othe1039	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0884	possible ferredoxin (2Fe-2S)	False			
+othe1040	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0885	Possible membrane associated protease	False			
+othe1041	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0886	hypothetical protein	False			
+othe1042	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0887	putative peptidoglycan synthetase (pbp transpeptidase domain)	False			
+othe1043	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0888	transaldolase	False			
+othe1044	other_organelle	Paulinella_chromatophora_chromatophore	frr	ribosome releasing factor	True	K02838	frr	207.5
+othe1045	other_organelle	Paulinella_chromatophora_chromatophore	pyrH	uridylate kinase	False			
+othe1046	other_organelle	Paulinella_chromatophora_chromatophore	hemH	ferrochelatase	False			
+othe1047	other_organelle	Paulinella_chromatophora_chromatophore	ilvG	acetolactate synthase III large subunit	False			
+othe1048	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0893	hypothetical protein	False			
+othe1049	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0894	30S ribosomal protein S1-like B, putative	True	K02945	rpsA	225.0
+othe1050	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0895	creatininase	False			
+othe1051	other_organelle	Paulinella_chromatophora_chromatophore	accA	acetyl-CoA carboxylase alpha subunit	False			
+othe1052	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0897	short chain dehydrogenase	False			
+othe1053	other_organelle	Paulinella_chromatophora_chromatophore	folE	GTP cyclohydrolase I	False			
+othe1054	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0899	hypothetical protein	False			
+othe1055	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0900	hypothetical protein	False			
+othe1056	other_organelle	Paulinella_chromatophora_chromatophore	pcr	protochlorophyllide oxidoreductase	False			
+othe1057	other_organelle	Paulinella_chromatophora_chromatophore	chlL	light-independent protochlorophyllide reductase, iron-sulfur ATP-binding protein	False			
+othe1058	other_organelle	Paulinella_chromatophora_chromatophore	chlB	light-independent protochlorophyllide reductase subunit B	False			
+othe1059	other_organelle	Paulinella_chromatophora_chromatophore	chlN	light-independent protochlorophyllide reductase subunit N	False			
+othe1060	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0905	hypothetical protein	False			
+othe1061	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0906	Ham1 protein-like protein	False			
+othe1062	other_organelle	Paulinella_chromatophora_chromatophore	ccmK	carboxysome shell peptide	False			
+othe1063	other_organelle	Paulinella_chromatophora_chromatophore	rbcL	Ribulose 1,5-bisphosphate carboxylase large subunit	False			
+othe1064	other_organelle	Paulinella_chromatophora_chromatophore	rbcS	Ribulose bisphosphate carboxylase, small chain	False			
+othe1065	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0910	carboxysome shell protein	False			
+othe1066	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0911	Carboxysome shell polypeptide	False			
+othe1067	other_organelle	Paulinella_chromatophora_chromatophore	ccmL	Putative carboxysome peptide A	False			
+othe1068	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0913	Putative carboxysome peptide B	False			
+othe1069	other_organelle	Paulinella_chromatophora_chromatophore	bfr	bacterioferritin	False			
+othe1070	other_organelle	Paulinella_chromatophora_chromatophore	ndhF	NADH dehydrogenase subunit L	False			
+othe1071	other_organelle	Paulinella_chromatophora_chromatophore	ndhD	NADH dehydrogenase I chain 4 (or M)	False			
+othe1072	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0917	CO2 hydration	False			
+othe1073	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0918	hypothetical protein	False			
+othe1074	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0919	hypothetical protein	False			
+othe1075	other_organelle	Paulinella_chromatophora_chromatophore	hisG	ATP phosphoribosyltransferase	False			
+othe1076	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0921	ATPase	False			
+othe1077	other_organelle	Paulinella_chromatophora_chromatophore	PCC_0922	possible acetyltransferase	False			
+othe1078	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp01	ribosomal protein S4	False			
+othe1079	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp02	ribosomal protein L4	False			
+othe1080	other_organelle	Toxoplasma_gondii_apicoplast	rpl2	ribosomal protein L2	True	K02886	rplB_bact	176.8
+othe1081	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp04	ribosomal protein S19	False			
+othe1082	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp05	ribosomal protein S3	False			
+othe1083	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp06	ribosomal protein L16	False			
+othe1084	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp07	ribosomal protein S17	False			
+othe1085	other_organelle	Toxoplasma_gondii_apicoplast	rpl14	ribosomal protein L14	False			
+othe1086	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp09	ribosomal protein L6	False			
+othe1087	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp10	ribosomal protein S5	False			
+othe1088	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp11	ribosomal protein L36	False			
+othe1089	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp12	ribosomal protein S11	False			
+othe1090	other_organelle	Toxoplasma_gondii_apicoplast	rps12	ribosomal protein S12	False			
+othe1091	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp14	ribosomal protein S7	False			
+othe1092	other_organelle	Toxoplasma_gondii_apicoplast	tufA	elongation factor Tu	False			
+othe1093	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp16	ORF B	False			
+othe1094	other_organelle	Toxoplasma_gondii_apicoplast	rpl11	ribosomal protein L11	False			
+othe1095	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp18	ORF F	False			
+othe1096	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp19	ORF E	False			
+othe1097	other_organelle	Toxoplasma_gondii_apicoplast	clpC	Clp protease ATP binding subunit	False			
+othe1098	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp21	ORF C	False			
+othe1099	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp22	ORF D	False			
+othe1100	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp23	ribosomal protein S2	False			
+othe1101	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp24	RNA polymerase beta' chain	False			
+othe1102	other_organelle	Toxoplasma_gondii_apicoplast	TogoCp25	RNA polymerase beta chain	True	K03043	rpoB	639.1
+othe1103	other_organelle	Toxoplasma_gondii_apicoplast	ycf24	putative ABC transporter	False			
