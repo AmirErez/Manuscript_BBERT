@@ -1,0 +1,1001 @@
+cds_id	category	organism	gene	product	nt_len
+bact00001	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	hypothetical protein	558
+bact00002	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	minE	cell division topological specificity factor MinE	267
+bact00003	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	LysR family transcriptional regulator	939
+bact00004	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	ribD	bifunctional diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino)uracil reductase RibD	1113
+bact00005	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	msrA	peptide-methionine (S)-S-oxide reductase MsrA	546
+bact00006	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	nucleoside recognition domain-containing protein	1254
+bact00007	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	class I SAM-dependent methyltransferase	930
+bact00008	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	flhC	flagellar transcriptional regulator FlhC	540
+bact00009	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	pyrE	orotate phosphoribosyltransferase	711
+bact00010	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	CoA transferase subunit A	708
+bact00011	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	NAD(P)H-dependent glycerol-3-phosphate dehydrogenase	993
+bact00012	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	Bug family tripartite tricarboxylate transporter substrate binding protein	993
+bact00013	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	AI-2E family transporter	1059
+bact00014	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	phnC	phosphonate ABC transporter ATP-binding protein	855
+bact00015	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	HesA/MoeB/ThiF family protein	765
+bact00016	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	TniB family NTP-binding protein	999
+bact00017	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	amidase	1347
+bact00018	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	DsbC family protein	711
+bact00019	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	vacuolar-type H+ATPase subunit A	393
+bact00020	bacteria_ctrl	[Acidovorax]_ebreus_TPSY	NA	site-specific DNA-methyltransferase	1416
+bact00021	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	HAD family hydrolase	666
+bact00022	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	amino acid ABC transporter permease	759
+bact00023	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	phnT	2-aminoethylphosphonate ABC transport system ATP-binding subunit PhnT	1110
+bact00024	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	fimbria/pilus outer membrane usher protein	2532
+bact00025	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	ptsJ	MocR-like B6 salvage transcription factor PtsJ	1308
+bact00026	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	psiE	phosphate-starvation-inducible protein PsiE	411
+bact00027	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	truD	tRNA pseudouridine(13) synthase TruD	1050
+bact00028	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	MFS transporter	1203
+bact00029	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	helix-turn-helix domain-containing protein	189
+bact00030	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	ptsI	phosphoenolpyruvate-protein phosphotransferase PtsI	1728
+bact00031	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	putA	trifunctional transcriptional regulator/proline dehydrogenase/L-glutamate gamma-semialdehyde dehydrogenase	3963
+bact00032	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	hxpB	hexitol phosphatase HxpB	672
+bact00033	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	YnfC family lipoprotein	711
+bact00034	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	ackA	acetate kinase	1203
+bact00035	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	fimbrial protein	555
+bact00036	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	helix-turn-helix domain-containing protein	642
+bact00037	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	beta-ketoacyl-ACP synthase	1230
+bact00038	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	modA	molybdate ABC transporter substrate-binding protein	774
+bact00039	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	gntU	gluconate transporter	1341
+bact00040	bacteria_ctrl	[Enterobacter]_lignolyticus_SCF1	NA	heavy metal sensor histidine kinase	1407
+bact00041	bacteria_ctrl	[Haemophilus]_ducreyi	nagB	glucosamine-6-phosphate deaminase	804
+bact00042	bacteria_ctrl	[Haemophilus]_ducreyi	polA	DNA polymerase I	2889
+bact00043	bacteria_ctrl	[Haemophilus]_ducreyi	NA	YhdT family protein	249
+bact00044	bacteria_ctrl	[Haemophilus]_ducreyi	ybgE	cyd operon protein YbgE	291
+bact00045	bacteria_ctrl	[Haemophilus]_ducreyi	matP	macrodomain Ter protein MatP	447
+bact00046	bacteria_ctrl	[Haemophilus]_ducreyi	apt	adenine phosphoribosyltransferase	540
+bact00047	bacteria_ctrl	[Haemophilus]_ducreyi	NA	biotin/lipoyl-containing protein	531
+bact00048	bacteria_ctrl	[Haemophilus]_ducreyi	glmS	glutamine--fructose-6-phosphate transaminase (isomerizing)	1833
+bact00049	bacteria_ctrl	[Haemophilus]_ducreyi	NA	glycosyltransferase family 8 protein	804
+bact00050	bacteria_ctrl	[Haemophilus]_ducreyi	sspA	stringent starvation protein SspA	645
+bact00051	bacteria_ctrl	[Haemophilus]_ducreyi	NA	MIP/aquaporin family protein	783
+bact00052	bacteria_ctrl	[Haemophilus]_ducreyi	purK	5-(carboxyamino)imidazole ribonucleotide synthase	1092
+bact00053	bacteria_ctrl	[Haemophilus]_ducreyi	gltX	glutamate--tRNA ligase	1440
+bact00054	bacteria_ctrl	[Haemophilus]_ducreyi	galE	UDP-glucose 4-epimerase GalE	1017
+bact00055	bacteria_ctrl	[Haemophilus]_ducreyi	mpl	UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase	1380
+bact00056	bacteria_ctrl	[Haemophilus]_ducreyi	NA	CpaE/TadZ family protein	1122
+bact00057	bacteria_ctrl	[Haemophilus]_ducreyi	NA	extracellular solute-binding protein	1050
+bact00058	bacteria_ctrl	[Haemophilus]_ducreyi	mnmA	tRNA 2-thiouridine(34) synthase MnmA	1155
+bact00059	bacteria_ctrl	[Haemophilus]_ducreyi	glnD	bifunctional uridylyltransferase/uridylyl-removing protein GlnD	2556
+bact00060	bacteria_ctrl	[Haemophilus]_ducreyi	nudE	ADP compounds hydrolase NudE	546
+bact00061	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	GNAT family N-acetyltransferase	444
+bact00062	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	heteromeric transposase endonuclease subunit TnsA	663
+bact00063	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	lactate permease LctP family transporter	1596
+bact00064	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	rod shape-determining protein	1053
+bact00065	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	dnaX	DNA polymerase III subunit gamma/tau	2082
+bact00066	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	ispD	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase	687
+bact00067	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	DUF3413 domain-containing protein	1782
+bact00068	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	cas10	type III-A CRISPR-associated protein Cas10/Csm1	2136
+bact00069	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	DeoR/GlpR family DNA-binding transcription regulator	777
+bact00070	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	NAD(P)/FAD-dependent oxidoreductase	1332
+bact00071	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	rlmD	23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD	1323
+bact00072	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	ycfP	alpha/beta hydrolase YcfP	540
+bact00073	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	A24 family peptidase	438
+bact00074	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	focA	formate transporter FocA	852
+bact00075	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	TRAP transporter substrate-binding protein	990
+bact00076	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	hypothetical protein	462
+bact00077	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	lptE	LPS assembly lipoprotein LptE	510
+bact00078	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	infC	translation initiation factor IF-3	543
+bact00079	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	ABC transporter permease	849
+bact00080	bacteria_ctrl	[Mannheimia]_succiniciproducens_MBEL55E	NA	ABC transporter permease subunit	1005
+bact00081	bacteria_ctrl	[Pantoea]_beijingensis	NA	DUF496 family protein	321
+bact00082	bacteria_ctrl	[Pantoea]_beijingensis	NA	cytochrome c biogenesis protein DipZ	1749
+bact00083	bacteria_ctrl	[Pantoea]_beijingensis	katE	catalase HPII	2265
+bact00084	bacteria_ctrl	[Pantoea]_beijingensis	NA	acyltransferase family protein	1074
+bact00085	bacteria_ctrl	[Pantoea]_beijingensis	NA	bactofilin family protein	726
+bact00086	bacteria_ctrl	[Pantoea]_beijingensis	NA	type III secretion system chaperone family protein	396
+bact00087	bacteria_ctrl	[Pantoea]_beijingensis	nadA	quinolinate synthase NadA	1062
+bact00088	bacteria_ctrl	[Pantoea]_beijingensis	NA	glycoside hydrolase family 1 protein	1398
+bact00089	bacteria_ctrl	[Pantoea]_beijingensis	glnA	glutamate--ammonia ligase	1410
+bact00090	bacteria_ctrl	[Pantoea]_beijingensis	NA	tRNA(Met) cytidine acetyltransferase TmcA	2001
+bact00091	bacteria_ctrl	[Pantoea]_beijingensis	NA	ribosomal protein uL16 3-hydroxylase	1125
+bact00092	bacteria_ctrl	[Pantoea]_beijingensis	NA	methyl-accepting chemotaxis protein	1558
+bact00093	bacteria_ctrl	[Pantoea]_beijingensis	yeiP	elongation factor P-like protein YeiP	573
+bact00094	bacteria_ctrl	[Pantoea]_beijingensis	NA	LysR family transcriptional regulator	906
+bact00095	bacteria_ctrl	[Pantoea]_beijingensis	NA	SH3 domain-containing protein	513
+bact00096	bacteria_ctrl	[Pantoea]_beijingensis	NA	glycosyltransferase family 2 protein	1011
+bact00097	bacteria_ctrl	[Pantoea]_beijingensis	rlmB	23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB	738
+bact00098	bacteria_ctrl	[Pantoea]_beijingensis	NA	YjjA family protein	504
+bact00099	bacteria_ctrl	[Pantoea]_beijingensis	NA	hypothetical protein	972
+bact00100	bacteria_ctrl	[Pantoea]_beijingensis	nuoC	NADH-quinone oxidoreductase subunit C/D	1800
+bact00101	bacteria_ctrl	Abyssibius_alkaniclasticus	dusB	tRNA dihydrouridine synthase DusB	972
+bact00102	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	DsbA family oxidoreductase	660
+bact00103	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	D-alanyl-D-alanine carboxypeptidase family protein	1155
+bact00104	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	DUF1801 domain-containing protein	390
+bact00105	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	cbb3-type cytochrome c oxidase subunit 3	162
+bact00106	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	IS630 family transposase	1095
+bact00107	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	leucyl aminopeptidase family protein	1383
+bact00108	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	DUF4175 domain-containing protein	2466
+bact00109	bacteria_ctrl	Abyssibius_alkaniclasticus	atpD	F0F1 ATP synthase subunit beta	1425
+bact00110	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	hybrid sensor histidine kinase/response regulator	1902
+bact00111	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	NAD(P)H-hydrate epimerase	1716
+bact00112	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	GNAT family N-acetyltransferase	738
+bact00113	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	aspartate aminotransferase family protein	1377
+bact00114	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	tyrosine-type recombinase/integrase	510
+bact00115	bacteria_ctrl	Abyssibius_alkaniclasticus	mreC	rod shape-determining protein MreC	954
+bact00116	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	glycosyltransferase family 2 protein	948
+bact00117	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	hypothetical protein	609
+bact00118	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	MurR/RpiR family transcriptional regulator	864
+bact00119	bacteria_ctrl	Abyssibius_alkaniclasticus	bhcD	iminosuccinate reductase BhcD	966
+bact00120	bacteria_ctrl	Abyssibius_alkaniclasticus	NA	alpha/beta hydrolase	654
+bact00121	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	ATP-binding protein	162
+bact00122	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	tyrS	tyrosine--tRNA ligase	1185
+bact00123	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	phage Gp37/Gp68 family protein	767
+bact00124	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	Fic family protein	240
+bact00125	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	ATP phosphoribosyltransferase regulatory subunit	957
+bact00126	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	pseudouridine synthase	285
+bact00127	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	pyrH	UMP kinase	714
+bact00128	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	fabB	beta-ketoacyl-ACP synthase I	1218
+bact00129	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	rplS	50S ribosomal protein L19	354
+bact00130	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	DpnII family type II restriction endonuclease	234
+bact00131	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	TolC family protein	654
+bact00132	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	clpA	ATP-dependent Clp protease ATP-binding subunit ClpA	2223
+bact00133	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	rpsU	30S ribosomal protein S21	216
+bact00134	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	hypothetical protein	156
+bact00135	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	TatD family hydrolase	513
+bact00136	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	rpmA	50S ribosomal protein L27	258
+bact00137	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	hypothetical protein	177
+bact00138	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	sodium ion-translocating decarboxylase subunit beta	1131
+bact00139	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	gap	type I glyceraldehyde-3-phosphate dehydrogenase	996
+bact00140	bacteria_ctrl	Abyssogena_phaseoliformis_symbiont_OG214	NA	phage integrase N-terminal SAM-like domain-containing protein	186
+bact00141	bacteria_ctrl	Acetobacter_ascendens	NA	glycine zipper family protein	444
+bact00142	bacteria_ctrl	Acetobacter_ascendens	NA	cysteine synthase A	1041
+bact00143	bacteria_ctrl	Acetobacter_ascendens	rd	rubredoxin	1353
+bact00144	bacteria_ctrl	Acetobacter_ascendens	NA	FecCD family ABC transporter permease	1014
+bact00145	bacteria_ctrl	Acetobacter_ascendens	NA	helix-turn-helix domain-containing protein	213
+bact00146	bacteria_ctrl	Acetobacter_ascendens	NA	hypothetical protein	243
+bact00147	bacteria_ctrl	Acetobacter_ascendens	rpsC	30S ribosomal protein S3	678
+bact00148	bacteria_ctrl	Acetobacter_ascendens	NA	DUF4089 domain-containing protein	189
+bact00149	bacteria_ctrl	Acetobacter_ascendens	NA	PIN domain-containing protein	660
+bact00150	bacteria_ctrl	Acetobacter_ascendens	NA	Hint domain-containing protein	2895
+bact00151	bacteria_ctrl	Acetobacter_ascendens	NA	peptidase domain-containing ABC transporter	2157
+bact00152	bacteria_ctrl	Acetobacter_ascendens	rplD	50S ribosomal protein L4	615
+bact00153	bacteria_ctrl	Acetobacter_ascendens	NA	hypothetical protein	525
+bact00154	bacteria_ctrl	Acetobacter_ascendens	NA	integrase core domain-containing protein	309
+bact00155	bacteria_ctrl	Acetobacter_ascendens	NA	Eco57I restriction-modification methylase domain-containing protein	1719
+bact00156	bacteria_ctrl	Acetobacter_ascendens	NA	c-type cytochrome	510
+bact00157	bacteria_ctrl	Acetobacter_ascendens	NA	OmpA family protein	1128
+bact00158	bacteria_ctrl	Acetobacter_ascendens	NA	energy transducer TonB	861
+bact00159	bacteria_ctrl	Acetobacter_ascendens	dnaK	molecular chaperone DnaK	1905
+bact00160	bacteria_ctrl	Acetobacter_ascendens	NA	carboxypeptidase M32	1506
+bact00161	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	tnpB	IS66 family insertion sequence element accessory protein TnpB	357
+bact00162	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	rocF	arginase	903
+bact00163	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	guaB	IMP dehydrogenase	1456
+bact00164	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	Na(+)/H(+) antiporter subunit F1	282
+bact00165	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	opp4A	oligopeptide ABC transporter substrate-binding protein	1791
+bact00166	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	ArsR/SmtB family transcription factor	921
+bact00167	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	hypothetical protein	924
+bact00168	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	rpmC	50S ribosomal protein L29	204
+bact00169	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	DegV family protein	846
+bact00170	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	tryptophan-rich sensory protein	777
+bact00171	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	PaaI family thioesterase	438
+bact00172	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	response regulator transcription factor	660
+bact00173	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	hypothetical protein	822
+bact00174	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	PhoH family protein	1368
+bact00175	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	DUF1850 domain-containing protein	477
+bact00176	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	MDR family MFS transporter	1398
+bact00177	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	hypothetical protein	1368
+bact00178	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	TIGR04053 family radical SAM/SPASM domain-containing protein	1119
+bact00179	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	sensor histidine kinase	1902
+bact00180	bacteria_ctrl	[Bacillus]_selenitireducens_MLS10	NA	M14 family zinc carboxypeptidase	2244
+bact00181	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	uxaC	glucuronate isomerase	1416
+bact00182	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	AIPR family protein	1752
+bact00183	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	ABC transporter ATP-binding protein	777
+bact00184	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	C45 family autoproteolytic acyltransferase/hydolase	1053
+bact00185	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	MFS transporter	1446
+bact00186	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	EAL domain-containing protein	3024
+bact00187	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	spoIIAB	anti-sigma F factor	438
+bact00188	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	dapB	4-hydroxy-tetrahydrodipicolinate reductase	759
+bact00189	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	YcxB family protein	540
+bact00190	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	hypothetical protein	447
+bact00191	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	type II toxin-antitoxin system RelE/ParE family toxin	336
+bact00192	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	pknB	Stk1 family PASTA domain-containing Ser/Thr kinase	2187
+bact00193	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	SDR family oxidoreductase	921
+bact00194	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	phosphatase PAP2 family protein	666
+bact00195	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	bifunctional diguanylate cyclase/phosphodiesterase	2262
+bact00196	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	four-carbon acid sugar kinase family protein	1287
+bact00197	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	carbohydrate ABC transporter permease	822
+bact00198	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	sulfatase-like hydrolase/transferase	1467
+bact00199	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	xdhC	xanthine dehydrogenase subunit XdhC	489
+bact00200	bacteria_ctrl	[Clostridium]_asparagiforme_DSM_15981	NA	hypothetical protein	723
+bact00201	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	729
+bact00202	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	glycosyltransferase family 2 protein	1035
+bact00203	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	SGNH/GDSL hydrolase family protein	615
+bact00204	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	240
+bact00205	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	258
+bact00206	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	MATE family efflux transporter	1362
+bact00207	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	456
+bact00208	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	234
+bact00209	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	srtB	class B sortase	777
+bact00210	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	186
+bact00211	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	TrmH family RNA methyltransferase	840
+bact00212	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	279
+bact00213	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	IS1634 family transposase	1749
+bact00214	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	elongation factor G	2076
+bact00215	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	186
+bact00216	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	1500
+bact00217	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	discoidin domain-containing protein	4044
+bact00218	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	hypothetical protein	399
+bact00219	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	heavy metal translocating P-type ATPase	2097
+bact00220	bacteria_ctrl	[Ruminococcus]_lactaris_ATCC_29176	NA	cell envelope integrity TolA family protein	1686
+bact00221	bacteria_ctrl	Abiotrophia_defectiva	NA	CTP synthase	1602
+bact00222	bacteria_ctrl	Abiotrophia_defectiva	NA	hypothetical protein	663
+bact00223	bacteria_ctrl	Abiotrophia_defectiva	NA	hypothetical protein	234
+bact00224	bacteria_ctrl	Abiotrophia_defectiva	NA	ABC transporter ATP-binding protein	897
+bact00225	bacteria_ctrl	Abiotrophia_defectiva	NA	ROK family glucokinase	975
+bact00226	bacteria_ctrl	Abiotrophia_defectiva	mreB	rod shape-determining protein	1023
+bact00227	bacteria_ctrl	Abiotrophia_defectiva	NA	response regulator	636
+bact00228	bacteria_ctrl	Abiotrophia_defectiva	ybeY	rRNA maturation RNase YbeY	531
+bact00229	bacteria_ctrl	Abiotrophia_defectiva	gpmI	2,3-bisphosphoglycerate-independent phosphoglycerate mutase	1530
+bact00230	bacteria_ctrl	Abiotrophia_defectiva	NA	MurR/RpiR family transcriptional regulator	834
+bact00231	bacteria_ctrl	Abiotrophia_defectiva	rlmH	23S rRNA (pseudouridine(1915)-N(3))-methyltransferase RlmH	480
+bact00232	bacteria_ctrl	Abiotrophia_defectiva	rplM	50S ribosomal protein L13	444
+bact00233	bacteria_ctrl	Abiotrophia_defectiva	nagE	N-acetylglucosamine-specific PTS transporter subunit IIBC	1449
+bact00234	bacteria_ctrl	Abiotrophia_defectiva	NA	YjbQ family protein	522
+bact00235	bacteria_ctrl	Abiotrophia_defectiva	mraZ	division/cell wall cluster transcriptional repressor MraZ	432
+bact00236	bacteria_ctrl	Abiotrophia_defectiva	NA	YneF family protein	216
+bact00237	bacteria_ctrl	Abiotrophia_defectiva	citC	[citrate (pro-3S)-lyase	1035
+bact00238	bacteria_ctrl	Abiotrophia_defectiva	NA	3'-5' exoribonuclease YhaM family protein	945
+bact00239	bacteria_ctrl	Abiotrophia_defectiva	essC	type VII secretion protein EssC	4398
+bact00240	bacteria_ctrl	Abiotrophia_defectiva	NA	AEC family transporter	1047
+bact00241	bacteria_ctrl	Abyssicoccus_albus	NA	hypothetical protein	648
+bact00242	bacteria_ctrl	Abyssicoccus_albus	NA	DAK2 domain-containing protein	1668
+bact00243	bacteria_ctrl	Abyssicoccus_albus	fumC	class II fumarate hydratase	1389
+bact00244	bacteria_ctrl	Abyssicoccus_albus	NA	mechanosensitive ion channel	924
+bact00245	bacteria_ctrl	Abyssicoccus_albus	NA	PTS glucitol/sorbitol transporter subunit IIA	348
+bact00246	bacteria_ctrl	Abyssicoccus_albus	NA	YlbF/YmcA family competence regulator	360
+bact00247	bacteria_ctrl	Abyssicoccus_albus	NA	LCP family glycopolymer transferase	963
+bact00248	bacteria_ctrl	Abyssicoccus_albus	guaB	IMP dehydrogenase	1470
+bact00249	bacteria_ctrl	Abyssicoccus_albus	NA	ABC transporter permease	966
+bact00250	bacteria_ctrl	Abyssicoccus_albus	NA	single-stranded DNA-binding protein	582
+bact00251	bacteria_ctrl	Abyssicoccus_albus	NA	hypothetical protein	501
+bact00252	bacteria_ctrl	Abyssicoccus_albus	NA	MFS transporter	1152
+bact00253	bacteria_ctrl	Abyssicoccus_albus	rho	transcription termination factor Rho	1311
+bact00254	bacteria_ctrl	Abyssicoccus_albus	NA	acyltransferase	486
+bact00255	bacteria_ctrl	Abyssicoccus_albus	NA	two-component system regulatory protein YycI	795
+bact00256	bacteria_ctrl	Abyssicoccus_albus	atpB	F0F1 ATP synthase subunit A	726
+bact00257	bacteria_ctrl	Abyssicoccus_albus	icd	NADP-dependent isocitrate dehydrogenase	1263
+bact00258	bacteria_ctrl	Abyssicoccus_albus	acsA	acetate--CoA ligase	1722
+bact00259	bacteria_ctrl	Abyssicoccus_albus	NA	F0F1 ATP synthase subunit epsilon	408
+bact00260	bacteria_ctrl	Abyssicoccus_albus	NA	hypothetical protein	234
+bact00261	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	uracil-DNA glycosylase	678
+bact00262	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	glycosyltransferase	963
+bact00263	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	carbohydrate kinase family protein	933
+bact00264	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	TetR/AcrR family transcriptional regulator	573
+bact00265	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	ANTAR domain-containing response regulator	585
+bact00266	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	hypothetical protein	372
+bact00267	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	helix-turn-helix transcriptional regulator	729
+bact00268	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	ABC transporter substrate-binding protein	972
+bact00269	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	carbohydrate ABC transporter permease	819
+bact00270	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	NUDIX hydrolase	783
+bact00271	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	asparagine synthase	1638
+bact00272	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	PEP/pyruvate-binding domain-containing protein	2490
+bact00273	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	ABC transporter substrate-binding protein	1581
+bact00274	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	carbohydrate ABC transporter permease	861
+bact00275	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	hypothetical protein	801
+bact00276	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	ABC transporter substrate-binding protein	1071
+bact00277	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	L-fuconate dehydratase	1338
+bact00278	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	sensor histidine kinase	1734
+bact00279	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	hypothetical protein	909
+bact00280	bacteria_ctrl	[Actinomadura]_parvosata_subsp._kistnae	NA	PadR family transcriptional regulator	585
+bact00281	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	cation:proton antiporter domain-containing protein	1128
+bact00282	bacteria_ctrl	[Mycobacterium]_burgundiense	rpoZ	DNA-directed RNA polymerase subunit omega	315
+bact00283	bacteria_ctrl	[Mycobacterium]_burgundiense	hypF	carbamoyltransferase HypF	2355
+bact00284	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	NUDIX hydrolase	720
+bact00285	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	alpha/beta hydrolase	1833
+bact00286	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	SDR family oxidoreductase	783
+bact00287	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	metal-dependent hydrolase family protein	1269
+bact00288	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	DUF5336 domain-containing protein	858
+bact00289	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	MMPL/RND family transporter	2823
+bact00290	bacteria_ctrl	[Mycobacterium]_burgundiense	ettA	energy-dependent translational throttle protein EttA	1674
+bact00291	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	hypothetical protein	534
+bact00292	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	DUF3556 domain-containing protein	1746
+bact00293	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	ACP S-malonyltransferase	942
+bact00294	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	hypothetical protein	1371
+bact00295	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	acyl-CoA dehydrogenase	2178
+bact00296	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	CoA transferase subunit A	771
+bact00297	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	hypothetical protein	579
+bact00298	bacteria_ctrl	[Mycobacterium]_burgundiense	glgP	alpha-glucan family phosphorylase	2565
+bact00299	bacteria_ctrl	[Mycobacterium]_burgundiense	amaB	L-piperidine-6-carboxylate dehydrogenase	1548
+bact00300	bacteria_ctrl	[Mycobacterium]_burgundiense	NA	hypothetical protein	546
+bact00301	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	DJ-1/PfpI family protein	564
+bact00302	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	DUF1059 domain-containing protein	177
+bact00303	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	M20/M25/M40 family metallo-hydrolase	1410
+bact00304	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	YgaP family membrane protein	246
+bact00305	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	nth	endonuclease III	651
+bact00306	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	IS1182-like element ISAcfe2 family transposase	1527
+bact00307	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	larAH	NPN-dependent hydroxyacid isomerase, LarAH14/15/16 family	1599
+bact00308	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	PaeR7I family type II restriction endonuclease	855
+bact00309	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	aroC	chorismate synthase	1179
+bact00310	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	recG	ATP-dependent DNA helicase RecG	2163
+bact00311	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	dnaE	DNA polymerase III subunit alpha	3570
+bact00312	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	hypothetical protein	270
+bact00313	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	hypothetical protein	696
+bact00314	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	SDR family NAD(P)-dependent oxidoreductase	759
+bact00315	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	hypothetical protein	165
+bact00316	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	3-keto-5-aminohexanoate cleavage protein	441
+bact00317	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	cytochrome c oxidase assembly protein	885
+bact00318	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	tsaE	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE	462
+bact00319	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	tyrosine-type recombinase/integrase	906
+bact00320	bacteria_ctrl	Acidimicrobium_ferrooxidans_DSM_10331	NA	sulfurtransferase TusA family protein	258
+bact00321	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	ABC transporter ATP-binding protein	801
+bact00322	bacteria_ctrl	Acidipropionibacterium_acidipropionici	yczE	membrane protein YczE	660
+bact00323	bacteria_ctrl	Acidipropionibacterium_acidipropionici	glpA	anaerobic glycerol-3-phosphate dehydrogenase subunit GlpA	1626
+bact00324	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	sensor histidine kinase	1473
+bact00325	bacteria_ctrl	Acidipropionibacterium_acidipropionici	pnuC	nicotinamide riboside transporter PnuC	672
+bact00326	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	PHP domain-containing protein	855
+bact00327	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	hypothetical protein	966
+bact00328	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	sialidase family protein	1227
+bact00329	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	SOS response-associated peptidase	726
+bact00330	bacteria_ctrl	Acidipropionibacterium_acidipropionici	rplW	50S ribosomal protein L23	309
+bact00331	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	aldo/keto reductase	1080
+bact00332	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	DUF3046 domain-containing protein	195
+bact00333	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	hypothetical protein	198
+bact00334	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	OmpA family protein	612
+bact00335	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	hypothetical protein	1041
+bact00336	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	DinB family protein	480
+bact00337	bacteria_ctrl	Acidipropionibacterium_acidipropionici	msrA	peptide-methionine (S)-S-oxide reductase MsrA	630
+bact00338	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	YraN family protein	435
+bact00339	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	carbohydrate ABC transporter permease	912
+bact00340	bacteria_ctrl	Acidipropionibacterium_acidipropionici	NA	DUF4411 family protein	153
+bact00341	bacteria_ctrl	Acidothermus_cellulolyticus_11B	npdG	NADPH-dependent F420 reductase	690
+bact00342	bacteria_ctrl	Acidothermus_cellulolyticus_11B	rplS	50S ribosomal protein L19	366
+bact00343	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	hypothetical protein	168
+bact00344	bacteria_ctrl	Acidothermus_cellulolyticus_11B	resB	cytochrome c biogenesis protein ResB	1812
+bact00345	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	menaquinone biosynthesis decarboxylase	1473
+bact00346	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	FliI/YscN family ATPase	1320
+bact00347	bacteria_ctrl	Acidothermus_cellulolyticus_11B	rplC	50S ribosomal protein L3	669
+bact00348	bacteria_ctrl	Acidothermus_cellulolyticus_11B	nagA	N-acetylglucosamine-6-phosphate deacetylase	1179
+bact00349	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	Re/Si-specific NAD(P)(+) transhydrogenase subunit alpha	1095
+bact00350	bacteria_ctrl	Acidothermus_cellulolyticus_11B	aspS	aspartate--tRNA ligase	1779
+bact00351	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	NUDIX hydrolase	675
+bact00352	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	zinc-dependent alcohol dehydrogenase family protein	1023
+bact00353	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	diacylglycerol/lipid kinase family protein	1029
+bact00354	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	2-oxoacid:acceptor oxidoreductase family protein	585
+bact00355	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	2'-5' RNA ligase family protein	531
+bact00356	bacteria_ctrl	Acidothermus_cellulolyticus_11B	prfB	peptide chain release factor 2	1110
+bact00357	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	glycoside hydrolase family 3 N-terminal domain-containing protein	1428
+bact00358	bacteria_ctrl	Acidothermus_cellulolyticus_11B	hpnE	hydroxysqualene dehydroxylase HpnE	1461
+bact00359	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	cell wall-binding repeat-containing protein	3222
+bact00360	bacteria_ctrl	Acidothermus_cellulolyticus_11B	NA	vWA domain-containing protein	1989
+bact00361	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	hypothetical protein	246
+bact00362	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	YhgE/Pip domain-containing protein	2115
+bact00363	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	hypothetical protein	1053
+bact00364	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	nucleotidyltransferase domain-containing protein	711
+bact00365	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	SAM-dependent methyltransferase	180
+bact00366	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	fic family toxin-antitoxin system, toxin component	393
+bact00367	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	UvrD-helicase domain-containing protein	1508
+bact00368	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	low temperature requirement protein A	1185
+bact00369	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	MarR family winged helix-turn-helix transcriptional regulator	453
+bact00370	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	hypothetical protein	258
+bact00371	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	protein phosphatase 2C domain-containing protein	1404
+bact00372	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	FadR/GntR family transcriptional regulator	783
+bact00373	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	ATP-binding protein	447
+bact00374	bacteria_ctrl	Actinacidiphila_glaucinigra	rplM	50S ribosomal protein L13	447
+bact00375	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	hypothetical protein	816
+bact00376	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	winged helix-turn-helix transcriptional regulator	384
+bact00377	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	citrate synthase	1230
+bact00378	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	rhomboid family intramembrane serine protease	780
+bact00379	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	metallophosphoesterase	1038
+bact00380	bacteria_ctrl	Actinacidiphila_glaucinigra	NA	polysaccharide deacetylase family protein	771
+bact00381	bacteria_ctrl	Abyssalbus_ytuae	NA	hypothetical protein	1035
+bact00382	bacteria_ctrl	Abyssalbus_ytuae	NA	UxaA family hydrolase	1608
+bact00383	bacteria_ctrl	Abyssalbus_ytuae	NA	cupin domain-containing protein	516
+bact00384	bacteria_ctrl	Abyssalbus_ytuae	NA	FGGY-family carbohydrate kinase	1389
+bact00385	bacteria_ctrl	Abyssalbus_ytuae	NA	hypothetical protein	1599
+bact00386	bacteria_ctrl	Abyssalbus_ytuae	NA	GH92 family glycosyl hydrolase	2274
+bact00387	bacteria_ctrl	Abyssalbus_ytuae	NA	glycerophosphodiester phosphodiesterase family protein	1572
+bact00388	bacteria_ctrl	Abyssalbus_ytuae	ytxJ	bacillithiol system redox-active protein YtxJ	390
+bact00389	bacteria_ctrl	Abyssalbus_ytuae	NA	ABC transporter ATP-binding protein	927
+bact00390	bacteria_ctrl	Abyssalbus_ytuae	NA	peptidylprolyl isomerase	1125
+bact00391	bacteria_ctrl	Abyssalbus_ytuae	NA	sensor histidine kinase	1155
+bact00392	bacteria_ctrl	Abyssalbus_ytuae	NA	JAB domain-containing protein	615
+bact00393	bacteria_ctrl	Abyssalbus_ytuae	lpdA	dihydrolipoyl dehydrogenase	1377
+bact00394	bacteria_ctrl	Abyssalbus_ytuae	NA	energy transducer TonB	711
+bact00395	bacteria_ctrl	Abyssalbus_ytuae	NA	GH3 auxin-responsive promoter family protein	1521
+bact00396	bacteria_ctrl	Abyssalbus_ytuae	NA	IPExxxVDY family protein	465
+bact00397	bacteria_ctrl	Abyssalbus_ytuae	NA	YpdA family putative bacillithiol disulfide reductase	972
+bact00398	bacteria_ctrl	Abyssalbus_ytuae	NA	aryl-sulfate sulfotransferase	1452
+bact00399	bacteria_ctrl	Abyssalbus_ytuae	smpB	SsrA-binding protein SmpB	462
+bact00400	bacteria_ctrl	Abyssalbus_ytuae	NA	DinB family protein	516
+bact00401	bacteria_ctrl	Adhaeribacter_radiodurans	NA	anthranilate synthase component I family protein	1413
+bact00402	bacteria_ctrl	Adhaeribacter_radiodurans	NA	CsbD family protein	213
+bact00403	bacteria_ctrl	Adhaeribacter_radiodurans	NA	ELWxxDGT repeat protein	2904
+bact00404	bacteria_ctrl	Adhaeribacter_radiodurans	NA	glycosyltransferase family 39 protein	1545
+bact00405	bacteria_ctrl	Adhaeribacter_radiodurans	NA	glycoside hydrolase family 28 protein	1653
+bact00406	bacteria_ctrl	Adhaeribacter_radiodurans	NA	DUF6249 domain-containing protein	336
+bact00407	bacteria_ctrl	Adhaeribacter_radiodurans	NA	serine hydrolase domain-containing protein	1179
+bact00408	bacteria_ctrl	Adhaeribacter_radiodurans	NA	T9SS type A sorting domain-containing protein	4545
+bact00409	bacteria_ctrl	Adhaeribacter_radiodurans	NA	toxin-antitoxin system YwqK family antitoxin	534
+bact00410	bacteria_ctrl	Adhaeribacter_radiodurans	NA	hypothetical protein	378
+bact00411	bacteria_ctrl	Adhaeribacter_radiodurans	NA	SusC/RagA family TonB-linked outer membrane protein	3153
+bact00412	bacteria_ctrl	Adhaeribacter_radiodurans	NA	STAS domain-containing protein	378
+bact00413	bacteria_ctrl	Adhaeribacter_radiodurans	NA	AraC family transcriptional regulator	879
+bact00414	bacteria_ctrl	Adhaeribacter_radiodurans	NA	acyl carrier protein	249
+bact00415	bacteria_ctrl	Adhaeribacter_radiodurans	NA	LytR/AlgR family response regulator transcription factor	750
+bact00416	bacteria_ctrl	Adhaeribacter_radiodurans	NA	hypothetical protein	216
+bact00417	bacteria_ctrl	Adhaeribacter_radiodurans	NA	NAD-dependent epimerase/dehydratase family protein	951
+bact00418	bacteria_ctrl	Adhaeribacter_radiodurans	NA	4Fe-4S binding protein	612
+bact00419	bacteria_ctrl	Adhaeribacter_radiodurans	NA	chemotaxis protein CheC	636
+bact00420	bacteria_ctrl	Adhaeribacter_radiodurans	NA	YjjG family noncanonical pyrimidine nucleotidase	711
+bact00421	bacteria_ctrl	Aegicerativicinus_sediminis	NA	helix-turn-helix domain-containing protein	1038
+bact00422	bacteria_ctrl	Aegicerativicinus_sediminis	NA	PorP/SprF family type IX secretion system membrane protein	930
+bact00423	bacteria_ctrl	Aegicerativicinus_sediminis	NA	AIR synthase related protein	1179
+bact00424	bacteria_ctrl	Aegicerativicinus_sediminis	NA	efflux RND transporter periplasmic adaptor subunit	1170
+bact00425	bacteria_ctrl	Aegicerativicinus_sediminis	NA	MFS transporter	1266
+bact00426	bacteria_ctrl	Aegicerativicinus_sediminis	NA	hypothetical protein	1581
+bact00427	bacteria_ctrl	Aegicerativicinus_sediminis	NA	DUF4271 domain-containing protein	654
+bact00428	bacteria_ctrl	Aegicerativicinus_sediminis	NA	hypothetical protein	1491
+bact00429	bacteria_ctrl	Aegicerativicinus_sediminis	NA	DUF5989 family protein	150
+bact00430	bacteria_ctrl	Aegicerativicinus_sediminis	NA	aldo/keto reductase	864
+bact00431	bacteria_ctrl	Aegicerativicinus_sediminis	NA	phytanoyl-CoA dioxygenase family protein	831
+bact00432	bacteria_ctrl	Aegicerativicinus_sediminis	gmd	GDP-mannose 4,6-dehydratase	1119
+bact00433	bacteria_ctrl	Aegicerativicinus_sediminis	NA	aspartyl protease family protein	1242
+bact00434	bacteria_ctrl	Aegicerativicinus_sediminis	NA	OmpA family protein	837
+bact00435	bacteria_ctrl	Aegicerativicinus_sediminis	NA	ATP-dependent Clp protease ATP-binding subunit	2550
+bact00436	bacteria_ctrl	Aegicerativicinus_sediminis	NA	hypothetical protein	837
+bact00437	bacteria_ctrl	Aegicerativicinus_sediminis	NA	alpha/beta fold hydrolase	909
+bact00438	bacteria_ctrl	Aegicerativicinus_sediminis	NA	agmatine deiminase family protein	1032
+bact00439	bacteria_ctrl	Aegicerativicinus_sediminis	NA	DUF6090 family protein	687
+bact00440	bacteria_ctrl	Aegicerativicinus_sediminis	NA	DUF4212 domain-containing protein	258
+bact00441	bacteria_ctrl	Aequorivita_ciconiae	NA	hypothetical protein	2001
+bact00442	bacteria_ctrl	Aequorivita_ciconiae	NA	hypothetical protein	462
+bact00443	bacteria_ctrl	Aequorivita_ciconiae	NA	T9SS type A sorting domain-containing protein	1302
+bact00444	bacteria_ctrl	Aequorivita_ciconiae	radA	DNA repair protein RadA	1365
+bact00445	bacteria_ctrl	Aequorivita_ciconiae	NA	efflux RND transporter permease subunit	3126
+bact00446	bacteria_ctrl	Aequorivita_ciconiae	NA	hypothetical protein	1569
+bact00447	bacteria_ctrl	Aequorivita_ciconiae	NA	REP-associated tyrosine transposase	603
+bact00448	bacteria_ctrl	Aequorivita_ciconiae	NA	class I SAM-dependent DNA methyltransferase	1524
+bact00449	bacteria_ctrl	Aequorivita_ciconiae	ahcY	adenosylhomocysteinase	1317
+bact00450	bacteria_ctrl	Aequorivita_ciconiae	NA	T9SS type A sorting domain-containing protein	1692
+bact00451	bacteria_ctrl	Aequorivita_ciconiae	NA	DUF6140 family protein	210
+bact00452	bacteria_ctrl	Aequorivita_ciconiae	NA	YceI family protein	654
+bact00453	bacteria_ctrl	Aequorivita_ciconiae	NA	YheT family hydrolase	960
+bact00454	bacteria_ctrl	Aequorivita_ciconiae	ric	iron-sulfur cluster repair di-iron protein	744
+bact00455	bacteria_ctrl	Aequorivita_ciconiae	NA	hypothetical protein	186
+bact00456	bacteria_ctrl	Aequorivita_ciconiae	NA	glycosyltransferase family 4 protein	1167
+bact00457	bacteria_ctrl	Aequorivita_ciconiae	NA	DUF1398 domain-containing protein	393
+bact00458	bacteria_ctrl	Aequorivita_ciconiae	NA	hypothetical protein	336
+bact00459	bacteria_ctrl	Aequorivita_ciconiae	NA	hypothetical protein	807
+bact00460	bacteria_ctrl	Aequorivita_ciconiae	NA	DUF3108 domain-containing protein	774
+bact00461	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	arabinan endo-1,5-alpha-L-arabinosidase	987
+bact00462	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	DNA cytosine methyltransferase	1155
+bact00463	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	DUF937 domain-containing protein	639
+bact00464	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	CBS domain-containing protein	408
+bact00465	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	GH3 auxin-responsive promoter family protein	1494
+bact00466	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	CBS domain-containing protein	468
+bact00467	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	AMP-dependent synthetase/ligase	1770
+bact00468	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	tyrosine-type recombinase/integrase	1341
+bact00469	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	hypothetical protein	729
+bact00470	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	hypothetical protein	528
+bact00471	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	3'-5' exonuclease	663
+bact00472	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	tetratricopeptide repeat protein	1290
+bact00473	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	DinB family protein	465
+bact00474	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	UxaA family hydrolase	1665
+bact00475	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	SusC/RagA family TonB-linked outer membrane protein	3273
+bact00476	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	DUF4876 domain-containing protein	1341
+bact00477	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	hypothetical protein	1560
+bact00478	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	glycogen synthase	1419
+bact00479	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	SPFH domain-containing protein	861
+bact00480	bacteria_ctrl	Aestuariibaculum_lutulentum	NA	peptidase domain-containing ABC transporter	1665
+bact00481	bacteria_ctrl	'Nostoc_azollae'_0708	NA	IS1380 family transposase	1488
+bact00482	bacteria_ctrl	'Nostoc_azollae'_0708	gcvP	aminomethyl-transferring glycine dehydrogenase	2895
+bact00483	bacteria_ctrl	'Nostoc_azollae'_0708	NA	GNAT family N-acetyltransferase	573
+bact00484	bacteria_ctrl	'Nostoc_azollae'_0708	NA	hypothetical protein	1881
+bact00485	bacteria_ctrl	'Nostoc_azollae'_0708	NA	phospholipase D-like domain-containing protein	767
+bact00486	bacteria_ctrl	'Nostoc_azollae'_0708	NA	DUF3611 family protein	570
+bact00487	bacteria_ctrl	'Nostoc_azollae'_0708	NA	helix-turn-helix domain-containing protein	252
+bact00488	bacteria_ctrl	'Nostoc_azollae'_0708	NA	protein kinase domain-containing protein	636
+bact00489	bacteria_ctrl	'Nostoc_azollae'_0708	NA	transposase	540
+bact00490	bacteria_ctrl	'Nostoc_azollae'_0708	murJ	murein biosynthesis integral membrane protein MurJ	1605
+bact00491	bacteria_ctrl	'Nostoc_azollae'_0708	NA	hypothetical protein	183
+bact00492	bacteria_ctrl	'Nostoc_azollae'_0708	rnhA	ribonuclease HI	909
+bact00493	bacteria_ctrl	'Nostoc_azollae'_0708	NA	asparagine synthase-related protein	483
+bact00494	bacteria_ctrl	'Nostoc_azollae'_0708	NA	DUF3288 family protein	297
+bact00495	bacteria_ctrl	'Nostoc_azollae'_0708	NA	D-Ala-D-Ala carboxypeptidase family metallohydrolase	249
+bact00496	bacteria_ctrl	'Nostoc_azollae'_0708	NA	2Fe-2S iron-sulfur cluster-binding protein	321
+bact00497	bacteria_ctrl	'Nostoc_azollae'_0708	NA	NifX-associated nitrogen fixation protein	477
+bact00498	bacteria_ctrl	'Nostoc_azollae'_0708	NA	TMEM165/GDT1 family protein	399
+bact00499	bacteria_ctrl	'Nostoc_azollae'_0708	NA	DUF2267 domain-containing protein	450
+bact00500	bacteria_ctrl	'Nostoc_azollae'_0708	NA	Alr5209 family pentapeptide repeat protein	396
+bact00501	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	NAD(P)H-quinone oxidoreductase subunit M	363
+bact00502	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	trifunctional serine/threonine-protein kinase/ATP-binding protein/sensor histidine kinase	5448
+bact00503	bacteria_ctrl	[Phormidium]_yuhuli_AB48	leuS	leucine--tRNA ligase	2586
+bact00504	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	transposase	1308
+bact00505	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	DUF305 domain-containing protein	777
+bact00506	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	universal stress protein	483
+bact00507	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	serine/threonine-protein kinase	2193
+bact00508	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	ATP-binding protein	2043
+bact00509	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	hypothetical protein	354
+bact00510	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	sulfite exporter TauE/SafE family protein	807
+bact00511	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	SUMF1/EgtB/PvdO family nonheme iron enzyme	1239
+bact00512	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	pre-16S rRNA-processing nuclease YqgF	420
+bact00513	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	4'-phosphopantetheinyl transferase family protein	834
+bact00514	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	AbrB/MazE/SpoVT family DNA-binding domain-containing protein	264
+bact00515	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	peptidase	729
+bact00516	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	adenine phosphoribosyltransferase	513
+bact00517	bacteria_ctrl	[Phormidium]_yuhuli_AB48	ctpA	carboxyl-terminal processing protease CtpA	1242
+bact00518	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	hypothetical protein	264
+bact00519	bacteria_ctrl	[Phormidium]_yuhuli_AB48	NA	DUF3181 family protein	306
+bact00520	bacteria_ctrl	[Phormidium]_yuhuli_AB48	cas1d	type I-D CRISPR-associated endonuclease Cas1d	975
+bact00521	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	hypothetical protein	540
+bact00522	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	peroxiredoxin	609
+bact00523	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	TetR/AcrR family transcriptional regulator	657
+bact00524	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	tetratricopeptide repeat protein	3057
+bact00525	bacteria_ctrl	Acaryochloris_marina_MBIC11017	recO	DNA repair protein RecO	882
+bact00526	bacteria_ctrl	Acaryochloris_marina_MBIC11017	folE	GTP cyclohydrolase I FolE	633
+bact00527	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	hypothetical protein	414
+bact00528	bacteria_ctrl	Acaryochloris_marina_MBIC11017	ndhD1	photosynthetic/respiratory NAD(P)H-quinone oxidoreductase subunit D1	1605
+bact00529	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	AbrB family transcriptional regulator	381
+bact00530	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	SAM hydrolase/SAM-dependent halogenase family protein	783
+bact00531	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	EAL domain-containing protein	2025
+bact00532	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	hypothetical protein	189
+bact00533	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	zinc-binding alcohol dehydrogenase family protein	1011
+bact00534	bacteria_ctrl	Acaryochloris_marina_MBIC11017	dacB	D-alanyl-D-alanine carboxypeptidase/D-alanyl-D-alanine endopeptidase	1467
+bact00535	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	DUF1257 domain-containing protein	387
+bact00536	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	flavin prenyltransferase UbiX	594
+bact00537	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	ATP-grasp domain-containing protein	153
+bact00538	bacteria_ctrl	Acaryochloris_marina_MBIC11017	trpS	tryptophan--tRNA ligase	1011
+bact00539	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	2OG-Fe(II) oxygenase	843
+bact00540	bacteria_ctrl	Acaryochloris_marina_MBIC11017	NA	tetratricopeptide repeat protein	1452
+bact00541	bacteria_ctrl	Aliinostoc_maniaoense	NA	helix-turn-helix domain-containing protein	294
+bact00542	bacteria_ctrl	Aliinostoc_maniaoense	miaA	tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA	900
+bact00543	bacteria_ctrl	Aliinostoc_maniaoense	NA	hypothetical protein	315
+bact00544	bacteria_ctrl	Aliinostoc_maniaoense	NA	XisH family protein	417
+bact00545	bacteria_ctrl	Aliinostoc_maniaoense	NA	hypothetical protein	159
+bact00546	bacteria_ctrl	Aliinostoc_maniaoense	NA	ABC transporter ATP-binding protein	1821
+bact00547	bacteria_ctrl	Aliinostoc_maniaoense	NA	DUF3288 family protein	297
+bact00548	bacteria_ctrl	Aliinostoc_maniaoense	NA	mersacidin/lichenicidin family type 2 lantibiotic	282
+bact00549	bacteria_ctrl	Aliinostoc_maniaoense	purB	adenylosuccinate lyase	1296
+bact00550	bacteria_ctrl	Aliinostoc_maniaoense	NA	hypothetical protein	165
+bact00551	bacteria_ctrl	Aliinostoc_maniaoense	NA	hypothetical protein	756
+bact00552	bacteria_ctrl	Aliinostoc_maniaoense	NA	GvpL/GvpF family gas vesicle protein	687
+bact00553	bacteria_ctrl	Aliinostoc_maniaoense	NA	sensor histidine kinase	1332
+bact00554	bacteria_ctrl	Aliinostoc_maniaoense	NA	AAA family ATPase	909
+bact00555	bacteria_ctrl	Aliinostoc_maniaoense	NA	spherulation-specific family 4 protein	810
+bact00556	bacteria_ctrl	Aliinostoc_maniaoense	eno	phosphopyruvate hydratase	1290
+bact00557	bacteria_ctrl	Aliinostoc_maniaoense	NA	hypothetical protein	246
+bact00558	bacteria_ctrl	Aliinostoc_maniaoense	NA	Uma2 family endonuclease	630
+bact00559	bacteria_ctrl	Aliinostoc_maniaoense	NA	integrase	1428
+bact00560	bacteria_ctrl	Aliinostoc_maniaoense	NA	TVP38/TMEM64 family protein	732
+bact00561	bacteria_ctrl	[Borrelia]_finlandensis	NA	response regulator	375
+bact00562	bacteria_ctrl	[Borrelia]_finlandensis	tmk	dTMP kinase	609
+bact00563	bacteria_ctrl	[Borrelia]_finlandensis	NA	peptide ABC transporter substrate-binding protein	1587
+bact00564	bacteria_ctrl	[Borrelia]_finlandensis	NA	RnfABCDGE type electron transport complex subunit D	2319
+bact00565	bacteria_ctrl	[Borrelia]_finlandensis	nusA	transcription termination factor NusA	1449
+bact00566	bacteria_ctrl	[Borrelia]_finlandensis	NA	hypothetical protein	276
+bact00567	bacteria_ctrl	[Borrelia]_finlandensis	NA	DUF759 family protein	288
+bact00568	bacteria_ctrl	[Borrelia]_finlandensis	cheD	chemoreceptor glutamine deamidase CheD	492
+bact00569	bacteria_ctrl	[Borrelia]_finlandensis	rimM	ribosome maturation factor RimM	501
+bact00570	bacteria_ctrl	[Borrelia]_finlandensis	NA	ATP-dependent helicase	1980
+bact00571	bacteria_ctrl	[Borrelia]_finlandensis	NA	hypothetical protein	651
+bact00572	bacteria_ctrl	[Borrelia]_finlandensis	NA	V-type ATP synthase subunit I	1827
+bact00573	bacteria_ctrl	[Borrelia]_finlandensis	bdr	Bdr family repetitive protein	417
+bact00574	bacteria_ctrl	[Borrelia]_finlandensis	pdeA	cyclic di-GMP phosphodiesterase PdeA	2013
+bact00575	bacteria_ctrl	[Borrelia]_finlandensis	rsmA	16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))-dimethyltransferase RsmA	846
+bact00576	bacteria_ctrl	[Borrelia]_finlandensis	NA	CPBP family intramembrane glutamic endopeptidase	714
+bact00577	bacteria_ctrl	[Borrelia]_finlandensis	psgB	HemN-related non-iron pseudo-SAM protein PsgB	1134
+bact00578	bacteria_ctrl	[Borrelia]_finlandensis	NA	ribose-phosphate pyrophosphokinase	1221
+bact00579	bacteria_ctrl	[Borrelia]_finlandensis	NA	DUF2147 domain-containing protein	561
+bact00580	bacteria_ctrl	[Borrelia]_finlandensis	rplL	50S ribosomal protein L7/L12	375
+bact00581	bacteria_ctrl	Borrelia_anserina_Es	secE	preprotein translocase subunit SecE	171
+bact00582	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	765
+bact00583	bacteria_ctrl	Borrelia_anserina_Es	pth	aminoacyl-tRNA hydrolase	573
+bact00584	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	300
+bact00585	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	390
+bact00586	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	1548
+bact00587	bacteria_ctrl	Borrelia_anserina_Es	NA	aminopeptidase	1239
+bact00588	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	369
+bact00589	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	747
+bact00590	bacteria_ctrl	Borrelia_anserina_Es	NA	BTA121 domain-containing protein surface lipoprotein	1548
+bact00591	bacteria_ctrl	Borrelia_anserina_Es	NA	AAA family ATPase	2454
+bact00592	bacteria_ctrl	Borrelia_anserina_Es	purB	adenylosuccinate lyase	1392
+bact00593	bacteria_ctrl	Borrelia_anserina_Es	NA	sugar phosphate nucleotidyltransferase	831
+bact00594	bacteria_ctrl	Borrelia_anserina_Es	NA	outer membrane protein assembly factor BamD	381
+bact00595	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	279
+bact00596	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	765
+bact00597	bacteria_ctrl	Borrelia_anserina_Es	NA	V-type ATP synthase subunit B	1302
+bact00598	bacteria_ctrl	Borrelia_anserina_Es	NA	ImmA/IrrE family metallo-endopeptidase	693
+bact00599	bacteria_ctrl	Borrelia_anserina_Es	NA	ABC transporter ATP-binding protein	687
+bact00600	bacteria_ctrl	Borrelia_anserina_Es	NA	hypothetical protein	462
+bact00601	bacteria_ctrl	Borreliella_afzelii_Tom3107	mvaD	diphosphomevalonate decarboxylase	939
+bact00602	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	methyl-accepting chemotaxis protein	2148
+bact00603	bacteria_ctrl	Borreliella_afzelii_Tom3107	rpoD	RNA polymerase sigma factor RpoD	1896
+bact00604	bacteria_ctrl	Borreliella_afzelii_Tom3107	ospB	outer surface lipoprotein OspB	900
+bact00605	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	two-component system sensor histidine kinase NtrB	1149
+bact00606	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	penicillin-binding protein	1887
+bact00607	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	ABC transporter ATP-binding protein	930
+bact00608	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	hypothetical protein	303
+bact00609	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	hypothetical protein	282
+bact00610	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	DUF1357 family protein	600
+bact00611	bacteria_ctrl	Borreliella_afzelii_Tom3107	nadE	NAD(+) synthase	1539
+bact00612	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	ribonuclease H family protein	600
+bact00613	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	rod shape-determining protein	1050
+bact00614	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	hypothetical protein	849
+bact00615	bacteria_ctrl	Borreliella_afzelii_Tom3107	rodA	rod shape-determining protein RodA	1317
+bact00616	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	DUF1463 family protein	423
+bact00617	bacteria_ctrl	Borreliella_afzelii_Tom3107	pfkB	1-phosphofructokinase	924
+bact00618	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	BB0689 family surface lipoprotein	468
+bact00619	bacteria_ctrl	Borreliella_afzelii_Tom3107	cmk	(d)CMP kinase	666
+bact00620	bacteria_ctrl	Borreliella_afzelii_Tom3107	NA	queuosine precursor transporter	702
+bact00621	bacteria_ctrl	Acanthopleuribacter_pedis	NA	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	1704
+bact00622	bacteria_ctrl	Acanthopleuribacter_pedis	NA	TlpA family protein disulfide reductase	558
+bact00623	bacteria_ctrl	Acanthopleuribacter_pedis	NA	hypothetical protein	396
+bact00624	bacteria_ctrl	Acanthopleuribacter_pedis	tnpB	IS66 family insertion sequence element accessory protein TnpB	345
+bact00625	bacteria_ctrl	Acanthopleuribacter_pedis	NA	NAD(P)/FAD-dependent oxidoreductase	1296
+bact00626	bacteria_ctrl	Acanthopleuribacter_pedis	NA	hypothetical protein	1026
+bact00627	bacteria_ctrl	Acanthopleuribacter_pedis	NA	bifunctional homocysteine S-methyltransferase/methylenetetrahydrofolate reductase	1899
+bact00628	bacteria_ctrl	Acanthopleuribacter_pedis	NA	TonB-dependent receptor	3006
+bact00629	bacteria_ctrl	Acanthopleuribacter_pedis	NA	alpha-ketoglutarate-dependent dioxygenase AlkB	573
+bact00630	bacteria_ctrl	Acanthopleuribacter_pedis	NA	hypothetical protein	429
+bact00631	bacteria_ctrl	Acanthopleuribacter_pedis	NA	O-antigen ligase family protein	1416
+bact00632	bacteria_ctrl	Acanthopleuribacter_pedis	NA	AAA family ATPase	642
+bact00633	bacteria_ctrl	Acanthopleuribacter_pedis	NA	TetR family transcriptional regulator	891
+bact00634	bacteria_ctrl	Acanthopleuribacter_pedis	NA	DNA adenine methylase	1944
+bact00635	bacteria_ctrl	Acanthopleuribacter_pedis	NA	RecQ family ATP-dependent DNA helicase	2106
+bact00636	bacteria_ctrl	Acanthopleuribacter_pedis	NA	hypothetical protein	267
+bact00637	bacteria_ctrl	Acanthopleuribacter_pedis	NA	hypothetical protein	357
+bact00638	bacteria_ctrl	Acanthopleuribacter_pedis	NA	Ig-like domain-containing protein	17718
+bact00639	bacteria_ctrl	Acanthopleuribacter_pedis	NA	hypothetical protein	255
+bact00640	bacteria_ctrl	Acanthopleuribacter_pedis	NA	hypothetical protein	1854
+bact00641	bacteria_ctrl	Acidisarcina_polymorpha	NA	LysR family transcriptional regulator	936
+bact00642	bacteria_ctrl	Acidisarcina_polymorpha	NA	MFS transporter	1290
+bact00643	bacteria_ctrl	Acidisarcina_polymorpha	NA	glycoside hydrolase family 16 protein	615
+bact00644	bacteria_ctrl	Acidisarcina_polymorpha	NA	M20/M25/M40 family metallo-hydrolase	1452
+bact00645	bacteria_ctrl	Acidisarcina_polymorpha	der	ribosome biogenesis GTPase Der	1716
+bact00646	bacteria_ctrl	Acidisarcina_polymorpha	bufB	MNIO family bufferin maturase	885
+bact00647	bacteria_ctrl	Acidisarcina_polymorpha	NA	hypothetical protein	675
+bact00648	bacteria_ctrl	Acidisarcina_polymorpha	NA	hypothetical protein	378
+bact00649	bacteria_ctrl	Acidisarcina_polymorpha	NA	hypothetical protein	402
+bact00650	bacteria_ctrl	Acidisarcina_polymorpha	NA	TonB-dependent receptor	3429
+bact00651	bacteria_ctrl	Acidisarcina_polymorpha	NA	helix-turn-helix domain-containing protein	447
+bact00652	bacteria_ctrl	Acidisarcina_polymorpha	uvrA	excinuclease ABC subunit UvrA	3030
+bact00653	bacteria_ctrl	Acidisarcina_polymorpha	NA	carbohydrate kinase family protein	936
+bact00654	bacteria_ctrl	Acidisarcina_polymorpha	NA	DUF2934 domain-containing protein	300
+bact00655	bacteria_ctrl	Acidisarcina_polymorpha	NA	hypothetical protein	204
+bact00656	bacteria_ctrl	Acidisarcina_polymorpha	NA	MmcQ/YjbR family DNA-binding protein	411
+bact00657	bacteria_ctrl	Acidisarcina_polymorpha	NA	outer membrane beta-barrel protein	3369
+bact00658	bacteria_ctrl	Acidisarcina_polymorpha	NA	lipocalin-like domain-containing protein	351
+bact00659	bacteria_ctrl	Acidisarcina_polymorpha	NA	DNA polymerase domain-containing protein	1335
+bact00660	bacteria_ctrl	Acidisarcina_polymorpha	NA	DUF885 domain-containing protein	1728
+bact00661	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	dihydroorotase	1287
+bact00662	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	proteasome-type protease	756
+bact00663	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	GWxTD domain-containing protein	1743
+bact00664	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	hypothetical protein	165
+bact00665	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	rnc	ribonuclease III	909
+bact00666	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	guaB	IMP dehydrogenase	1524
+bact00667	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	transcription antitermination factor NusB	1323
+bact00668	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	YgaP family membrane protein	213
+bact00669	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	hypothetical protein	375
+bact00670	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	type II secretion system F family protein	900
+bact00671	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	carB	carbamoyl-phosphate synthase large subunit	3282
+bact00672	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	ABC transporter ATP-binding protein	723
+bact00673	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	glpK	glycerol kinase GlpK	1491
+bact00674	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	metal-dependent hydrolase	711
+bact00675	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	3-hydroxybutyryl-CoA dehydrogenase	855
+bact00676	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	trifunctional glycoside hydrolase family 18/polysaccharide deacetylase/glycosyltransferase family 2 protein	3513
+bact00677	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	hypothetical protein	1719
+bact00678	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	hypE	hydrogenase expression/formation protein HypE	1125
+bact00679	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	chloride channel protein	1755
+bact00680	bacteria_ctrl	Acidobacterium_capsulatum_ATCC_51196	NA	manganese catalase family protein	852
+bact00681	bacteria_ctrl	Adhaeretor_mobilis	NA	GNAT family N-acetyltransferase	948
+bact00682	bacteria_ctrl	Adhaeretor_mobilis	NA	hypothetical protein	978
+bact00683	bacteria_ctrl	Adhaeretor_mobilis	NA	(5-formylfuran-3-yl)methyl phosphate synthase	783
+bact00684	bacteria_ctrl	Adhaeretor_mobilis	NA	PEP-CTERM sorting domain-containing protein	633
+bact00685	bacteria_ctrl	Adhaeretor_mobilis	NA	hypothetical protein	303
+bact00686	bacteria_ctrl	Adhaeretor_mobilis	NA	hypothetical protein	321
+bact00687	bacteria_ctrl	Adhaeretor_mobilis	bcp	thioredoxin-dependent thiol peroxidase	474
+bact00688	bacteria_ctrl	Adhaeretor_mobilis	NA	3-keto-disaccharide hydrolase	756
+bact00689	bacteria_ctrl	Adhaeretor_mobilis	folK	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase	771
+bact00690	bacteria_ctrl	Adhaeretor_mobilis	NA	LamG-like jellyroll fold domain-containing protein	1083
+bact00691	bacteria_ctrl	Adhaeretor_mobilis	NA	M56 family metallopeptidase	4530
+bact00692	bacteria_ctrl	Adhaeretor_mobilis	NA	hypothetical protein	474
+bact00693	bacteria_ctrl	Adhaeretor_mobilis	NA	tubulin-like doman-containing protein	3528
+bact00694	bacteria_ctrl	Adhaeretor_mobilis	NA	[protein-PII	3189
+bact00695	bacteria_ctrl	Adhaeretor_mobilis	NA	DUF2461 domain-containing protein	696
+bact00696	bacteria_ctrl	Adhaeretor_mobilis	NA	sodium:solute symporter family transporter	1920
+bact00697	bacteria_ctrl	Adhaeretor_mobilis	NA	DUF1559 domain-containing protein	1050
+bact00698	bacteria_ctrl	Adhaeretor_mobilis	NA	APC family permease	1305
+bact00699	bacteria_ctrl	Adhaeretor_mobilis	NA	PEP-CTERM sorting domain-containing protein	1929
+bact00700	bacteria_ctrl	Adhaeretor_mobilis	moaC	cyclic pyranopterin monophosphate synthase MoaC	501
+bact00701	bacteria_ctrl	Aeoliella_mucimassa	NA	tetratricopeptide repeat protein	4452
+bact00702	bacteria_ctrl	Aeoliella_mucimassa	NA	hypothetical protein	495
+bact00703	bacteria_ctrl	Aeoliella_mucimassa	NA	hypothetical protein	492
+bact00704	bacteria_ctrl	Aeoliella_mucimassa	NA	hypothetical protein	660
+bact00705	bacteria_ctrl	Aeoliella_mucimassa	NA	RtcB family protein	1413
+bact00706	bacteria_ctrl	Aeoliella_mucimassa	NA	DUF1559 family PulG-like putative transporter	1008
+bact00707	bacteria_ctrl	Aeoliella_mucimassa	pyrE	orotate phosphoribosyltransferase	549
+bact00708	bacteria_ctrl	Aeoliella_mucimassa	NA	MBL fold metallo-hydrolase	843
+bact00709	bacteria_ctrl	Aeoliella_mucimassa	purH	bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase	1575
+bact00710	bacteria_ctrl	Aeoliella_mucimassa	NA	polynucleotide kinase-phosphatase	2601
+bact00711	bacteria_ctrl	Aeoliella_mucimassa	NA	helix-turn-helix domain-containing protein	228
+bact00712	bacteria_ctrl	Aeoliella_mucimassa	NA	PSP1 family protein	546
+bact00713	bacteria_ctrl	Aeoliella_mucimassa	NA	ABC transporter ATP-binding protein	729
+bact00714	bacteria_ctrl	Aeoliella_mucimassa	NA	M56 family metallopeptidase	1581
+bact00715	bacteria_ctrl	Aeoliella_mucimassa	NA	DUF1501 domain-containing protein	1437
+bact00716	bacteria_ctrl	Aeoliella_mucimassa	NA	bile acid:sodium symporter family protein	951
+bact00717	bacteria_ctrl	Aeoliella_mucimassa	NA	hypothetical protein	2928
+bact00718	bacteria_ctrl	Aeoliella_mucimassa	NA	hypothetical protein	705
+bact00719	bacteria_ctrl	Aeoliella_mucimassa	NA	hypothetical protein	735
+bact00720	bacteria_ctrl	Aeoliella_mucimassa	NA	PEP-CTERM sorting domain-containing protein	5565
+bact00721	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	hydrolase	585
+bact00722	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	hypothetical protein	513
+bact00723	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	bifunctional riboflavin kinase/FAD synthetase	993
+bact00724	bacteria_ctrl	Anaerohalosphaera_lusitana	treY	malto-oligosyltrehalose synthase	2718
+bact00725	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	ribose-phosphate diphosphokinase	948
+bact00726	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	secondary thiamine-phosphate synthase enzyme YjbQ	420
+bact00727	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	response regulator	387
+bact00728	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	right-handed parallel beta-helix repeat-containing protein	1260
+bact00729	bacteria_ctrl	Anaerohalosphaera_lusitana	prmC	peptide chain release factor N(5)-glutamine methyltransferase	873
+bact00730	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	hypothetical protein	699
+bact00731	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	undecaprenyl-diphosphate phosphatase	978
+bact00732	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	glutamate synthase subunit beta	1425
+bact00733	bacteria_ctrl	Anaerohalosphaera_lusitana	atpE	ATP synthase F0 subunit C	270
+bact00734	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	type II toxin-antitoxin system death-on-curing family toxin	399
+bact00735	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	bi-domain-containing oxidoreductase	2097
+bact00736	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	class I SAM-dependent methyltransferase	1167
+bact00737	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	uroporphyrinogen decarboxylase family protein	1071
+bact00738	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	peptidylprolyl isomerase	1155
+bact00739	bacteria_ctrl	Anaerohalosphaera_lusitana	lexA	transcriptional repressor LexA	624
+bact00740	bacteria_ctrl	Anaerohalosphaera_lusitana	NA	O-antigen ligase family protein	2481
+bact00741	bacteria_ctrl	Actomonas_aquatica	NA	hypothetical protein	786
+bact00742	bacteria_ctrl	Actomonas_aquatica	NA	collagen-binding domain-containing protein	1128
+bact00743	bacteria_ctrl	Actomonas_aquatica	NA	alpha-N-arabinofuranosidase	1500
+bact00744	bacteria_ctrl	Actomonas_aquatica	NA	creatininase family protein	774
+bact00745	bacteria_ctrl	Actomonas_aquatica	NA	Maf family protein	585
+bact00746	bacteria_ctrl	Actomonas_aquatica	NA	HpcH/HpaI aldolase family protein	780
+bact00747	bacteria_ctrl	Actomonas_aquatica	NA	hypothetical protein	1641
+bact00748	bacteria_ctrl	Actomonas_aquatica	leuB	3-isopropylmalate dehydrogenase	1104
+bact00749	bacteria_ctrl	Actomonas_aquatica	NA	SGNH/GDSL hydrolase family protein	723
+bact00750	bacteria_ctrl	Actomonas_aquatica	flgG	flagellar basal-body rod protein FlgG	783
+bact00751	bacteria_ctrl	Actomonas_aquatica	NA	AIR synthase-related protein	1107
+bact00752	bacteria_ctrl	Actomonas_aquatica	NA	ABC transporter ATP-binding protein	720
+bact00753	bacteria_ctrl	Actomonas_aquatica	NA	MazG family protein	669
+bact00754	bacteria_ctrl	Actomonas_aquatica	NA	D-sedoheptulose-7-phosphate isomerase	627
+bact00755	bacteria_ctrl	Actomonas_aquatica	rplS	50S ribosomal protein L19	366
+bact00756	bacteria_ctrl	Actomonas_aquatica	NA	amidohydrolase	1437
+bact00757	bacteria_ctrl	Actomonas_aquatica	NA	bifunctional rhamnulose-1-phosphate aldolase/short-chain dehydrogenase	2193
+bact00758	bacteria_ctrl	Actomonas_aquatica	NA	RNA polymerase sigma factor	609
+bact00759	bacteria_ctrl	Actomonas_aquatica	NA	Tll0287-like domain-containing protein	651
+bact00760	bacteria_ctrl	Actomonas_aquatica	NA	amidohydrolase family protein	759
+bact00761	bacteria_ctrl	Akkermansia_biwaensis	NA	AAA family ATPase	1077
+bact00762	bacteria_ctrl	Akkermansia_biwaensis	NA	hypothetical protein	882
+bact00763	bacteria_ctrl	Akkermansia_biwaensis	ftsY	signal recognition particle-docking protein FtsY	849
+bact00764	bacteria_ctrl	Akkermansia_biwaensis	NA	RHS repeat-associated core domain-containing protein	630
+bact00765	bacteria_ctrl	Akkermansia_biwaensis	NA	LysM peptidoglycan-binding domain-containing protein	483
+bact00766	bacteria_ctrl	Akkermansia_biwaensis	cobA	uroporphyrinogen-III C-methyltransferase	1572
+bact00767	bacteria_ctrl	Akkermansia_biwaensis	NA	thermonuclease family protein	495
+bact00768	bacteria_ctrl	Akkermansia_biwaensis	carB	carbamoyl-phosphate synthase large subunit	3195
+bact00769	bacteria_ctrl	Akkermansia_biwaensis	NA	hypothetical protein	327
+bact00770	bacteria_ctrl	Akkermansia_biwaensis	rsgA	ribosome small subunit-dependent GTPase A	1122
+bact00771	bacteria_ctrl	Akkermansia_biwaensis	rpsF	30S ribosomal protein S6	285
+bact00772	bacteria_ctrl	Akkermansia_biwaensis	NA	phosphoribosylformylglycinamidine synthase subunit PurQ	708
+bact00773	bacteria_ctrl	Akkermansia_biwaensis	NA	glycoside hydrolase family 88 protein	1191
+bact00774	bacteria_ctrl	Akkermansia_biwaensis	NA	putative Ig domain-containing protein	1602
+bact00775	bacteria_ctrl	Akkermansia_biwaensis	NA	BACON domain-containing protein	561
+bact00776	bacteria_ctrl	Akkermansia_biwaensis	NA	hypothetical protein	153
+bact00777	bacteria_ctrl	Akkermansia_biwaensis	rpsH	30S ribosomal protein S8	402
+bact00778	bacteria_ctrl	Akkermansia_biwaensis	NA	alpha-1,2-fucosyltransferase	2250
+bact00779	bacteria_ctrl	Akkermansia_biwaensis	NA	hypothetical protein	357
+bact00780	bacteria_ctrl	Akkermansia_biwaensis	NA	DEAD/DEAH box helicase	1815
+bact00781	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	phage holin family protein	354
+bact00782	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	ester cyclase	420
+bact00783	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	rhodanese-like domain-containing protein	327
+bact00784	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	hypothetical protein	2046
+bact00785	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	ABC transporter substrate-binding protein	1245
+bact00786	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	map	type I methionyl aminopeptidase	798
+bact00787	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	hypothetical protein	873
+bact00788	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	trpE	anthranilate synthase component I	1410
+bact00789	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	integrase core domain-containing protein	1074
+bact00790	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	hypothetical protein	369
+bact00791	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	hypothetical protein	756
+bact00792	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	ABC transporter substrate-binding protein	831
+bact00793	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	metallophosphoesterase	762
+bact00794	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	aromatic ring-hydroxylating oxygenase subunit alpha	1101
+bact00795	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	DinB family protein	534
+bact00796	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	preA	NAD-dependent dihydropyrimidine dehydrogenase subunit PreA	1386
+bact00797	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	casB	type I-E CRISPR-associated protein Cse2/CasB	600
+bact00798	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	helix-turn-helix domain-containing protein	702
+bact00799	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	hypothetical protein	876
+bact00800	bacteria_ctrl	Allomeiothermus_silvanus_DSM_9946	NA	hypothetical protein	555
+bact00801	bacteria_ctrl	Deinococcus_actinosclerus	dxr	1-deoxy-D-xylulose-5-phosphate reductoisomerase	1191
+bact00802	bacteria_ctrl	Deinococcus_actinosclerus	NA	MerR family transcriptional regulator	831
+bact00803	bacteria_ctrl	Deinococcus_actinosclerus	NA	acetamidase/formamidase family protein	984
+bact00804	bacteria_ctrl	Deinococcus_actinosclerus	NA	hypothetical protein	228
+bact00805	bacteria_ctrl	Deinococcus_actinosclerus	NA	excinuclease ABC subunit UvrA	2550
+bact00806	bacteria_ctrl	Deinococcus_actinosclerus	NA	NUDIX hydrolase	678
+bact00807	bacteria_ctrl	Deinococcus_actinosclerus	NA	O-acetylhomoserine aminocarboxypropyltransferase/cysteine synthase family protein	1338
+bact00808	bacteria_ctrl	Deinococcus_actinosclerus	NA	hypothetical protein	273
+bact00809	bacteria_ctrl	Deinococcus_actinosclerus	NA	metallophosphoesterase	666
+bact00810	bacteria_ctrl	Deinococcus_actinosclerus	NA	beta-glucosidase	1809
+bact00811	bacteria_ctrl	Deinococcus_actinosclerus	NA	phosphodiesterase	825
+bact00812	bacteria_ctrl	Deinococcus_actinosclerus	NA	aminopeptidase	1236
+bact00813	bacteria_ctrl	Deinococcus_actinosclerus	NA	hypothetical protein	2742
+bact00814	bacteria_ctrl	Deinococcus_actinosclerus	deoC	deoxyribose-phosphate aldolase	678
+bact00815	bacteria_ctrl	Deinococcus_actinosclerus	NA	serine protease	852
+bact00816	bacteria_ctrl	Deinococcus_actinosclerus	NA	hypothetical protein	381
+bact00817	bacteria_ctrl	Deinococcus_actinosclerus	NA	hypothetical protein	342
+bact00818	bacteria_ctrl	Deinococcus_actinosclerus	NA	S8 family serine peptidase	2694
+bact00819	bacteria_ctrl	Deinococcus_actinosclerus	NA	hypothetical protein	426
+bact00820	bacteria_ctrl	Deinococcus_actinosclerus	NA	ROK family protein	570
+bact00821	bacteria_ctrl	Athalassotoga_saccharophila	NA	Gfo/Idh/MocA family protein	942
+bact00822	bacteria_ctrl	Athalassotoga_saccharophila	NA	50S ribosomal protein L25	660
+bact00823	bacteria_ctrl	Athalassotoga_saccharophila	NA	DEAD/DEAH box helicase	1338
+bact00824	bacteria_ctrl	Athalassotoga_saccharophila	NA	queuosine precursor transporter	687
+bact00825	bacteria_ctrl	Athalassotoga_saccharophila	NA	CPBP family intramembrane glutamic endopeptidase	540
+bact00826	bacteria_ctrl	Athalassotoga_saccharophila	NA	replication initiation protein	1446
+bact00827	bacteria_ctrl	Athalassotoga_saccharophila	NA	transcription antitermination factor NusB	1233
+bact00828	bacteria_ctrl	Athalassotoga_saccharophila	NA	proton-conducting transporter transmembrane domain-containing protein	1518
+bact00829	bacteria_ctrl	Athalassotoga_saccharophila	NA	metal-dependent hydrolase family protein	1245
+bact00830	bacteria_ctrl	Athalassotoga_saccharophila	rpsL	30S ribosomal protein S12	384
+bact00831	bacteria_ctrl	Athalassotoga_saccharophila	NA	methylenetetrahydrofolate reductase	939
+bact00832	bacteria_ctrl	Athalassotoga_saccharophila	ftsH	ATP-dependent zinc metalloprotease FtsH	1905
+bact00833	bacteria_ctrl	Athalassotoga_saccharophila	NA	NuoB/complex I 20 kDa subunit family protein	546
+bact00834	bacteria_ctrl	Athalassotoga_saccharophila	NA	AtpZ/AtpI family protein	267
+bact00835	bacteria_ctrl	Athalassotoga_saccharophila	NA	ribbon-helix-helix protein, CopG family	285
+bact00836	bacteria_ctrl	Athalassotoga_saccharophila	NA	alpha/beta fold hydrolase	789
+bact00837	bacteria_ctrl	Athalassotoga_saccharophila	NA	hypothetical protein	261
+bact00838	bacteria_ctrl	Athalassotoga_saccharophila	NA	mannose-1-phosphate guanylyltransferase	1005
+bact00839	bacteria_ctrl	Athalassotoga_saccharophila	rpmI	50S ribosomal protein L35	186
+bact00840	bacteria_ctrl	Athalassotoga_saccharophila	NA	helix-turn-helix domain-containing protein	270
+bact00841	bacteria_ctrl	Defluviitoga_tunisiensis	NA	ABC transporter substrate-binding protein	1980
+bact00842	bacteria_ctrl	Defluviitoga_tunisiensis	NA	transposase	351
+bact00843	bacteria_ctrl	Defluviitoga_tunisiensis	NA	ABC transporter permease	1068
+bact00844	bacteria_ctrl	Defluviitoga_tunisiensis	NA	metallophosphoesterase	1617
+bact00845	bacteria_ctrl	Defluviitoga_tunisiensis	NA	ABC transporter permease	969
+bact00846	bacteria_ctrl	Defluviitoga_tunisiensis	NA	hypothetical protein	1347
+bact00847	bacteria_ctrl	Defluviitoga_tunisiensis	NA	flagellar hook-basal body complex protein	2136
+bact00848	bacteria_ctrl	Defluviitoga_tunisiensis	leuS	leucine--tRNA ligase	2502
+bact00849	bacteria_ctrl	Defluviitoga_tunisiensis	hisB	imidazoleglycerol-phosphate dehydratase HisB	537
+bact00850	bacteria_ctrl	Defluviitoga_tunisiensis	NA	tetratricopeptide repeat protein	582
+bact00851	bacteria_ctrl	Defluviitoga_tunisiensis	NA	DUF4899 domain-containing protein	969
+bact00852	bacteria_ctrl	Defluviitoga_tunisiensis	rnpA	ribonuclease P protein component	375
+bact00853	bacteria_ctrl	Defluviitoga_tunisiensis	NA	TolB-like translocation protein	2463
+bact00854	bacteria_ctrl	Defluviitoga_tunisiensis	NA	MATE family efflux transporter	1374
+bact00855	bacteria_ctrl	Defluviitoga_tunisiensis	NA	ABC transporter ATP-binding protein	948
+bact00856	bacteria_ctrl	Defluviitoga_tunisiensis	fabG	3-oxoacyl-[acyl-carrier-protein	747
+bact00857	bacteria_ctrl	Defluviitoga_tunisiensis	NA	biotin--[acetyl-CoA-carboxylase	738
+bact00858	bacteria_ctrl	Defluviitoga_tunisiensis	NA	glycerol-3-phosphate responsive antiterminator	561
+bact00859	bacteria_ctrl	Defluviitoga_tunisiensis	aroH	chorismate mutase	348
+bact00860	bacteria_ctrl	Defluviitoga_tunisiensis	NA	hypothetical protein	684
+bact00861	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	hypothetical protein	1131
+bact00862	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	hypothetical protein	939
+bact00863	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	nusA	transcription termination factor NusA	1176
+bact00864	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	MFS transporter	1185
+bact00865	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	glmU	bifunctional UDP-N-acetylglucosamine diphosphorylase/glucosamine-1-phosphate N-acetyltransferase GlmU	1299
+bact00866	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	tetraacyldisaccharide 4'-kinase	945
+bact00867	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	hypothetical protein	966
+bact00868	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	yajC	preprotein translocase subunit YajC	264
+bact00869	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	hypothetical protein	435
+bact00870	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	crcB	fluoride efflux transporter CrcB	387
+bact00871	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	alanine/glycine:cation symporter family protein	1437
+bact00872	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	aldolase/citrate lyase family protein	2520
+bact00873	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	glmS	glutamine--fructose-6-phosphate transaminase (isomerizing)	1803
+bact00874	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	lpxD	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	948
+bact00875	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	VOC family protein	381
+bact00876	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	hypothetical protein	477
+bact00877	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	MBOAT family O-acyltransferase	1137
+bact00878	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	peptidylprolyl isomerase	825
+bact00879	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	NA	hypothetical protein	327
+bact00880	bacteria_ctrl	Aliarcobacter_butzleri_RM4018	mtaB	tRNA (N(6)-L-threonylcarbamoyladenosine(37)-C(2))-methylthiotransferase MtaB	1269
+bact00881	bacteria_ctrl	Arcobacter_acticola	xseA	exodeoxyribonuclease VII large subunit	1272
+bact00882	bacteria_ctrl	Arcobacter_acticola	NA	lytic transglycosylase domain-containing protein	1665
+bact00883	bacteria_ctrl	Arcobacter_acticola	NA	hypothetical protein	192
+bact00884	bacteria_ctrl	Arcobacter_acticola	NA	sugar nucleotidyltransferase	666
+bact00885	bacteria_ctrl	Arcobacter_acticola	NA	c-type cytochrome	759
+bact00886	bacteria_ctrl	Arcobacter_acticola	NA	response regulator transcription factor	534
+bact00887	bacteria_ctrl	Arcobacter_acticola	NA	nitrite/sulfite reductase	1737
+bact00888	bacteria_ctrl	Arcobacter_acticola	glpK	glycerol kinase GlpK	1371
+bact00889	bacteria_ctrl	Arcobacter_acticola	NA	DUF485 domain-containing protein	315
+bact00890	bacteria_ctrl	Arcobacter_acticola	NA	HpcH/HpaI aldolase/citrate lyase family protein	984
+bact00891	bacteria_ctrl	Arcobacter_acticola	NA	SMI1/KNR4 family protein	561
+bact00892	bacteria_ctrl	Arcobacter_acticola	NA	tetratricopeptide repeat protein	621
+bact00893	bacteria_ctrl	Arcobacter_acticola	NA	endonuclease MutS2	2205
+bact00894	bacteria_ctrl	Arcobacter_acticola	NA	S24 family peptidase	657
+bact00895	bacteria_ctrl	Arcobacter_acticola	NA	hypothetical protein	495
+bact00896	bacteria_ctrl	Arcobacter_acticola	NA	TIGR03915 family putative DNA repair protein	741
+bact00897	bacteria_ctrl	Arcobacter_acticola	NA	DUF5677 domain-containing protein	1041
+bact00898	bacteria_ctrl	Arcobacter_acticola	prx-suh	thiol peroxidase Prx-SUH	537
+bact00899	bacteria_ctrl	Arcobacter_acticola	NA	YceI family protein	567
+bact00900	bacteria_ctrl	Arcobacter_acticola	NA	class 1 fructose-bisphosphatase	843
+bact00901	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	hypothetical protein	474
+bact00902	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	AAA family ATPase	864
+bact00903	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	HlyD family secretion protein	1560
+bact00904	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	hypothetical protein	189
+bact00905	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	rnpA	ribonuclease P protein component	255
+bact00906	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	OmpA family protein	591
+bact00907	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	DNA-binding transcriptional response regulator	858
+bact00908	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	SPFH domain-containing protein	1050
+bact00909	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	abc-f	ribosomal protection-like ABC-F family protein	1932
+bact00910	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	branched-chain amino acid ABC transporter permease	1059
+bact00911	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	glycosyltransferase family 4 protein	1185
+bact00912	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	calcium:cation antiporter	1116
+bact00913	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	argininosuccinate synthase domain-containing protein	960
+bact00914	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	hypothetical protein	993
+bact00915	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	rpsE	30S ribosomal protein S5	477
+bact00916	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	dnaG	DNA primase	1638
+bact00917	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	RNA-binding domain-containing protein	1386
+bact00918	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	hypothetical protein	1377
+bact00919	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	hypothetical protein	810
+bact00920	bacteria_ctrl	Caminibacter_mediatlanticus_TB-2	NA	DUF1882 domain-containing protein	549
+bact00921	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	hypothetical protein	975
+bact00922	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	helix-turn-helix domain-containing protein	417
+bact00923	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	sortase	11469
+bact00924	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	glgX	glycogen debranching protein GlgX	2070
+bact00925	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	hypothetical protein	1215
+bact00926	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	ABC transporter ATP-binding protein	1257
+bact00927	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	DUF6391 domain-containing protein	504
+bact00928	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	nadS	NadS family protein	294
+bact00929	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	L-fucose/L-arabinose isomerase family protein	1437
+bact00930	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	DUF6062 family protein	726
+bact00931	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	GntR family transcriptional regulator	1005
+bact00932	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	priA	replication restart helicase PriA	2526
+bact00933	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	rpsF	30S ribosomal protein S6	285
+bact00934	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	thiolase domain-containing protein	1158
+bact00935	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	hypothetical protein	543
+bact00936	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	slipin family protein	987
+bact00937	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	glucoamylase family protein	1257
+bact00938	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	hypothetical protein	354
+bact00939	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	SWIM zinc finger family protein	300
+bact00940	bacteria_ctrl	Anaerolinea_thermophila_UNI-1	NA	PAS domain S-box protein	1353
+bact00941	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	alpha-galactosidase	2031
+bact00942	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	ABC transporter permease	1068
+bact00943	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	NAD-dependent epimerase/dehydratase family protein	993
+bact00944	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	menC	o-succinylbenzoate synthase	1110
+bact00945	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	MoaD/ThiS family protein	288
+bact00946	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	hypothetical protein	1623
+bact00947	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	5-(carboxyamino)imidazole ribonucleotide synthase	1167
+bact00948	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	glycoside hydrolase family 78 protein	2817
+bact00949	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	helicase-related protein	3627
+bact00950	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	hypothetical protein	627
+bact00951	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	ABC transporter ATP-binding protein	1833
+bact00952	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	DNA double-strand break repair nuclease NurA	1200
+bact00953	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	carbohydrate ABC transporter permease	909
+bact00954	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	ATP-binding protein	405
+bact00955	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	PIG-L deacetylase family protein	735
+bact00956	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	tuf	elongation factor Tu	1200
+bact00957	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	alpha/beta hydrolase family protein	831
+bact00958	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	arsenate reductase/protein-tyrosine-phosphatase family protein	786
+bact00959	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	NAD(P)H-dependent oxidoreductase subunit E	1785
+bact00960	bacteria_ctrl	Caldilinea_aerophila_DSM_14535_=_NBRC_104270	NA	SDR family NAD(P)-dependent oxidoreductase	771
+bact00961	bacteria_ctrl	Cetobacterium_ceti	NA	hypothetical protein	531
+bact00962	bacteria_ctrl	Cetobacterium_ceti	NA	HAD family hydrolase	798
+bact00963	bacteria_ctrl	Cetobacterium_ceti	dtd	D-aminoacyl-tRNA deacylase	453
+bact00964	bacteria_ctrl	Cetobacterium_ceti	NA	glycogen/starch/alpha-glucan phosphorylase	2382
+bact00965	bacteria_ctrl	Cetobacterium_ceti	uxuA	mannonate dehydratase	1050
+bact00966	bacteria_ctrl	Cetobacterium_ceti	NA	adenylate kinase	642
+bact00967	bacteria_ctrl	Cetobacterium_ceti	yqeC	selenium cofactor biosynthesis protein YqeC	1284
+bact00968	bacteria_ctrl	Cetobacterium_ceti	NA	Dps family protein	450
+bact00969	bacteria_ctrl	Cetobacterium_ceti	NA	hypothetical protein	723
+bact00970	bacteria_ctrl	Cetobacterium_ceti	NA	ArsR family transcriptional regulator	174
+bact00971	bacteria_ctrl	Cetobacterium_ceti	NA	M20 metallopeptidase family protein	1140
+bact00972	bacteria_ctrl	Cetobacterium_ceti	NA	Na+/H+ antiporter NhaC family protein	1500
+bact00973	bacteria_ctrl	Cetobacterium_ceti	NA	pseudouridine synthase	693
+bact00974	bacteria_ctrl	Cetobacterium_ceti	NA	thymidine phosphorylase	1314
+bact00975	bacteria_ctrl	Cetobacterium_ceti	NA	TonB-dependent receptor	2148
+bact00976	bacteria_ctrl	Cetobacterium_ceti	NA	thiazole synthase	768
+bact00977	bacteria_ctrl	Cetobacterium_ceti	NA	ribosomal-processing cysteine protease Prp	336
+bact00978	bacteria_ctrl	Cetobacterium_ceti	NA	DUF1971 domain-containing protein	477
+bact00979	bacteria_ctrl	Cetobacterium_ceti	rplJ	50S ribosomal protein L10	507
+bact00980	bacteria_ctrl	Cetobacterium_ceti	NA	N-glycosylase/DNA lyase	654
+bact00981	bacteria_ctrl	Fusobacterium_animalis	folK	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase	825
+bact00982	bacteria_ctrl	Fusobacterium_animalis	minD	septum site-determining protein MinD	795
+bact00983	bacteria_ctrl	Fusobacterium_animalis	cobK	precorrin-6A reductase	747
+bact00984	bacteria_ctrl	Fusobacterium_animalis	NA	phage baseplate protein	447
+bact00985	bacteria_ctrl	Fusobacterium_animalis	mnmG	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG	1902
+bact00986	bacteria_ctrl	Fusobacterium_animalis	NA	MFS transporter	1185
+bact00987	bacteria_ctrl	Fusobacterium_animalis	NA	hypothetical protein	360
+bact00988	bacteria_ctrl	Fusobacterium_animalis	NA	CCA tRNA nucleotidyltransferase	1329
+bact00989	bacteria_ctrl	Fusobacterium_animalis	NA	metal ABC transporter solute-binding protein, Zn/Mn family	909
+bact00990	bacteria_ctrl	Fusobacterium_animalis	NA	class I SAM-dependent methyltransferase	1227
+bact00991	bacteria_ctrl	Fusobacterium_animalis	NA	hypothetical protein	246
+bact00992	bacteria_ctrl	Fusobacterium_animalis	tig	trigger factor	1296
+bact00993	bacteria_ctrl	Fusobacterium_animalis	NA	tetratricopeptide repeat protein	2811
+bact00994	bacteria_ctrl	Fusobacterium_animalis	NA	hypothetical protein	1482
+bact00995	bacteria_ctrl	Fusobacterium_animalis	NA	5-deoxy-glucuronate isomerase	801
+bact00996	bacteria_ctrl	Fusobacterium_animalis	NA	NfeD family protein	426
+bact00997	bacteria_ctrl	Fusobacterium_animalis	mutS	DNA mismatch repair protein MutS	2631
+bact00998	bacteria_ctrl	Fusobacterium_animalis	NA	autotransporter-associated N-terminal domain-containing protein	6081
+bact00999	bacteria_ctrl	Fusobacterium_animalis	NA	energy transducer TonB	789
+bact01000	bacteria_ctrl	Fusobacterium_animalis	NA	hybrid sensor histidine kinase/response regulator	1872

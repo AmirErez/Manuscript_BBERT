@@ -1,0 +1,815 @@
+cds_id	category	organism	accession	gene	gene_raw	product	nt_len	aa_len
+mito00001	mito	Acnodon_oligacanthus	NC_133445.1	nad1	ND1	NADH dehydrogenase subunit 1	975	324
+mito00002	mito	Acnodon_oligacanthus	NC_133445.1	nad2	ND2	NADH dehydrogenase subunit 2	1046	348
+mito00003	mito	Acnodon_oligacanthus	NC_133445.1	cox1	COX1	cytochrome c oxidase subunit I	1557	518
+mito00004	mito	Acnodon_oligacanthus	NC_133445.1	cox2	COX2	cytochrome c oxidase subunit II	691	230
+mito00005	mito	Acnodon_oligacanthus	NC_133445.1	atp8	ATP8	ATP synthase F0 subunit 8	168	55
+mito00006	mito	Acnodon_oligacanthus	NC_133445.1	atp6	ATP6	ATP synthase F0 subunit 6	684	227
+mito00007	mito	Acnodon_oligacanthus	NC_133445.1	cox3	COX3	cytochrome c oxidase subunit III	785	261
+mito00008	mito	Acnodon_oligacanthus	NC_133445.1	nad3	ND3	NADH dehydrogenase subunit 3	349	116
+mito00009	mito	Acnodon_oligacanthus	NC_133445.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00010	mito	Acnodon_oligacanthus	NC_133445.1	nad4	ND4	NADH dehydrogenase subunit 4	1381	460
+mito00011	mito	Acnodon_oligacanthus	NC_133445.1	nad5	ND5	NADH dehydrogenase subunit 5	1839	612
+mito00012	mito	Acnodon_oligacanthus	NC_133445.1	nad6	ND6	NADH dehydrogenase subunit 6	519	172
+mito00013	mito	Acnodon_oligacanthus	NC_133445.1	cob	CYTB	cytochrome b	1141	380
+mito00014	mito	Aeschynomene_indica	NC_088526.1	nad2	nad2	NADH dehydrogenase subunit 2	1467	488
+mito00015	mito	Aeschynomene_indica	NC_088526.1	atp1	atp1	ATPase subunit 1	1539	512
+mito00016	mito	Aeschynomene_indica	NC_088526.1	nad1	nad1	NADH dehydrogenase subunit 1	978	325
+mito00017	mito	Aeschynomene_indica	NC_088526.1	nad3	nad3	NADH dehydrogenase subunit 3	357	118
+mito00018	mito	Aeschynomene_indica	NC_088526.1	rps12	rps12	ribosomal protein S12	378	125
+mito00019	mito	Aeschynomene_indica	NC_088526.1	ccmc	ccmC	cytochrome c biogenesis C	741	246
+mito00020	mito	Aeschynomene_indica	NC_088526.1	rps1	rps1	ribosomal protein S1	684	227
+mito00021	mito	Aeschynomene_indica	NC_088526.1	atp9	atp9	ATPase subunit 9	225	74
+mito00022	mito	Aeschynomene_indica	NC_088526.1	atp6	atp6	ATPase subunit 6	732	243
+mito00023	mito	Aeschynomene_indica	NC_088526.1	mttb	mttB	transport membrane protein	786	261
+mito00024	mito	Aeschynomene_indica	NC_088526.1	nad5	nad5	NADH dehydrogenase subunit 5	2001	666
+mito00025	mito	Aeschynomene_indica	NC_088526.1	ccmb	ccmB	cytochrome c biogenesis B	621	206
+mito00026	mito	Aeschynomene_indica	NC_088526.1	cox3	cox3	cytochrome c oxidase subunit 3	798	265
+mito00027	mito	Aeschynomene_indica	NC_088526.1	atp8	atp8	ATPase subunit 8	483	160
+mito00028	mito	Aeschynomene_indica	NC_088526.1	rps4	rps4	ribosomal protein S4	1065	354
+mito00029	mito	Aeschynomene_indica	NC_088526.1	nad7	nad7	NADH dehydrogenase subunit 7	1185	394
+mito00030	mito	Aeschynomene_indica	NC_088526.1	cob	cob	apocytochrome b	1179	392
+mito00031	mito	Aeschynomene_indica	NC_088526.1	rps14	rps14	ribosomal protein S14	330	109
+mito00032	mito	Aeschynomene_indica	NC_088526.1	rpl5	rpl5	ribosomal protein L5	558	185
+mito00033	mito	Aeschynomene_indica	NC_088526.1	ccmfn	ccmFn	cytochrome c biogenesis FN	1743	580
+mito00034	mito	Aeschynomene_indica	NC_088526.1	ccmfc	ccmFc	cytochrome c biogenesis FC	1332	443
+mito00035	mito	Aeschynomene_indica	NC_088526.1	nad9	nad9	NADH dehydrogenase subunit 9	573	190
+mito00036	mito	Aeschynomene_indica	NC_088526.1	nad6	nad6	NADH dehydrogenase subunit 6	660	219
+mito00037	mito	Aeschynomene_indica	NC_088526.1	rps14	rps14	ribosomal protein S14	330	109
+mito00038	mito	Aeschynomene_indica	NC_088526.1	rpl5	rpl5	ribosomal protein L5	558	185
+mito00039	mito	Aeschynomene_indica	NC_088526.1	cox2	cox2	cytochrome c oxidase subunit 2	1278	425
+mito00040	mito	Aeschynomene_indica	NC_088526.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	303	100
+mito00041	mito	Aeschynomene_indica	NC_088526.1	atp4	atp4	ATPase subunit 4	588	195
+mito00042	mito	Aeschynomene_indica	NC_088526.1	rps10	rps10	ribosomal protein S10	363	120
+mito00043	mito	Aeschynomene_indica	NC_088526.1	cox1	cox1	cytochrome c oxidase subunit 1	1584	527
+mito00044	mito	Aeschynomene_indica	NC_088526.1	rps3	rps3	ribosomal protein S3	1650	549
+mito00045	mito	Aeschynomene_indica	NC_088526.1	rpl16	rpl16	ribosomal protein L16	435	144
+mito00046	mito	Aeschynomene_indica	NC_088526.1	matr	matR	maturase	2001	666
+mito00047	mito	Aeschynomene_indica	NC_088526.1	nad4	nad4	NADH dehydrogenase subunit 4	1488	495
+mito00048	mito	Alternaria_tenuissima	NC_088497.1	cox3	COX3	cytochrome c oxidase subunit III	729	242
+mito00049	mito	Alternaria_tenuissima	NC_088497.1	rps3	rps3	Ribosomal protein S3	1473	490
+mito00050	mito	Alternaria_tenuissima	NC_088497.1	nad1	ND1	NADH dehydrogenase subunit 1	1116	371
+mito00051	mito	Alternaria_tenuissima	NC_088497.1	nad5	ND5	NADH dehydrogenase subunit 5	1992	663
+mito00052	mito	Alternaria_tenuissima	NC_088497.1	lagli	lagli	LAGLIDADG endonuclease	1104	367
+mito00053	mito	Alternaria_tenuissima	NC_088497.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	270	89
+mito00054	mito	Alternaria_tenuissima	NC_088497.1	nad4	ND4	NADH dehydrogenase subunit 4	1437	478
+mito00055	mito	Alternaria_tenuissima	NC_088497.1	nad3	ND3	NADH dehydrogenase subunit 3	1452	483
+mito00056	mito	Alternaria_tenuissima	NC_088497.1	nad2	ND2	NADH dehydrogenase subunit 2	1989	662
+mito00057	mito	Alternaria_tenuissima	NC_088497.1	cob	CYTB	cytochrome b	1167	388
+mito00058	mito	Alternaria_tenuissima	NC_088497.1	cox2	COX2	cytochrome c oxidase subunit II	756	251
+mito00059	mito	Alternaria_tenuissima	NC_088497.1	cox1	COX1	cytochrome c oxidase subunit I	2481	826
+mito00060	mito	Alternaria_tenuissima	NC_088497.1	nad6	ND6	NADH dehydrogenase subunit 6	597	198
+mito00061	mito	Alternaria_tenuissima	NC_088497.1	giy	giy	GIY endonuclease	861	286
+mito00062	mito	Alternaria_tenuissima	NC_088497.1	atp6	ATP6	ATP synthase F0 subunit 6	771	256
+mito00063	mito	Aplysia_californica	NC_005827.1	cox1	COX1	cytochrome c oxidase subunit I	1522	507
+mito00064	mito	Aplysia_californica	NC_005827.1	nad6	ND6	NADH dehydrogenase subunit 6	465	154
+mito00065	mito	Aplysia_californica	NC_005827.1	nad5	ND5	NADH dehydrogenase subunit 5	1650	549
+mito00066	mito	Aplysia_californica	NC_005827.1	nad1	ND1	NADH dehydrogenase subunit 1	888	295
+mito00067	mito	Aplysia_californica	NC_005827.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	330	109
+mito00068	mito	Aplysia_californica	NC_005827.1	cob	CYTB	cytochrome b	1099	366
+mito00069	mito	Aplysia_californica	NC_005827.1	cox2	COX2	cytochrome c oxidase subunit II	684	227
+mito00070	mito	Aplysia_californica	NC_005827.1	atp8	ATP8	ATP synthase F0 subunit 8	153	50
+mito00071	mito	Aplysia_californica	NC_005827.1	atp6	ATP6	ATP synthase F0 subunit 6	666	221
+mito00072	mito	Aplysia_californica	NC_005827.1	nad3	ND3	NADH dehydrogenase subunit 3	355	118
+mito00073	mito	Aplysia_californica	NC_005827.1	nad4	ND4	NADH dehydrogenase subunit 4	1302	433
+mito00074	mito	Aplysia_californica	NC_005827.1	cox3	COX3	cytochrome c oxidase subunit III	778	259
+mito00075	mito	Aplysia_californica	NC_005827.1	nad2	ND2	NADH dehydrogenase subunit 2	939	312
+mito00076	mito	Brachionichthys_hirsutus	NC_137527.1	nad1	ND1	NADH dehydrogenase subunit 1	975	324
+mito00077	mito	Brachionichthys_hirsutus	NC_137527.1	nad3	ND3	NADH dehydrogenase subunit 3	349	116
+mito00078	mito	Brachionichthys_hirsutus	NC_137527.1	nad4	ND4	NADH dehydrogenase subunit 4	1374	457
+mito00079	mito	Brachionichthys_hirsutus	NC_137527.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00080	mito	Brachionichthys_hirsutus	NC_137527.1	cob	CYTB	cytochrome b	1140	379
+mito00081	mito	Brachionichthys_hirsutus	NC_137527.1	nad2	ND2	NADH dehydrogenase subunit 2	1041	346
+mito00082	mito	Brachionichthys_hirsutus	NC_137527.1	cox1	COX1	cytochrome c oxidase subunit I	1557	518
+mito00083	mito	Brachionichthys_hirsutus	NC_137527.1	cox2	COX2	cytochrome c oxidase subunit II	687	228
+mito00084	mito	Brachionichthys_hirsutus	NC_137527.1	atp8	ATP8	ATP synthase F0 subunit 8	144	47
+mito00085	mito	Brachionichthys_hirsutus	NC_137527.1	atp6	ATP6	ATP synthase F0 subunit 6	687	228
+mito00086	mito	Brachionichthys_hirsutus	NC_137527.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00087	mito	Brachionichthys_hirsutus	NC_137527.1	nad5	ND5	NADH dehydrogenase subunit 5	1830	609
+mito00088	mito	Brachionichthys_hirsutus	NC_137527.1	nad6	ND6	NADH dehydrogenase subunit 6	513	170
+mito00089	mito	Carpomya_incompleta	NC_071720.1	nad2	ND2	NADH dehydrogenase subunit 2	1023	340
+mito00090	mito	Carpomya_incompleta	NC_071720.1	cox1	COX1	cytochrome c oxidase subunit I	1534	511
+mito00091	mito	Carpomya_incompleta	NC_071720.1	cox2	COX2	cytochrome c oxidase subunit II	688	229
+mito00092	mito	Carpomya_incompleta	NC_071720.1	atp8	ATP8	ATP synthase F0 subunit 8	162	53
+mito00093	mito	Carpomya_incompleta	NC_071720.1	atp6	ATP6	ATP synthase F0 subunit 6	678	225
+mito00094	mito	Carpomya_incompleta	NC_071720.1	cox3	COX3	cytochrome c oxidase subunit III	789	262
+mito00095	mito	Carpomya_incompleta	NC_071720.1	nad3	ND3	NADH dehydrogenase subunit 3	354	117
+mito00096	mito	Carpomya_incompleta	NC_071720.1	nad5	ND5	NADH dehydrogenase subunit 5	1717	572
+mito00097	mito	Carpomya_incompleta	NC_071720.1	nad4	ND4	NADH dehydrogenase subunit 4	1341	446
+mito00098	mito	Carpomya_incompleta	NC_071720.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00099	mito	Carpomya_incompleta	NC_071720.1	nad6	ND6	NADH dehydrogenase subunit 6	525	174
+mito00100	mito	Carpomya_incompleta	NC_071720.1	cob	CYTB	cytochrome b	1137	378
+mito00101	mito	Carpomya_incompleta	NC_071720.1	nad1	ND1	NADH dehydrogenase subunit 1	940	313
+mito00102	mito	Caryodaphnopsis_henryi	NC_088584.1	rpl5	rpl5	ribosomal protein L5	558	185
+mito00103	mito	Caryodaphnopsis_henryi	NC_088584.1	rps14	rps14	ribosomal protein S14	303	100
+mito00104	mito	Caryodaphnopsis_henryi	NC_088584.1	cob	cob	apocytochrome b	1182	393
+mito00105	mito	Caryodaphnopsis_henryi	NC_088584.1	nad2	nad2	NADH dehydrogenase subunit 2	1467	488
+mito00106	mito	Caryodaphnopsis_henryi	NC_088584.1	cox1	cox1	cytochrome c oxidase subunit 1	1584	527
+mito00107	mito	Caryodaphnopsis_henryi	NC_088584.1	ccmfc	ccmFC	cytochrome c biogenesis FC	1347	448
+mito00108	mito	Caryodaphnopsis_henryi	NC_088584.1	atp1	atp1	ATP synthase F1 subunit 1	1530	509
+mito00109	mito	Caryodaphnopsis_henryi	NC_088584.1	sdh4	sdh4	succinate dehydrogenase subunit 4	378	125
+mito00110	mito	Caryodaphnopsis_henryi	NC_088584.1	cox3	cox3	cytochrome c oxidase subunit 3	798	265
+mito00111	mito	Caryodaphnopsis_henryi	NC_088584.1	atp8	atp8	ATPase subunit 8	480	159
+mito00112	mito	Caryodaphnopsis_henryi	NC_088584.1	nad1	nad1	NADH dehydrogenase subunit 1	972	323
+mito00113	mito	Caryodaphnopsis_henryi	NC_088584.1	ccmb	ccmB	cytochrome c maturation protein B	621	206
+mito00114	mito	Caryodaphnopsis_henryi	NC_088584.1	rps11	rps11	ribosomal protein S11	516	172
+mito00115	mito	Caryodaphnopsis_henryi	NC_088584.1	nad9	nad9	NADH dehydrogenase subunit 9	573	190
+mito00116	mito	Caryodaphnopsis_henryi	NC_088584.1	rps2	rps2	ribosomal protein S2	621	206
+mito00117	mito	Caryodaphnopsis_henryi	NC_088584.1	nad5	nad5	NADH dehydrogenase subunit 5	2001	666
+mito00118	mito	Caryodaphnopsis_henryi	NC_088584.1	nad3	nad3	NADH dehydrogenase subunit 3	357	118
+mito00119	mito	Caryodaphnopsis_henryi	NC_088584.1	rps12	rps12	ribosomal protein S12	378	125
+mito00120	mito	Caryodaphnopsis_henryi	NC_088584.1	rpl2	rpl2	ribosomal protein L2	1668	555
+mito00121	mito	Caryodaphnopsis_henryi	NC_088584.1	rps19	rps19	ribosomal protein S19	282	93
+mito00122	mito	Caryodaphnopsis_henryi	NC_088584.1	rps3	rps3	ribosomal protein S3	1692	563
+mito00123	mito	Caryodaphnopsis_henryi	NC_088584.1	rpl16	rpl16	ribosomal protein L16	516	171
+mito00124	mito	Caryodaphnopsis_henryi	NC_088584.1	rpl10	rpl10	ribosomal protein L10	486	161
+mito00125	mito	Caryodaphnopsis_henryi	NC_088584.1	atp9	atp9	ATP synthase F0 subunit 9	225	75
+mito00126	mito	Caryodaphnopsis_henryi	NC_088584.1	rps13	rps13	ribosomal protein S13	351	116
+mito00127	mito	Caryodaphnopsis_henryi	NC_088584.1	rps4	rps4	ribosomal protein S4	1050	349
+mito00128	mito	Caryodaphnopsis_henryi	NC_088584.1	ccmfn	ccmFN	cytochrome c maturation protein CcmFN	1812	603
+mito00129	mito	Caryodaphnopsis_henryi	NC_088584.1	rps1	rps1	ribosomal protein S1	606	201
+mito00130	mito	Caryodaphnopsis_henryi	NC_088584.1	rps7	rps7	ribosomal protein S7	450	149
+mito00131	mito	Caryodaphnopsis_henryi	NC_088584.1	atp6	atp6	ATP synthase F0 subunit 6	720	240
+mito00132	mito	Caryodaphnopsis_henryi	NC_088584.1	ccmc	ccmC	cytochrome c biogenesis C	768	255
+mito00133	mito	Caryodaphnopsis_henryi	NC_088584.1	matr	matR	maturase-related protein	1200	399
+mito00134	mito	Caryodaphnopsis_henryi	NC_088584.1	sdh3	sdh3	succinate dehydrogenase subunit 3	552	184
+mito00135	mito	Caryodaphnopsis_henryi	NC_088584.1	atp4	atp4	ATPase subunit 4	588	195
+mito00136	mito	Caryodaphnopsis_henryi	NC_088584.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	303	100
+mito00137	mito	Caryodaphnopsis_henryi	NC_088584.1	mttb	mttB	Sec-independent protein translocase	801	266
+mito00138	mito	Caryodaphnopsis_henryi	NC_088584.1	rps10	rps10	ribosomal protein S10	363	120
+mito00139	mito	Caryodaphnopsis_henryi	NC_088584.1	nad4	nad4	NADH dehydrogenase subunit 4	1488	495
+mito00140	mito	Caryodaphnopsis_henryi	NC_088584.1	cox2	cox2	cytochrome c oxidase subunit 2	759	252
+mito00141	mito	Caryodaphnopsis_henryi	NC_088584.1	nad6	nad6	NADH dehydrogenase subunit 6	741	246
+mito00142	mito	Caryodaphnopsis_henryi	NC_088584.1	nad7	nad7	NADH dehydrogenase subunit 7	1185	394
+mito00143	mito	Eimeria_tenella	NC_088458.1	cob	cob	cytochrome b	1080	359
+mito00144	mito	Eimeria_tenella	NC_088458.1	cox1	cox1	cytochrome c oxidase subunit 1	1443	480
+mito00145	mito	Eimeria_tenella	NC_088458.1	cox3	cox3	cytochrome c oxidase subunit 3	756	251
+mito00146	mito	Geniotrigona_thoracica	NC_135249.1	nad2	ND2	NADH dehydrogenase subunit 2	979	326
+mito00147	mito	Geniotrigona_thoracica	NC_135249.1	cox1	COX1	cytochrome c oxidase subunit I	1559	519
+mito00148	mito	Geniotrigona_thoracica	NC_135249.1	cox2	COX2	cytochrome c oxidase subunit II	682	227
+mito00149	mito	Geniotrigona_thoracica	NC_135249.1	atp8	ATP8	ATP synthase F0 subunit 8	171	56
+mito00150	mito	Geniotrigona_thoracica	NC_135249.1	atp6	ATP6	ATP synthase F0 subunit 6	684	227
+mito00151	mito	Geniotrigona_thoracica	NC_135249.1	cox3	COX3	cytochrome c oxidase subunit III	780	259
+mito00152	mito	Geniotrigona_thoracica	NC_135249.1	nad3	ND3	NADH dehydrogenase subunit 3	354	117
+mito00153	mito	Geniotrigona_thoracica	NC_135249.1	nad1	ND1	NADH dehydrogenase subunit 1	933	310
+mito00154	mito	Geniotrigona_thoracica	NC_135249.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	276	91
+mito00155	mito	Geniotrigona_thoracica	NC_135249.1	nad4	ND4	NADH dehydrogenase subunit 4	1305	434
+mito00156	mito	Geniotrigona_thoracica	NC_135249.1	nad5	ND5	NADH dehydrogenase subunit 5	1653	550
+mito00157	mito	Geniotrigona_thoracica	NC_135249.1	nad6	ND6	NADH dehydrogenase subunit 6	534	177
+mito00158	mito	Geniotrigona_thoracica	NC_135249.1	cob	CYTB	cytochrome b	1146	381
+mito00159	mito	Goera_martynowi	NC_069257.1	nad2	ND2	NADH dehydrogenase subunit 2	1029	342
+mito00160	mito	Goera_martynowi	NC_069257.1	cox1	COX1	cytochrome c oxidase subunit I	1531	510
+mito00161	mito	Goera_martynowi	NC_069257.1	cox2	COX2	cytochrome c oxidase subunit II	681	226
+mito00162	mito	Goera_martynowi	NC_069257.1	atp8	ATP8	ATP synthase F0 subunit 8	171	56
+mito00163	mito	Goera_martynowi	NC_069257.1	atp6	ATP6	ATP synthase F0 subunit 6	675	224
+mito00164	mito	Goera_martynowi	NC_069257.1	cox3	COX3	cytochrome c oxidase subunit III	789	262
+mito00165	mito	Goera_martynowi	NC_069257.1	nad3	ND3	NADH dehydrogenase subunit 3	354	117
+mito00166	mito	Goera_martynowi	NC_069257.1	nad5	ND5	NADH dehydrogenase subunit 5	1728	575
+mito00167	mito	Goera_martynowi	NC_069257.1	nad4	ND4	NADH dehydrogenase subunit 4	1338	445
+mito00168	mito	Goera_martynowi	NC_069257.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	294	97
+mito00169	mito	Goera_martynowi	NC_069257.1	nad6	ND6	NADH dehydrogenase subunit 6	519	172
+mito00170	mito	Goera_martynowi	NC_069257.1	cob	CYTB	cytochrome b	1146	381
+mito00171	mito	Goera_martynowi	NC_069257.1	nad1	ND1	NADH dehydrogenase subunit 1	957	318
+mito00172	mito	Gonatophragmium_mori	NC_072175.1	atp6	atp6	ATP synthase F0 subunit 6	780	259
+mito00173	mito	Gonatophragmium_mori	NC_072175.1	orf863	orf863	hypothetical protein	2592	863
+mito00174	mito	Gonatophragmium_mori	NC_072175.1	orf661	orf661	hypothetical protein	1986	661
+mito00175	mito	Gonatophragmium_mori	NC_072175.1	nad4	nad4	NADH dehydrogenase subunit 4	1470	489
+mito00176	mito	Gonatophragmium_mori	NC_072175.1	orf285	orf285	hypothetical protein	858	285
+mito00177	mito	Gonatophragmium_mori	NC_072175.1	orf361	orf361	hypothetical protein	1086	361
+mito00178	mito	Gonatophragmium_mori	NC_072175.1	orf520	orf520	hypothetical protein	1563	520
+mito00179	mito	Gonatophragmium_mori	NC_072175.1	cox2	cox2	cytochrome c oxidase subunit 2	801	266
+mito00180	mito	Gonatophragmium_mori	NC_072175.1	orf336	orf336	hypothetical protein	1011	336
+mito00181	mito	Gonatophragmium_mori	NC_072175.1	cob	cob	apocytochrome b	1041	346
+mito00182	mito	Gonatophragmium_mori	NC_072175.1	orf302	orf302	hypothetical protein	909	302
+mito00183	mito	Gonatophragmium_mori	NC_072175.1	orf442	orf442	hypothetical protein	1329	442
+mito00184	mito	Gonatophragmium_mori	NC_072175.1	orf125	orf125	hypothetical protein	378	125
+mito00185	mito	Gonatophragmium_mori	NC_072175.1	orf186	orf186	hypothetical protein	561	186
+mito00186	mito	Gonatophragmium_mori	NC_072175.1	nad1	nad1	NADH dehydrogenase subunit 1	1860	619
+mito00187	mito	Gonatophragmium_mori	NC_072175.1	orf110	orf110	hypothetical protein	333	110
+mito00188	mito	Gonatophragmium_mori	NC_072175.1	cox3	cox3	cytochrome c oxidase subunit 3	810	269
+mito00189	mito	Gonatophragmium_mori	NC_072175.1	orf306	orf306	hypothetical protein	918	305
+mito00190	mito	Gonatophragmium_mori	NC_072175.1	orf232	orf232	hypothetical protein	699	232
+mito00191	mito	Gonatophragmium_mori	NC_072175.1	orf273	orf273	hypothetical protein	822	273
+mito00192	mito	Gonatophragmium_mori	NC_072175.1	nad6	nad6	NADH dehydrogenase subunit 6	681	226
+mito00193	mito	Gonatophragmium_mori	NC_072175.1	cox1	cox1	cytochrome c oxidase subunit 1	1710	569
+mito00194	mito	Gonatophragmium_mori	NC_072175.1	orf322	orf322	hypothetical protein	969	322
+mito00195	mito	Gonatophragmium_mori	NC_072175.1	orf374	orf374	hypothetical protein	1125	374
+mito00196	mito	Gonatophragmium_mori	NC_072175.1	orf386	orf386	hypothetical protein	1161	386
+mito00197	mito	Gonatophragmium_mori	NC_072175.1	orf350	orf350	hypothetical protein	1047	348
+mito00198	mito	Gonatophragmium_mori	NC_072175.1	orf295	orf295	hypothetical protein	888	295
+mito00199	mito	Gonatophragmium_mori	NC_072175.1	orf260	orf260	hypothetical protein	783	260
+mito00200	mito	Gonatophragmium_mori	NC_072175.1	orf136	orf136	hypothetical protein	411	136
+mito00201	mito	Gonatophragmium_mori	NC_072175.1	orf323	orf323	hypothetical protein	972	323
+mito00202	mito	Gonatophragmium_mori	NC_072175.1	orf363	orf363	hypothetical protein	1092	363
+mito00203	mito	Gonatophragmium_mori	NC_072175.1	orf249	orf249	hypothetical protein	750	249
+mito00204	mito	Gonatophragmium_mori	NC_072175.1	orf367	orf367	hypothetical protein	1104	367
+mito00205	mito	Gonatophragmium_mori	NC_072175.1	orf120	orf120	hypothetical protein	363	120
+mito00206	mito	Gonatophragmium_mori	NC_072175.1	orf103	orf103	hypothetical protein	312	103
+mito00207	mito	Gonatophragmium_mori	NC_072175.1	nad2	nad2	NADH dehydrogenase subunit 2	1791	596
+mito00208	mito	Gonatophragmium_mori	NC_072175.1	nad3	nad3	NADH dehydrogenase subunit 3	372	123
+mito00209	mito	Gonatophragmium_mori	NC_072175.1	nad4l	nad4l	NADH dehydrogenase subunit 4L	270	89
+mito00210	mito	Gonatophragmium_mori	NC_072175.1	nad5	nad5	NADH dehydrogenase subunit 5	1080	359
+mito00211	mito	Gonatophragmium_mori	NC_072175.1	orf413	orf413	hypothetical protein	1242	413
+mito00212	mito	Gonatophragmium_mori	NC_072175.1	orf296	orf296	hypothetical protein	888	295
+mito00213	mito	Gonatophragmium_mori	NC_072175.1	orf336	orf336	hypothetical protein	1008	335
+mito00214	mito	Gormaniella_terricola	NC_066824.1	cox2a	cox2a	cytochrome c oxidase subunit 2a	399	132
+mito00215	mito	Gormaniella_terricola	NC_066824.1	nad2	nad2	NADH dehydrogenase subunit 2	1476	491
+mito00216	mito	Gormaniella_terricola	NC_066824.1	nad3	nad3	NADH dehydrogenase subunit 3	354	117
+mito00217	mito	Gormaniella_terricola	NC_066824.1	nad6	nad6	NADH dehydrogenase subunit 6	651	216
+mito00218	mito	Gormaniella_terricola	NC_066824.1	nad1	nad1	NADH dehydrogenase subunit 1	951	316
+mito00219	mito	Gormaniella_terricola	NC_066824.1	nad4	nad4	NADH dehydrogenase subunit 4	1410	469
+mito00220	mito	Gormaniella_terricola	NC_066824.1	orf105	orf105	hypothetical protein	315	104
+mito00221	mito	Gormaniella_terricola	NC_066824.1	atp9	atp9	ATP synthase F0 subunit 9	297	98
+mito00222	mito	Gormaniella_terricola	NC_066824.1	orf123	orf123	hypothetical protein	699	232
+mito00223	mito	Gormaniella_terricola	NC_066824.1	orf69	orf69	hypothetical protein	678	225
+mito00224	mito	Gormaniella_terricola	NC_066824.1	orf107	orf107	hypothetical protein	324	107
+mito00225	mito	Gormaniella_terricola	NC_066824.1	orf68	orf68	hypothetical protein	807	268
+mito00226	mito	Gormaniella_terricola	NC_066824.1	cox3	cox3	cytochrome c oxidase subunit 3	792	263
+mito00227	mito	Gormaniella_terricola	NC_066824.1	nad4l	nadh4l	nadh subunit 4L	285	94
+mito00228	mito	Gormaniella_terricola	NC_066824.1	orf110	orf110	hypothetical protein	333	110
+mito00229	mito	Gormaniella_terricola	NC_066824.1	nad5	nadh5	NADH dehydrogenase subunit 5	1605	534
+mito00230	mito	Gormaniella_terricola	NC_066824.1	cox1	cox1	Cytochrome c oxidase I	1596	531
+mito00231	mito	Gormaniella_terricola	NC_066824.1	orf353	orf353	putative LAGLIDADG homing endonuclease	1026	341
+mito00232	mito	Gormaniella_terricola	NC_066824.1	orf76	orf76	hypothetical protein	1149	382
+mito00233	mito	Gormaniella_terricola	NC_066824.1	cob	cob	apocytochrome b	1173	390
+mito00234	mito	Gormaniella_terricola	NC_066824.1	orf404	orf404	hypothetical protein	1026	341
+mito00235	mito	Halicephalobus_mephisto	NC_085811.1	cox1	COX1	cytochrome c oxidase subunit I	1575	524
+mito00236	mito	Halicephalobus_mephisto	NC_085811.1	cox2	COX2	cytochrome c oxidase subunit II	699	232
+mito00237	mito	Halicephalobus_mephisto	NC_085811.1	nad3	ND3	NADH dehydrogenase subunit 3	333	110
+mito00238	mito	Halicephalobus_mephisto	NC_085811.1	nad5	ND5	NADH dehydrogenase subunit 5	1548	515
+mito00239	mito	Halicephalobus_mephisto	NC_085811.1	nad6	ND6	NADH dehydrogenase subunit 6	420	139
+mito00240	mito	Halicephalobus_mephisto	NC_085811.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	234	77
+mito00241	mito	Halicephalobus_mephisto	NC_085811.1	nad1	ND1	NADH dehydrogenase subunit 1	873	290
+mito00242	mito	Halicephalobus_mephisto	NC_085811.1	atp6	ATP6	ATP synthase F0 subunit 6	603	200
+mito00243	mito	Halicephalobus_mephisto	NC_085811.1	nad2	ND2	NADH dehydrogenase subunit 2	841	280
+mito00244	mito	Halicephalobus_mephisto	NC_085811.1	cob	CYTB	cytochrome b	1107	368
+mito00245	mito	Halicephalobus_mephisto	NC_085811.1	cox3	COX3	cytochrome c oxidase subunit III	769	256
+mito00246	mito	Halicephalobus_mephisto	NC_085811.1	nad4	ND4	NADH dehydrogenase subunit 4	1218	405
+mito00247	mito	Hypolimnas_usambara	NC_064725.1	nad2	ND2	NADH dehydrogenase subunit 2	1014	337
+mito00248	mito	Hypolimnas_usambara	NC_064725.1	cox1	COX1	cytochrome c oxidase subunit I	1531	510
+mito00249	mito	Hypolimnas_usambara	NC_064725.1	cox2	COX2	cytochrome c oxidase subunit II	676	225
+mito00250	mito	Hypolimnas_usambara	NC_064725.1	atp8	ATP8	ATP synthase F0 subunit 8	162	53
+mito00251	mito	Hypolimnas_usambara	NC_064725.1	atp6	ATP6	ATP synthase F0 subunit 6	678	225
+mito00252	mito	Hypolimnas_usambara	NC_064725.1	cox3	COX3	cytochrome c oxidase subunit III	789	262
+mito00253	mito	Hypolimnas_usambara	NC_064725.1	nad3	ND3	NADH dehydrogenase subunit 3	354	117
+mito00254	mito	Hypolimnas_usambara	NC_064725.1	nad5	ND5	NADH dehydrogenase subunit 5	1734	577
+mito00255	mito	Hypolimnas_usambara	NC_064725.1	nad4	ND4	NADH dehydrogenase subunit 4	1339	446
+mito00256	mito	Hypolimnas_usambara	NC_064725.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	288	95
+mito00257	mito	Hypolimnas_usambara	NC_064725.1	nad6	ND6	NADH dehydrogenase subunit 6	528	175
+mito00258	mito	Hypolimnas_usambara	NC_064725.1	cob	CYTB	cytochrome b	1152	383
+mito00259	mito	Hypolimnas_usambara	NC_064725.1	nad1	ND1	NADH dehydrogenase subunit 1	938	312
+mito00260	mito	Infundibulicybe_hongyinpan	NC_088561.1	cob	CYTB	cytochrome b	1161	386
+mito00261	mito	Infundibulicybe_hongyinpan	NC_088561.1	cox2	COX2	cytochrome c oxidase subunit II	765	254
+mito00262	mito	Infundibulicybe_hongyinpan	NC_088561.1	cox1	COX1	cytochrome c oxidase subunit I	1584	527
+mito00263	mito	Infundibulicybe_hongyinpan	NC_088561.1	nad4	ND4	NADH dehydrogenase subunit 4	1452	483
+mito00264	mito	Infundibulicybe_hongyinpan	NC_088561.1	nad6	ND6	NADH dehydrogenase subunit 6	633	210
+mito00265	mito	Infundibulicybe_hongyinpan	NC_088561.1	nad2	ND2	NADH dehydrogenase subunit 2	1686	561
+mito00266	mito	Infundibulicybe_hongyinpan	NC_088561.1	nad3	ND3	NADH dehydrogenase subunit 3	381	126
+mito00267	mito	Infundibulicybe_hongyinpan	NC_088561.1	atp6	ATP6	ATP synthase F0 subunit a	768	255
+mito00268	mito	Infundibulicybe_hongyinpan	NC_088561.1	orf140	orf140	hypothetical protein	423	140
+mito00269	mito	Infundibulicybe_hongyinpan	NC_088561.1	atp9	ATP9	ATP synthase F0 subunit c	222	73
+mito00270	mito	Infundibulicybe_hongyinpan	NC_088561.1	orf103	orf103	hypothetical protein	312	103
+mito00271	mito	Infundibulicybe_hongyinpan	NC_088561.1	nad5	ND5	NADH dehydrogenase subunit 5	1995	664
+mito00272	mito	Infundibulicybe_hongyinpan	NC_088561.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	267	88
+mito00273	mito	Infundibulicybe_hongyinpan	NC_088561.1	cox3	COX3	cytochrome c oxidase subunit III	810	269
+mito00274	mito	Infundibulicybe_hongyinpan	NC_088561.1	rps3	rps3	ribosomal protein S3	1851	616
+mito00275	mito	Infundibulicybe_hongyinpan	NC_088561.1	orf112	orf112	hypothetical protein	339	112
+mito00276	mito	Infundibulicybe_hongyinpan	NC_088561.1	orf106	orf106	hypothetical protein	321	106
+mito00277	mito	Infundibulicybe_hongyinpan	NC_088561.1	orf115	orf115	hypothetical protein	348	115
+mito00278	mito	Infundibulicybe_hongyinpan	NC_088561.1	orf102	orf102	hypothetical protein	309	102
+mito00279	mito	Infundibulicybe_hongyinpan	NC_088561.1	orf103	orf103	hypothetical protein	312	103
+mito00280	mito	Infundibulicybe_hongyinpan	NC_088561.1	atp8	ATP8	ATP synthase F0 subunit 8	159	52
+mito00281	mito	Infundibulicybe_hongyinpan	NC_088561.1	nad1	ND1	NADH dehydrogenase subunit 1	999	332
+mito00282	mito	Legerella_nova	NC_088457.1	cytochromecoxidasesubuniti	cytochrome c oxidase subunit I	cytochrome c oxidase subunit I	1554	517
+mito00283	mito	Legerella_nova	NC_088457.1	cytochromeoxidasesubunitiii	cytochrome oxidase subunit III	cytochrome oxidase subunit III	759	252
+mito00284	mito	Legerella_nova	NC_088457.1	cob	cytochrome b	cytochrome b	1140	379
+mito00285	mito	Limnomonas_spitsbergensis	NC_079587.1	cox1	cox1	cytochrome c oxidase subunit 1	1530	509
+mito00286	mito	Limnomonas_spitsbergensis	NC_079587.1	orf304	orf304	intron-encoded endonuclease family protein	915	304
+mito00287	mito	Limnomonas_spitsbergensis	NC_079587.1	orf231	orf231	intron-encoded endonuclease family protein	696	231
+mito00288	mito	Limnomonas_spitsbergensis	NC_079587.1	nad1	nad1	NADH dehydrogenase subunit 1	894	297
+mito00289	mito	Limnomonas_spitsbergensis	NC_079587.1	nad5	nad5	NADH dehydrogenase subunit 5	1704	567
+mito00290	mito	Limnomonas_spitsbergensis	NC_079587.1	nad6	nad6	NADH dehydrogenase subunit 6	468	155
+mito00291	mito	Limnomonas_spitsbergensis	NC_079587.1	nad4	nad4	NADH dehydrogenase subunit 4	1524	507
+mito00292	mito	Limnomonas_spitsbergensis	NC_079587.1	nad2	nad2	NADH dehydrogenase subunit 2	1515	504
+mito00293	mito	Limnomonas_spitsbergensis	NC_079587.1	cob	cob	cytochrome b	1143	380
+mito00294	mito	Limnomonas_spitsbergensis	NC_079587.1	orf308	orf308	intron-encoded homing endonuclease	927	308
+mito00295	mito	Macrotis_lagotis	NC_006520.1	nad1	ND1	NADH dehydrogenase subunit 1	957	318
+mito00296	mito	Macrotis_lagotis	NC_006520.1	nad2	ND2	NADH dehydrogenase subunit 2	1044	347
+mito00297	mito	Macrotis_lagotis	NC_006520.1	cox1	COX1	cytochrome c oxidase subunit I	1542	513
+mito00298	mito	Macrotis_lagotis	NC_006520.1	cox2	COX2	cytochrome c oxidase subunit II	682	227
+mito00299	mito	Macrotis_lagotis	NC_006520.1	atp8	ATP8	ATP synthase F0 subunit 8	210	69
+mito00300	mito	Macrotis_lagotis	NC_006520.1	atp6	ATP6	ATP synthase F0 subunit 6	679	226
+mito00301	mito	Macrotis_lagotis	NC_006520.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00302	mito	Macrotis_lagotis	NC_006520.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00303	mito	Macrotis_lagotis	NC_006520.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00304	mito	Macrotis_lagotis	NC_006520.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00305	mito	Macrotis_lagotis	NC_006520.1	nad5	ND5	NADH dehydrogenase subunit 5	1809	602
+mito00306	mito	Macrotis_lagotis	NC_006520.1	nad6	ND6	NADH dehydrogenase subunit 6	504	167
+mito00307	mito	Macrotis_lagotis	NC_006520.1	cob	CYTB	cytochrome b	1146	381
+mito00308	mito	Mergus_australis	NC_088568.1	nad1	ND1	NADH dehydrogenase subunit 1	978	325
+mito00309	mito	Mergus_australis	NC_088568.1	nad2	ND2	NADH dehydrogenase subunit 2	1039	346
+mito00310	mito	Mergus_australis	NC_088568.1	cox1	COX1	cytochrome c oxidase subunit I	1551	516
+mito00311	mito	Mergus_australis	NC_088568.1	cox2	COX2	cytochrome c oxidase subunit II	687	228
+mito00312	mito	Mergus_australis	NC_088568.1	atp8	ATP8	ATP synthase F0 subunit 8	168	55
+mito00313	mito	Mergus_australis	NC_088568.1	atp6	ATP6	ATP synthase F0 subunit 6	684	227
+mito00314	mito	Mergus_australis	NC_088568.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00315	mito	Mergus_australis	NC_088568.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00316	mito	Mergus_australis	NC_088568.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00317	mito	Mergus_australis	NC_088568.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00318	mito	Mergus_australis	NC_088568.1	nad5	ND5	NADH dehydrogenase subunit 5	1824	607
+mito00319	mito	Mergus_australis	NC_088568.1	cob	CYTB	cytochrome b	1143	380
+mito00320	mito	Mergus_australis	NC_088568.1	nad6	ND6	NADH dehydrogenase subunit 6	522	173
+mito00321	mito	Mergus_octosetaceus	NC_088569.1	nad1	ND1	NADH dehydrogenase subunit 1	978	325
+mito00322	mito	Mergus_octosetaceus	NC_088569.1	nad2	ND2	NADH dehydrogenase subunit 2	1039	346
+mito00323	mito	Mergus_octosetaceus	NC_088569.1	cox1	COX1	cytochrome c oxidase subunit I	1551	516
+mito00324	mito	Mergus_octosetaceus	NC_088569.1	cox2	COX2	cytochrome c oxidase subunit II	687	228
+mito00325	mito	Mergus_octosetaceus	NC_088569.1	atp8	ATP8	ATP synthase F0 subunit 8	168	55
+mito00326	mito	Mergus_octosetaceus	NC_088569.1	atp6	ATP6	ATP synthase F0 subunit 6	684	227
+mito00327	mito	Mergus_octosetaceus	NC_088569.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00328	mito	Mergus_octosetaceus	NC_088569.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00329	mito	Mergus_octosetaceus	NC_088569.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00330	mito	Mergus_octosetaceus	NC_088569.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00331	mito	Mergus_octosetaceus	NC_088569.1	nad5	ND5	NADH dehydrogenase subunit 5	1824	607
+mito00332	mito	Mergus_octosetaceus	NC_088569.1	cob	CYTB	cytochrome b	1143	380
+mito00333	mito	Mergus_octosetaceus	NC_088569.1	nad6	ND6	NADH dehydrogenase subunit 6	522	173
+mito00334	mito	Metachirus_nudicaudatus	NC_006516.1	nad1	ND1	NADH dehydrogenase subunit 1	957	318
+mito00335	mito	Metachirus_nudicaudatus	NC_006516.1	nad2	ND2	NADH dehydrogenase subunit 2	1044	347
+mito00336	mito	Metachirus_nudicaudatus	NC_006516.1	cox1	COX1	cytochrome c oxidase subunit I	1542	513
+mito00337	mito	Metachirus_nudicaudatus	NC_006516.1	cox2	COX2	cytochrome c oxidase subunit II	682	227
+mito00338	mito	Metachirus_nudicaudatus	NC_006516.1	atp8	ATP8	ATP synthase F0 subunit 8	210	69
+mito00339	mito	Metachirus_nudicaudatus	NC_006516.1	atp6	ATP6	ATP synthase F0 subunit 6	681	226
+mito00340	mito	Metachirus_nudicaudatus	NC_006516.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00341	mito	Metachirus_nudicaudatus	NC_006516.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00342	mito	Metachirus_nudicaudatus	NC_006516.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00343	mito	Metachirus_nudicaudatus	NC_006516.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00344	mito	Metachirus_nudicaudatus	NC_006516.1	nad5	ND5	NADH dehydrogenase subunit 5	1800	599
+mito00345	mito	Metachirus_nudicaudatus	NC_006516.1	nad6	ND6	NADH dehydrogenase subunit 6	507	168
+mito00346	mito	Metachirus_nudicaudatus	NC_006516.1	cob	CYTB	cytochrome b	1149	382
+mito00347	mito	Mycetophylax_simplex	NC_086833.1	nad2	nad2	NADH dehydrogenase subunit 2	975	324
+mito00348	mito	Mycetophylax_simplex	NC_086833.1	cox1	cox1	cytochrome c oxidase subunit I	1530	509
+mito00349	mito	Mycetophylax_simplex	NC_086833.1	cox2	cox2	cytochrome c oxidase subunit II	684	227
+mito00350	mito	Mycetophylax_simplex	NC_086833.1	atp8	atp8	ATP synthase F0 subunit 8	174	57
+mito00351	mito	Mycetophylax_simplex	NC_086833.1	atp6	atp6	ATP synthase F0 subunit 6	669	222
+mito00352	mito	Mycetophylax_simplex	NC_086833.1	cox3	cox3	cytochrome c oxidase subunit III	786	261
+mito00353	mito	Mycetophylax_simplex	NC_086833.1	nad3	nad3	NADH dehydrogenase subunit 3	351	116
+mito00354	mito	Mycetophylax_simplex	NC_086833.1	nad5	nad5	NADH dehydrogenase subunit 5	1662	553
+mito00355	mito	Mycetophylax_simplex	NC_086833.1	nad4	nad4	NADH dehydrogenase subunit 4	1335	444
+mito00356	mito	Mycetophylax_simplex	NC_086833.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	291	96
+mito00357	mito	Mycetophylax_simplex	NC_086833.1	nad6	nad6	NADH dehydrogenase subunit 6	528	175
+mito00358	mito	Mycetophylax_simplex	NC_086833.1	cob	cytb	cytochrome b	1134	377
+mito00359	mito	Mycetophylax_simplex	NC_086833.1	nad1	nad1	NADH dehydrogenase subunit 1	951	316
+mito00360	mito	Myloplus_rubripinnis	NC_133447.1	nad1	ND1	NADH dehydrogenase subunit 1	975	324
+mito00361	mito	Myloplus_rubripinnis	NC_133447.1	nad2	ND2	NADH dehydrogenase subunit 2	1045	348
+mito00362	mito	Myloplus_rubripinnis	NC_133447.1	cox1	COX1	cytochrome c oxidase subunit I	1557	518
+mito00363	mito	Myloplus_rubripinnis	NC_133447.1	cox2	COX2	cytochrome c oxidase subunit II	691	230
+mito00364	mito	Myloplus_rubripinnis	NC_133447.1	atp8	ATP8	ATP synthase F0 subunit 8	168	55
+mito00365	mito	Myloplus_rubripinnis	NC_133447.1	atp6	ATP6	ATP synthase F0 subunit 6	684	227
+mito00366	mito	Myloplus_rubripinnis	NC_133447.1	cox3	COX3	cytochrome c oxidase subunit III	785	261
+mito00367	mito	Myloplus_rubripinnis	NC_133447.1	nad3	ND3	NADH dehydrogenase subunit 3	349	116
+mito00368	mito	Myloplus_rubripinnis	NC_133447.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00369	mito	Myloplus_rubripinnis	NC_133447.1	nad4	ND4	NADH dehydrogenase subunit 4	1381	460
+mito00370	mito	Myloplus_rubripinnis	NC_133447.1	nad5	ND5	NADH dehydrogenase subunit 5	1839	612
+mito00371	mito	Myloplus_rubripinnis	NC_133447.1	nad6	ND6	NADH dehydrogenase subunit 6	519	172
+mito00372	mito	Myloplus_rubripinnis	NC_133447.1	cob	CYTB	cytochrome b	1141	380
+mito00373	mito	Notoryctes_typhlops	NC_006522.1	nad1	ND1	NADH dehydrogenase subunit 1	957	318
+mito00374	mito	Notoryctes_typhlops	NC_006522.1	nad2	ND2	NADH dehydrogenase subunit 2	1044	347
+mito00375	mito	Notoryctes_typhlops	NC_006522.1	cox1	COX1	cytochrome c oxidase subunit I	1542	513
+mito00376	mito	Notoryctes_typhlops	NC_006522.1	cox2	COX2	cytochrome c oxidase subunit II	682	227
+mito00377	mito	Notoryctes_typhlops	NC_006522.1	atp8	ATP8	ATP synthase F0 subunit 8	210	69
+mito00378	mito	Notoryctes_typhlops	NC_006522.1	atp6	ATP6	ATP synthase F0 subunit 6	681	226
+mito00379	mito	Notoryctes_typhlops	NC_006522.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00380	mito	Notoryctes_typhlops	NC_006522.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00381	mito	Notoryctes_typhlops	NC_006522.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00382	mito	Notoryctes_typhlops	NC_006522.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00383	mito	Notoryctes_typhlops	NC_006522.1	nad5	ND5	NADH dehydrogenase subunit 5	1809	602
+mito00384	mito	Notoryctes_typhlops	NC_006522.1	nad6	ND6	NADH dehydrogenase subunit 6	504	167
+mito00385	mito	Notoryctes_typhlops	NC_006522.1	cob	CYTB	cytochrome b	1146	381
+mito00386	mito	Oenanthe_linearis	NC_088756.1	nad1	nad1	NADH dehydrogenase subunit 1	978	325
+mito00387	mito	Oenanthe_linearis	NC_088756.1	rps4	rps4	ribosomal protein S4	1200	399
+mito00388	mito	Oenanthe_linearis	NC_088756.1	ccmfc	ccmFC	cytochrome c biogenesis FC	1317	439
+mito00389	mito	Oenanthe_linearis	NC_088756.1	nad2	nad2	NADH dehydrogenase subunit 2	1467	488
+mito00390	mito	Oenanthe_linearis	NC_088756.1	ccmfn	ccmFN	cytochrome c biogenesis FN	1740	579
+mito00391	mito	Oenanthe_linearis	NC_088756.1	cob	cob	apocytochrome b	1173	390
+mito00392	mito	Oenanthe_linearis	NC_088756.1	nad7	nad7	NADH dehydrogenase subunit 7	1185	394
+mito00393	mito	Oenanthe_linearis	NC_088756.1	nad4	nad4	NADH dehydrogenase subunit 4	1488	495
+mito00394	mito	Oenanthe_linearis	NC_088756.1	nad9	nad9	NADH dehydrogenase subunit 9	573	190
+mito00395	mito	Oenanthe_linearis	NC_088756.1	matr	matR	maturase R	1968	655
+mito00396	mito	Oenanthe_linearis	NC_088756.1	nad5	nad5	NADH dehydrogenase subunit 5	2013	670
+mito00397	mito	Oenanthe_linearis	NC_088756.1	rps3	rps3	ribosomal protein S3	1710	569
+mito00398	mito	Oenanthe_linearis	NC_088756.1	rpl16	rpl16	ribosomal protein L16	435	144
+mito00399	mito	Oenanthe_linearis	NC_088756.1	atp4	atp4	ATPase subunit 4	582	193
+mito00400	mito	Oenanthe_linearis	NC_088756.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	303	100
+mito00401	mito	Oenanthe_linearis	NC_088756.1	rps10	rps10	ribosomal protein S10	411	136
+mito00402	mito	Oenanthe_linearis	NC_088756.1	rpl5	rpl5	ribosomal protein L5	558	185
+mito00403	mito	Oenanthe_linearis	NC_088756.1	atp1	atp1	ATPase subunit 1	1542	513
+mito00404	mito	Oenanthe_linearis	NC_088756.1	nad3	nad3	NADH dehydrogenase subunit 3	357	118
+mito00405	mito	Oenanthe_linearis	NC_088756.1	rps12	rps12	ribosomal protein S12	933	310
+mito00406	mito	Oenanthe_linearis	NC_088756.1	mttb	mttB	transport membrane protein	789	262
+mito00407	mito	Oenanthe_linearis	NC_088756.1	rps13	rps13	ribosomal protein S13	351	116
+mito00408	mito	Oenanthe_linearis	NC_088756.1	rpl10	rpl10	ribosomal protein L10	495	164
+mito00409	mito	Oenanthe_linearis	NC_088756.1	cox2	cox2	cytochrome c oxidase subunit 2	786	261
+mito00410	mito	Oenanthe_linearis	NC_088756.1	atp8	atp8	ATPase subunit 8	507	168
+mito00411	mito	Oenanthe_linearis	NC_088756.1	atp9	atp9	ATPase subunit 9	225	75
+mito00412	mito	Oenanthe_linearis	NC_088756.1	rpl10	rpl10	ribosomal protein L10	495	164
+mito00413	mito	Oenanthe_linearis	NC_088756.1	rps7	rps7	ribosomal protein S7	447	148
+mito00414	mito	Oenanthe_linearis	NC_088756.1	cox1	cox1	cytochrome c oxidase subunit 1	1584	527
+mito00415	mito	Oenanthe_linearis	NC_088756.1	cox3	cox3	cytochrome c oxidase subunit 3	798	265
+mito00416	mito	Oenanthe_linearis	NC_088756.1	sdh4	sdh4	succinate dehydrogenase subunit 4	294	97
+mito00417	mito	Oenanthe_linearis	NC_088756.1	nad6	nad6	NADH dehydrogenase subunit 6	618	205
+mito00418	mito	Oenanthe_linearis	NC_088756.1	ccmb	ccmB	cytochrome c biogenesis B	621	206
+mito00419	mito	Oenanthe_linearis	NC_088756.1	ccmc	ccmC	cytochrome c biogenesis C	753	250
+mito00420	mito	Oenanthe_linearis	NC_088756.1	atp6	atp6	ATPase subunit 6	720	240
+mito00421	mito	Perna_viridis	NC_018362.1	atp6	ATP6	ATP synthase F0 subunit 6	714	237
+mito00422	mito	Perna_viridis	NC_018362.1	cob	CYTB	cytochrome b	1152	383
+mito00423	mito	Perna_viridis	NC_018362.1	cox2	COX2	cytochrome c oxidase subunit II	690	229
+mito00424	mito	Perna_viridis	NC_018362.1	nad1	ND1	NADH dehydrogenase subunit 1	936	311
+mito00425	mito	Perna_viridis	NC_018362.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	274	91
+mito00426	mito	Perna_viridis	NC_018362.1	nad3	ND3	NADH dehydrogenase subunit 3	354	117
+mito00427	mito	Perna_viridis	NC_018362.1	nad2	ND2	NADH dehydrogenase subunit 2	1003	334
+mito00428	mito	Perna_viridis	NC_018362.1	nad6	ND6	NADH dehydrogenase subunit 6	477	158
+mito00429	mito	Perna_viridis	NC_018362.1	nad5	ND5	NADH dehydrogenase subunit 5	1728	575
+mito00430	mito	Perna_viridis	NC_018362.1	cox3	COX3	cytochrome c oxidase subunit III	825	274
+mito00431	mito	Perna_viridis	NC_018362.1	atp8	ATP8	ATP synthase F0 subunit 8	150	49
+mito00432	mito	Perna_viridis	NC_018362.1	cox1	COX1	cytochrome c oxidase subunit I	1536	511
+mito00433	mito	Perna_viridis	NC_018362.1	nad4	ND4	NADH dehydrogenase subunit 4	1339	446
+mito00434	mito	Physaloptera_clausa	NC_086779.1	cox2	cox2	cytochrome c oxidase subunit II	686	228
+mito00435	mito	Physaloptera_clausa	NC_086779.1	nad3	nad3	NADH dehydrogenase subunit 3	334	111
+mito00436	mito	Physaloptera_clausa	NC_086779.1	nad5	nad5	NADH dehydrogenase subunit 5	1591	530
+mito00437	mito	Physaloptera_clausa	NC_086779.1	nad2	nad2	NADH dehydrogenase subunit 2	824	274
+mito00438	mito	Physaloptera_clausa	NC_086779.1	nad4	nad4	NADH dehydrogenase subunit 4	1224	407
+mito00439	mito	Physaloptera_clausa	NC_086779.1	cox1	cox1	cytochrome c oxidase subunit I	1650	549
+mito00440	mito	Physaloptera_clausa	NC_086779.1	nad6	nad6	NADH dehydrogenase subunit 6	403	134
+mito00441	mito	Physaloptera_clausa	NC_086779.1	cob	cytb	cytochrome b	1079	359
+mito00442	mito	Physaloptera_clausa	NC_086779.1	cox3	cox3	cytochrome c oxidase subunit III	723	240
+mito00443	mito	Physaloptera_clausa	NC_086779.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	279	92
+mito00444	mito	Physaloptera_clausa	NC_086779.1	nad1	nad1	NADH dehydrogenase subunit 1	859	286
+mito00445	mito	Physaloptera_clausa	NC_086779.1	atp6	atp6	ATP synthase F0 subunit 6	580	193
+mito00446	mito	Pinna_rudis	NC_060781.1	cox2	COX2	cytochrome c oxidase subunit II	699	232
+mito00447	mito	Pinna_rudis	NC_060781.1	nad6	ND6	NADH dehydrogenase subunit 6	459	152
+mito00448	mito	Pinna_rudis	NC_060781.1	nad3	ND3	NADH dehydrogenase subunit 3	342	113
+mito00449	mito	Pinna_rudis	NC_060781.1	nad1	ND1	NADH dehydrogenase subunit 1	936	311
+mito00450	mito	Pinna_rudis	NC_060781.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	312	103
+mito00451	mito	Pinna_rudis	NC_060781.1	nad4	ND4	NADH dehydrogenase subunit 4	1365	454
+mito00452	mito	Pinna_rudis	NC_060781.1	nad5	ND5	NADH dehydrogenase subunit 5	1710	569
+mito00453	mito	Pinna_rudis	NC_060781.1	nad2	ND2	NADH dehydrogenase subunit 2	1023	340
+mito00454	mito	Pinna_rudis	NC_060781.1	cox1	COX1	cytochrome c oxidase subunit I	1581	526
+mito00455	mito	Pinna_rudis	NC_060781.1	cox3	COX3	cytochrome c oxidase subunit III	825	274
+mito00456	mito	Pinna_rudis	NC_060781.1	atp6	ATP6	ATP synthase F0 subunit 6	735	244
+mito00457	mito	Pinna_rudis	NC_060781.1	cob	CYTB	cytochrome b	1167	388
+mito00458	mito	Porphyrio_mantelli	NC_088495.1	nadhdehydrogenasesubunit1	NADH dehydrogenase subunit 1	NADH dehydrogenase subunit 1	960	319
+mito00459	mito	Porphyrio_mantelli	NC_088495.1	nadhdehydrogenasesubunit2	NADH dehydrogenase subunit 2	NADH dehydrogenase subunit 2	1040	346
+mito00460	mito	Porphyrio_mantelli	NC_088495.1	cytochromecoxidasesubuniti	cytochrome c oxidase subunit I	cytochrome c oxidase subunit I	1551	516
+mito00461	mito	Porphyrio_mantelli	NC_088495.1	cytochromecoxidasesubunitii	cytochrome c oxidase subunit II	cytochrome c oxidase subunit II	684	227
+mito00462	mito	Porphyrio_mantelli	NC_088495.1	atpsynthasesubunit8	ATP synthase subunit 8	ATP synthase subunit 8	168	55
+mito00463	mito	Porphyrio_mantelli	NC_088495.1	atpsynthasesubunit6	ATP synthase subunit 6	ATP synthase subunit 6	684	227
+mito00464	mito	Porphyrio_mantelli	NC_088495.1	cytochromecoxidasesubunitiii	cytochrome c oxidase subunit III	cytochrome c oxidase subunit III	784	261
+mito00465	mito	Porphyrio_mantelli	NC_088495.1	nadhdehydrogenasesubunit3	NADH dehydrogenase subunit 3	NADH dehydrogenase subunit 3	351	116
+mito00466	mito	Porphyrio_mantelli	NC_088495.1	nadhdehydrogenasesubunit4l	NADH dehydrogenase subunit 4L	NADH dehydrogenase subunit 4L	297	98
+mito00467	mito	Porphyrio_mantelli	NC_088495.1	nadhdehydrogenasesubunit4	NADH dehydrogenase subunit 4	NADH dehydrogenase subunit 4	1368	455
+mito00468	mito	Porphyrio_mantelli	NC_088495.1	nadhdehydrogenasesubunit5	NADH dehydrogenase subunit 5	NADH dehydrogenase subunit 5	1812	603
+mito00469	mito	Porphyrio_mantelli	NC_088495.1	cob	cytochrome b	cytochrome b	1143	380
+mito00470	mito	Porphyrio_mantelli	NC_088495.1	nadhdehydrogenasesubunit6	NADH dehydrogenase subunit 6	NADH dehydrogenase subunit 6	522	173
+mito00471	mito	Porrocaecum_reticulatum	NC_087803.1	cox1	COX1	cytochrome c oxidase subunit I	1575	524
+mito00472	mito	Porrocaecum_reticulatum	NC_087803.1	cox2	COX2	cytochrome c oxidase subunit II	696	231
+mito00473	mito	Porrocaecum_reticulatum	NC_087803.1	nad3	ND3	NADH dehydrogenase subunit 3	336	111
+mito00474	mito	Porrocaecum_reticulatum	NC_087803.1	nad5	ND5	NADH dehydrogenase subunit 5	1582	527
+mito00475	mito	Porrocaecum_reticulatum	NC_087803.1	nad6	ND6	NADH dehydrogenase subunit 6	435	144
+mito00476	mito	Porrocaecum_reticulatum	NC_087803.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	234	77
+mito00477	mito	Porrocaecum_reticulatum	NC_087803.1	nad1	ND1	NADH dehydrogenase subunit 1	873	290
+mito00478	mito	Porrocaecum_reticulatum	NC_087803.1	atp6	ATP6	ATP synthase F0 subunit 6	600	199
+mito00479	mito	Porrocaecum_reticulatum	NC_087803.1	nad2	ND2	NADH dehydrogenase subunit 2	841	280
+mito00480	mito	Porrocaecum_reticulatum	NC_087803.1	cob	CYTB	cytochrome b	1107	368
+mito00481	mito	Porrocaecum_reticulatum	NC_087803.1	cox3	COX3	cytochrome c oxidase subunit III	768	255
+mito00482	mito	Porrocaecum_reticulatum	NC_087803.1	nad4	ND4	NADH dehydrogenase subunit 4	1230	409
+mito00483	mito	Pristobrycon_striolatus	NC_133446.1	nad1	ND1	NADH dehydrogenase subunit 1	975	324
+mito00484	mito	Pristobrycon_striolatus	NC_133446.1	nad2	ND2	NADH dehydrogenase subunit 2	1045	348
+mito00485	mito	Pristobrycon_striolatus	NC_133446.1	cox1	COX1	cytochrome c oxidase subunit I	1557	518
+mito00486	mito	Pristobrycon_striolatus	NC_133446.1	cox2	COX2	cytochrome c oxidase subunit II	691	230
+mito00487	mito	Pristobrycon_striolatus	NC_133446.1	atp8	ATP8	ATP synthase F0 subunit 8	168	55
+mito00488	mito	Pristobrycon_striolatus	NC_133446.1	atp6	ATP6	ATP synthase F0 subunit 6	684	227
+mito00489	mito	Pristobrycon_striolatus	NC_133446.1	cox3	COX3	cytochrome c oxidase subunit III	785	261
+mito00490	mito	Pristobrycon_striolatus	NC_133446.1	nad3	ND3	NADH dehydrogenase subunit 3	349	116
+mito00491	mito	Pristobrycon_striolatus	NC_133446.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00492	mito	Pristobrycon_striolatus	NC_133446.1	nad4	ND4	NADH dehydrogenase subunit 4	1381	460
+mito00493	mito	Pristobrycon_striolatus	NC_133446.1	nad5	ND5	NADH dehydrogenase subunit 5	1839	612
+mito00494	mito	Pristobrycon_striolatus	NC_133446.1	nad6	ND6	NADH dehydrogenase subunit 6	519	172
+mito00495	mito	Pristobrycon_striolatus	NC_133446.1	cob	CYTB	cytochrome b	1141	380
+mito00496	mito	Pseudocheirus_peregrinus	NC_006519.1	nad1	ND1	NADH dehydrogenase subunit 1	957	318
+mito00497	mito	Pseudocheirus_peregrinus	NC_006519.1	nad2	ND2	NADH dehydrogenase subunit 2	1044	347
+mito00498	mito	Pseudocheirus_peregrinus	NC_006519.1	cox1	COX1	cytochrome c oxidase subunit I	1542	513
+mito00499	mito	Pseudocheirus_peregrinus	NC_006519.1	cox2	COX2	cytochrome c oxidase subunit II	682	227
+mito00500	mito	Pseudocheirus_peregrinus	NC_006519.1	atp8	ATP8	ATP synthase F0 subunit 8	210	69
+mito00501	mito	Pseudocheirus_peregrinus	NC_006519.1	atp6	ATP6	ATP synthase F0 subunit 6	679	226
+mito00502	mito	Pseudocheirus_peregrinus	NC_006519.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00503	mito	Pseudocheirus_peregrinus	NC_006519.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00504	mito	Pseudocheirus_peregrinus	NC_006519.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00505	mito	Pseudocheirus_peregrinus	NC_006519.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00506	mito	Pseudocheirus_peregrinus	NC_006519.1	nad5	ND5	NADH dehydrogenase subunit 5	1809	602
+mito00507	mito	Pseudocheirus_peregrinus	NC_006519.1	nad6	ND6	NADH dehydrogenase subunit 6	504	167
+mito00508	mito	Pseudocheirus_peregrinus	NC_006519.1	cob	CYTB	cytochrome b	1146	381
+mito00509	mito	Ranunculus_cassubicifolius	NC_088759.1	atp9	atp9	ATP synthase F0 subunit 9	225	74
+mito00510	mito	Ranunculus_cassubicifolius	NC_088759.1	atp1	atp1	ATP synthase F1 subunit 1	1554	517
+mito00511	mito	Ranunculus_cassubicifolius	NC_088759.1	rps11	rps11	ribosomal protein S11	591	196
+mito00512	mito	Ranunculus_cassubicifolius	NC_088759.1	matr	matR	maturase	1974	657
+mito00513	mito	Ranunculus_cassubicifolius	NC_088759.1	nad9	nad9	NADH dehydrogenase subunit 9	573	190
+mito00514	mito	Ranunculus_cassubicifolius	NC_088759.1	nad2	nad2	NADH dehydrogenase subunit 2	594	197
+mito00515	mito	Ranunculus_cassubicifolius	NC_088759.1	cox1	COX1	cytochrome c oxidase subunit 1	1155	384
+mito00516	mito	Ranunculus_cassubicifolius	NC_088759.1	nad7	nad7	NADH dehydrogenase subunit 7	465	154
+mito00517	mito	Ranunculus_cassubicifolius	NC_088759.1	cox2	COX2	cytochrome c oxidase subunit 2	834	277
+mito00518	mito	Ranunculus_cassubicifolius	NC_088759.1	ccmfc	ccmFc	cytochrome c maturase subunit Fc	885	294
+mito00519	mito	Ranunculus_cassubicifolius	NC_088759.1	rpl2	rpl2	ribosomal protein L2	882	293
+mito00520	mito	Ranunculus_cassubicifolius	NC_088759.1	rpl5	rpl5	ribosomal protein subunit L5	564	187
+mito00521	mito	Ranunculus_cassubicifolius	NC_088759.1	atp8	ATP8	ATPase subunit 8	477	158
+mito00522	mito	Ranunculus_cassubicifolius	NC_088759.1	cox3	COX3	cytochrome c oxidase subunit III	798	265
+mito00523	mito	Ranunculus_cassubicifolius	NC_088759.1	sdh4	sdh4	succinate dehydrogenase subunit 4	414	137
+mito00524	mito	Ranunculus_cassubicifolius	NC_088759.1	atp6	ATP6	ATP synthase F0 subunit 6	741	246
+mito00525	mito	Ranunculus_cassubicifolius	NC_088759.1	rps4	rps4	ribosomal protein subunit S4	1083	360
+mito00526	mito	Ranunculus_cassubicifolius	NC_088759.1	rps1	rps1	ribosomal protein S1	651	216
+mito00527	mito	Ranunculus_cassubicifolius	NC_088759.1	rps12	rps12	ribosomal protein S12	378	125
+mito00528	mito	Ranunculus_cassubicifolius	NC_088759.1	nad3	nad3	NADH dehydrogenase subunit 3	357	118
+mito00529	mito	Ranunculus_cassubicifolius	NC_088759.1	ccmfn	ccmFn	cytochrome c maturase subunit Fn	1734	577
+mito00530	mito	Ranunculus_cassubicifolius	NC_088759.1	nad1	nad1	NADH dehydrogenase subunit 1	300	99
+mito00531	mito	Ranunculus_cassubicifolius	NC_088759.1	ccmb	ccmB	cytochrome c maturase subunit B	621	206
+mito00532	mito	Ranunculus_cassubicifolius	NC_088759.1	rps19	rps19	ribosomal protein S19	297	98
+mito00533	mito	Ranunculus_cassubicifolius	NC_088759.1	rps7	rps7	ribosomal protein S7	447	148
+mito00534	mito	Ranunculus_cassubicifolius	NC_088759.1	ccmc	ccmC	cytochrome c maturase subunit C	747	248
+mito00535	mito	Ranunculus_cassubicifolius	NC_088759.1	mttb	mttB	Sec-independent protein translocase	819	272
+mito00536	mito	Ranunculus_cassubicifolius	NC_088759.1	atp4	atp4	ATPase subunit 4	597	198
+mito00537	mito	Ranunculus_cassubicifolius	NC_088759.1	nad4l	ND4L	NADH-ubiquinone oxidoreductase subunit 4L	273	90
+mito00538	mito	Ranunculus_cassubicifolius	NC_088759.1	cob	CYTB	cytochrome b	1182	393
+mito00539	mito	Ranunculus_cassubicifolius	NC_088759.1	nad5	nad5	NADH dehydrogenase subunit 5	1200	399
+mito00540	mito	Ranunculus_cassubicifolius	NC_088759.1	rps2	rps2	ribosomal protein S2	648	215
+mito00541	mito	Ranunculus_cassubicifolius	NC_088759.1	nad6	nad6	NADH dehydrogenase subunit 6	636	211
+mito00542	mito	Ranunculus_cassubicifolius	NC_088759.1	rps3	rps3	ribosomal protein S3	1482	493
+mito00543	mito	Ranunculus_cassubicifolius	NC_088759.1	rpl16	rpl16	ribosomal protein L16	516	171
+mito00544	mito	Ranunculus_cassubicifolius	NC_088759.1	rps13	rps13	ribosomal protein S13	351	116
+mito00545	mito	Ranunculus_cassubicifolius	NC_088759.1	rpl10	rpl10	ribosomal protein subunit L10	489	162
+mito00546	mito	Ranunculus_cassubicifolius	NC_088759.1	nad4	ND4	NADH dehydrogenase subunit 4	516	171
+mito00547	mito	Reynoutria_japonica	NC_082180.1	ccmc	ccmC	cytochrome c biogenesis C	753	250
+mito00548	mito	Reynoutria_japonica	NC_082180.1	ccmb	ccmB	cytochrome c biogenesis B	621	206
+mito00549	mito	Reynoutria_japonica	NC_082180.1	nad2	nad2	NADH dehydrogenase subunit 2	1467	488
+mito00550	mito	Reynoutria_japonica	NC_082180.1	nad7	nad7	NADH dehydrogenase subunit 7	1185	394
+mito00551	mito	Reynoutria_japonica	NC_082180.1	nad3	nad3	NADH dehydrogenase subunit 3	357	118
+mito00552	mito	Reynoutria_japonica	NC_082180.1	rps12	rps12	ribosomal protein S12	378	125
+mito00553	mito	Reynoutria_japonica	NC_082180.1	rps3	rps3	ribosomal protein S3	1686	561
+mito00554	mito	Reynoutria_japonica	NC_082180.1	rpl16	rpl16	ribosomal protein L16	480	159
+mito00555	mito	Reynoutria_japonica	NC_082180.1	nad1	nad1	NADH dehydrogenase subunit 1	981	326
+mito00556	mito	Reynoutria_japonica	NC_082180.1	cox2	cox2	cytochrome c oxidase subunit 2	783	260
+mito00557	mito	Reynoutria_japonica	NC_082180.1	atp9	atp9	ATP synthase F0 subunit 9	225	74
+mito00558	mito	Reynoutria_japonica	NC_082180.1	sdh4	sdh4	succinate dehydrogenase subunit 4	417	138
+mito00559	mito	Reynoutria_japonica	NC_082180.1	cox3	cox3	cytochrome c oxidase subunit 3	798	265
+mito00560	mito	Reynoutria_japonica	NC_082180.1	atp8	atp8	ATP synthase F1 subunit 8	495	164
+mito00561	mito	Reynoutria_japonica	NC_082180.1	ccmfc	ccmFC	Cytochrome c biogenesis FC	1344	447
+mito00562	mito	Reynoutria_japonica	NC_082180.1	ccmfn	ccmFN	Cytochrome c biogenesis FN	1740	579
+mito00563	mito	Reynoutria_japonica	NC_082180.1	nad5	nad5	NADH dehydrogenase subunit 5	1995	664
+mito00564	mito	Reynoutria_japonica	NC_082180.1	nad6	nad6	NADH dehydrogenase subunit 6	618	205
+mito00565	mito	Reynoutria_japonica	NC_082180.1	rps4	rps4	ribosomal protein S4	828	275
+mito00566	mito	Reynoutria_japonica	NC_082180.1	matr	matR	maturase-related protein	1965	654
+mito00567	mito	Reynoutria_japonica	NC_082180.1	mttb	mttB	transport membrane protein	786	261
+mito00568	mito	Reynoutria_japonica	NC_082180.1	rps7	rps7	ribosomal protein S7	456	151
+mito00569	mito	Reynoutria_japonica	NC_082180.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	303	100
+mito00570	mito	Reynoutria_japonica	NC_082180.1	nad4	nad4	NADH dehydrogenase subunit 4	1488	495
+mito00571	mito	Reynoutria_japonica	NC_082180.1	rps13	rps13	ribosomal protein S13	351	116
+mito00572	mito	Reynoutria_japonica	NC_082180.1	nad9	nad9	NADH dehydrogenase subunit 9	573	190
+mito00573	mito	Reynoutria_japonica	NC_082180.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	303	100
+mito00574	mito	Reynoutria_japonica	NC_082180.1	cox1	cox1	cytochrome c oxidase subunit 1	1605	534
+mito00575	mito	Ruppia_sinensis	NC_088727.1	nad2	nad2	NADH dehydrogenase subunit 2	1467	488
+mito00576	mito	Ruppia_sinensis	NC_088727.1	nad4	nad4	NADH dehydrogenase subunit 4	1488	495
+mito00577	mito	Ruppia_sinensis	NC_088727.1	nad5	nad5	NADH dehydrogenase subunit 5	2004	667
+mito00578	mito	Ruppia_sinensis	NC_088727.1	nad1	nad1	NADH dehydrogenase subunit 1	978	325
+mito00579	mito	Ruppia_sinensis	NC_088727.1	ccmb	ccmB	cytochrome c biogenesis B	621	206
+mito00580	mito	Ruppia_sinensis	NC_088727.1	nad3	nad3	NADH dehydrogenase subunit 3	357	118
+mito00581	mito	Ruppia_sinensis	NC_088727.1	matr	matR	maturase-related protein	1950	649
+mito00582	mito	Ruppia_sinensis	NC_088727.1	atp9	atp9	ATP synthase F0 subunit 9	225	74
+mito00583	mito	Ruppia_sinensis	NC_088727.1	atp8	atp8	ATP synthase F1 subunit 8	486	161
+mito00584	mito	Ruppia_sinensis	NC_088727.1	cob	cob	apocytochrome b	1164	387
+mito00585	mito	Ruppia_sinensis	NC_088727.1	ccmfc	ccmFc	Cytochrome c biogenesis Fc	1440	479
+mito00586	mito	Ruppia_sinensis	NC_088727.1	mttb	mttB	transport membrane protein	825	274
+mito00587	mito	Ruppia_sinensis	NC_088727.1	nad7	nad7	NADH dehydrogenase subunit 7	1179	392
+mito00588	mito	Ruppia_sinensis	NC_088727.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	303	100
+mito00589	mito	Ruppia_sinensis	NC_088727.1	cox1	cox1	cytochrome c oxidase subunit 1	1590	529
+mito00590	mito	Ruppia_sinensis	NC_088727.1	nad9	nad9	NADH dehydrogenase subunit 9	609	202
+mito00591	mito	Ruppia_sinensis	NC_088727.1	cox3	cox3	cytochrome c oxidase subunit 3	798	265
+mito00592	mito	Ruppia_sinensis	NC_088727.1	rps3	rps3	ribosomal protein S3	1587	528
+mito00593	mito	Ruppia_sinensis	NC_088727.1	ccmc	ccmC	cytochrome c biogenesis C	726	241
+mito00594	mito	Ruppia_sinensis	NC_088727.1	rps1	rps1	ribosomal protein S1	390	129
+mito00595	mito	Ruppia_sinensis	NC_088727.1	atp1	atp1	ATP synthase F0 subunit 1	1470	489
+mito00596	mito	Ruppia_sinensis	NC_088727.1	atp6	atp6	ATP synthase F0 subunit 6	810	269
+mito00597	mito	Ruppia_sinensis	NC_088727.1	cox2	cox2	cytochrome c oxidase subunit 2	612	203
+mito00598	mito	Ruppia_sinensis	NC_088727.1	rps12	rps12	ribosomal protein S12	384	127
+mito00599	mito	Ruppia_sinensis	NC_088727.1	ccmfn	ccmFn	cytochrome c biogenesis Fn	1800	599
+mito00600	mito	Ruppia_sinensis	NC_088727.1	rps7	rps7	ribosomal protein S7	450	149
+mito00601	mito	Ruppia_sinensis	NC_088727.1	atp4	atp4	ATP synthase F1 subunit 4	654	217
+mito00602	mito	Ruppia_sinensis	NC_088727.1	nad6	nad6	NADH dehydrogenase subunit 6	657	218
+mito00603	mito	Russelliana_sp.	NC_038140.1	nad2	ND2	NADH dehydrogenase subunit 2	966	321
+mito00604	mito	Russelliana_sp.	NC_038140.1	cox1	COX1	cytochrome c oxidase subunit I	1533	510
+mito00605	mito	Russelliana_sp.	NC_038140.1	cox2	COX2	cytochrome c oxidase subunit II	664	221
+mito00606	mito	Russelliana_sp.	NC_038140.1	atp8	ATP8	ATP synthase F0 subunit 8	153	50
+mito00607	mito	Russelliana_sp.	NC_038140.1	atp6	ATP6	ATP synthase F0 subunit 6	675	224
+mito00608	mito	Russelliana_sp.	NC_038140.1	cox3	COX3	cytochrome c oxidase subunit III	781	260
+mito00609	mito	Russelliana_sp.	NC_038140.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00610	mito	Russelliana_sp.	NC_038140.1	nad5	ND5	NADH dehydrogenase subunit 5	1621	540
+mito00611	mito	Russelliana_sp.	NC_038140.1	nad4	ND4	NADH dehydrogenase subunit 4	1248	415
+mito00612	mito	Russelliana_sp.	NC_038140.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	288	95
+mito00613	mito	Russelliana_sp.	NC_038140.1	nad6	ND6	NADH dehydrogenase subunit 6	486	161
+mito00614	mito	Russelliana_sp.	NC_038140.1	cob	CYTB	cytochrome b	1143	380
+mito00615	mito	Russelliana_sp.	NC_038140.1	nad1	ND1	NADH dehydrogenase subunit 1	915	304
+mito00616	mito	Russula_emetica	NC_088766.1	cob	cob	apocytochrome b	1140	379
+mito00617	mito	Russula_emetica	NC_088766.1	orf247	orf247	hypothetical protein	744	247
+mito00618	mito	Russula_emetica	NC_088766.1	cox2	cox2	cytochrome c oxidase subunit 2	762	253
+mito00619	mito	Russula_emetica	NC_088766.1	atp8	atp8	ATP synthase F0 subunit 8	156	51
+mito00620	mito	Russula_emetica	NC_088766.1	nad5	nad5	NADH dehydrogenase subunit 5	1989	662
+mito00621	mito	Russula_emetica	NC_088766.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	273	90
+mito00622	mito	Russula_emetica	NC_088766.1	cox3	cox3	cytochrome c oxidase subunit 3	816	271
+mito00623	mito	Russula_emetica	NC_088766.1	rps3	rps3	ribosomal protein S3	1131	376
+mito00624	mito	Russula_emetica	NC_088766.1	atp9	atp9	ATP synthase F0 subunit c	222	73
+mito00625	mito	Russula_emetica	NC_088766.1	orf261	orf261	hypothetical protein	786	261
+mito00626	mito	Russula_emetica	NC_088766.1	nad4	nad4	NADH dehydrogenase subunit 4	1458	485
+mito00627	mito	Russula_emetica	NC_088766.1	cox1	cox1	cytochrome c oxidase subunit 1	1587	528
+mito00628	mito	Russula_emetica	NC_088766.1	orf179	orf179	hypothetical protein	540	179
+mito00629	mito	Russula_emetica	NC_088766.1	atp6	atp6	ATP synthase F0 subunit a	777	258
+mito00630	mito	Russula_emetica	NC_088766.1	nad3	nad3	NADH dehydrogenase subunit 3	369	122
+mito00631	mito	Russula_emetica	NC_088766.1	nad2	nad2	NADH dehydrogenase subunit 2	1656	551
+mito00632	mito	Russula_emetica	NC_088766.1	nad1	nad1	NADH dehydrogenase subunit 1	1002	333
+mito00633	mito	Russula_emetica	NC_088766.1	nad6	nad6	NADH dehydrogenase subunit 6	624	207
+mito00634	mito	Russula_emetica	NC_088766.1	orf319	orf319	hypothetical protein	960	319
+mito00635	mito	Russula_emetica	NC_088766.1	orf100	orf100	hypothetical protein	303	100
+mito00636	mito	Russula_emetica	NC_088766.1	orf193	orf193	hypothetical protein	582	193
+mito00637	mito	Russula_emetica	NC_088766.1	orf331	orf331	hypothetical protein	996	331
+mito00638	mito	Russula_emetica	NC_088766.1	orf446	orf446	hypothetical protein	1341	446
+mito00639	mito	Russula_emetica	NC_088766.1	orf211	orf211	hypothetical protein	636	211
+mito00640	mito	Russula_emetica	NC_088766.1	orf103	orf103	hypothetical protein	312	103
+mito00641	mito	Russula_emetica	NC_088766.1	orf265	orf265	hypothetical protein	798	265
+mito00642	mito	Russula_emetica	NC_088766.1	orf306	orf306	hypothetical protein	921	306
+mito00643	mito	Russula_emetica	NC_088766.1	orf143	orf143	hypothetical protein	432	143
+mito00644	mito	Russula_emetica	NC_088766.1	orf425	orf425	hypothetical protein	1278	425
+mito00645	mito	Russula_emetica	NC_088766.1	orf169	orf169	hypothetical protein	510	169
+mito00646	mito	Russula_vinacea	NC_088767.1	cob	cob	apocytochrome b	1164	387
+mito00647	mito	Russula_vinacea	NC_088767.1	orf260	orf260	hypothetical protein	783	260
+mito00648	mito	Russula_vinacea	NC_088767.1	atp8	atp8	ATP synthase F0 subunit 8	159	52
+mito00649	mito	Russula_vinacea	NC_088767.1	cox2	cox2	cytochrome c oxidase subunit 2	762	253
+mito00650	mito	Russula_vinacea	NC_088767.1	nad5	nad5	NADH dehydrogenase subunit 5	1989	662
+mito00651	mito	Russula_vinacea	NC_088767.1	orf187	orf187	hypothetical protein	564	187
+mito00652	mito	Russula_vinacea	NC_088767.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	273	90
+mito00653	mito	Russula_vinacea	NC_088767.1	cox3	cox3	cytochrome c oxidase subunit 3	816	271
+mito00654	mito	Russula_vinacea	NC_088767.1	rps3	rps3	ribosomal protein S3	1071	356
+mito00655	mito	Russula_vinacea	NC_088767.1	atp9	atp9	ATP synthase F0 subunit c	222	73
+mito00656	mito	Russula_vinacea	NC_088767.1	orf286	orf286	hypothetical protein	861	286
+mito00657	mito	Russula_vinacea	NC_088767.1	nad4	nad4	NADH dehydrogenase subunit 4	1452	483
+mito00658	mito	Russula_vinacea	NC_088767.1	cox1	cox1	cytochrome c oxidase subunit 1	1587	528
+mito00659	mito	Russula_vinacea	NC_088767.1	orf236	orf236	hypothetical protein	711	236
+mito00660	mito	Russula_vinacea	NC_088767.1	atp6	atp6	ATP synthase F0 subunit a	771	256
+mito00661	mito	Russula_vinacea	NC_088767.1	nad3	nad3	NADH dehydrogenase subunit 3	375	124
+mito00662	mito	Russula_vinacea	NC_088767.1	nad2	nad2	NADH dehydrogenase subunit 2	1668	555
+mito00663	mito	Russula_vinacea	NC_088767.1	nad1	nad1	NADH dehydrogenase subunit 1	999	332
+mito00664	mito	Russula_vinacea	NC_088767.1	nad6	nad6	NADH dehydrogenase subunit 6	618	205
+mito00665	mito	Russula_vinacea	NC_088767.1	orf164	orf164	hypothetical protein	495	164
+mito00666	mito	Russula_vinacea	NC_088767.1	orf120	orf120	hypothetical protein	363	120
+mito00667	mito	Russula_vinacea	NC_088767.1	orf115	orf115	hypothetical protein	348	115
+mito00668	mito	Russula_vinacea	NC_088767.1	orf406	orf406	hypothetical protein	1221	406
+mito00669	mito	Russula_vinacea	NC_088767.1	orf361	orf361	hypothetical protein	1086	361
+mito00670	mito	Russula_vinacea	NC_088767.1	orf115	orf115	hypothetical protein	348	115
+mito00671	mito	Russula_vinacea	NC_088767.1	orf133	orf133	hypothetical protein	402	133
+mito00672	mito	Sardinella_maderensis	NC_009587.1	nad1	ND1	NADH dehydrogenase subunit 1	975	324
+mito00673	mito	Sardinella_maderensis	NC_009587.1	nad2	ND2	NADH dehydrogenase subunit 2	1045	348
+mito00674	mito	Sardinella_maderensis	NC_009587.1	cox1	COX1	cytochrome c oxidase subunit I	1551	516
+mito00675	mito	Sardinella_maderensis	NC_009587.1	cox2	COX2	cytochrome c oxidase subunit II	691	230
+mito00676	mito	Sardinella_maderensis	NC_009587.1	atp8	ATP8	ATP synthase F0 subunit 8	168	55
+mito00677	mito	Sardinella_maderensis	NC_009587.1	atp6	ATP6	ATP synthase F0 subunit 6	683	227
+mito00678	mito	Sardinella_maderensis	NC_009587.1	cox3	COX3	cytochrome c oxidase subunit III	785	261
+mito00679	mito	Sardinella_maderensis	NC_009587.1	nad3	ND3	NADH dehydrogenase subunit 3	349	116
+mito00680	mito	Sardinella_maderensis	NC_009587.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00681	mito	Sardinella_maderensis	NC_009587.1	nad4	ND4	NADH dehydrogenase subunit 4	1381	460
+mito00682	mito	Sardinella_maderensis	NC_009587.1	nad5	ND5	NADH dehydrogenase subunit 5	1836	611
+mito00683	mito	Sardinella_maderensis	NC_009587.1	nad6	ND6	NADH dehydrogenase subunit 6	522	173
+mito00684	mito	Sardinella_maderensis	NC_009587.1	cob	CYTB	cytochrome b	1141	380
+mito00685	mito	Schizosaccharomyces_pombe	NC_088682.1	cox1	cox1	cytochrome oxidase subunit 1	1617	538
+mito00686	mito	Schizosaccharomyces_pombe	NC_088682.1	cox1i1b	cox1-I1b	LAGLIDADG endonuclease domain-containing protein	1155	384
+mito00687	mito	Schizosaccharomyces_pombe	NC_088682.1	cox1i2b	cox1-I2b	LAGLIDADG endonuclease domain-containing protein	972	323
+mito00688	mito	Schizosaccharomyces_pombe	NC_088682.1	cox3	cox3	cytochrome oxidase subunit 3	810	269
+mito00689	mito	Schizosaccharomyces_pombe	NC_088682.1	cob	cob	apocytochrome b	1164	387
+mito00690	mito	Schizosaccharomyces_pombe	NC_088682.1	cobi1	cob-I1	reverse transcriptase domain-containing protein	2424	807
+mito00691	mito	Schizosaccharomyces_pombe	NC_088682.1	atp6	atp6	ATP synthase F0 subunit 6	774	257
+mito00692	mito	Schizosaccharomyces_pombe	NC_088682.1	rps3	rps3	ribosomal protein S3	684	227
+mito00693	mito	Schizosaccharomyces_pombe	NC_088682.1	atp8	atp8	ATP synthase F0 subunit 8	147	48
+mito00694	mito	Schizosaccharomyces_pombe	NC_088682.1	atp9	atp9	ATP synthase F0 subunit 9	225	74
+mito00695	mito	Schizosaccharomyces_pombe	NC_088682.1	cox2	cox2	cytochrome oxidase subunit 2	747	248
+mito00696	mito	Spirostomum_yagiui	NC_086648.1	cox1	COX1	cytochrome c oxidase subunit I	2022	673
+mito00697	mito	Spirostomum_yagiui	NC_086648.1	nad5	ND5	NADH dehydrogenase subunit 5	1698	565
+mito00698	mito	Spirostomum_yagiui	NC_086648.1	rpl6	rpl6	ribosomal protein L6	588	195
+mito00699	mito	Spirostomum_yagiui	NC_086648.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	348	115
+mito00700	mito	Spirostomum_yagiui	NC_086648.1	nad3	ND3	NADH dehydrogenase subunit 3	369	122
+mito00701	mito	Spirostomum_yagiui	NC_086648.1	rps12	rps12	ribosomal protein S12	411	136
+mito00702	mito	Spirostomum_yagiui	NC_086648.1	nad2	ND2	NADH dehydrogenase subunit 2	1659	552
+mito00703	mito	Spirostomum_yagiui	NC_086648.1	nad6	ND6	NADH dehydrogenase subunit 6	753	250
+mito00704	mito	Spirostomum_yagiui	NC_086648.1	nad10	ND10	NADH dehydrogenase subunit 10	444	147
+mito00705	mito	Spirostomum_yagiui	NC_086648.1	nad9	ND9	NADH dehydrogenase subunit 9	531	176
+mito00706	mito	Spirostomum_yagiui	NC_086648.1	cob	CYTB	cytochrome b	1242	413
+mito00707	mito	Spirostomum_yagiui	NC_086648.1	nad4	ND4	NADH dehydrogenase subunit 4	1563	520
+mito00708	mito	Spirostomum_yagiui	NC_086648.1	nad1	ND1	NADH dehydrogenase subunit 1	999	332
+mito00709	mito	Spirostomum_yagiui	NC_086648.1	rps14	rps14	ribosomal protein S14	327	108
+mito00710	mito	Spirostomum_yagiui	NC_086648.1	nad7	ND7	NADH dehydrogenase subunit 7	1311	436
+mito00711	mito	Spirostomum_yagiui	NC_086648.1	orf110	orf110	hypothetical protein	342	113
+mito00712	mito	Tarsipes_rostratus	NC_006518.1	nad1	ND1	NADH dehydrogenase subunit 1	957	318
+mito00713	mito	Tarsipes_rostratus	NC_006518.1	nad2	ND2	NADH dehydrogenase subunit 2	1042	347
+mito00714	mito	Tarsipes_rostratus	NC_006518.1	cox1	COX1	cytochrome c oxidase subunit I	1542	513
+mito00715	mito	Tarsipes_rostratus	NC_006518.1	cox2	COX2	cytochrome c oxidase subunit II	682	227
+mito00716	mito	Tarsipes_rostratus	NC_006518.1	atp8	ATP8	ATP synthase F0 subunit 8	216	71
+mito00717	mito	Tarsipes_rostratus	NC_006518.1	atp6	ATP6	ATP synthase F0 subunit 6	679	226
+mito00718	mito	Tarsipes_rostratus	NC_006518.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00719	mito	Tarsipes_rostratus	NC_006518.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00720	mito	Tarsipes_rostratus	NC_006518.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00721	mito	Tarsipes_rostratus	NC_006518.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00722	mito	Tarsipes_rostratus	NC_006518.1	nad5	ND5	NADH dehydrogenase subunit 5	1809	602
+mito00723	mito	Tarsipes_rostratus	NC_006518.1	nad6	ND6	NADH dehydrogenase subunit 6	504	167
+mito00724	mito	Tarsipes_rostratus	NC_006518.1	cob	CYTB	cytochrome b	1143	380
+mito00725	mito	Thylamys_elegans	NC_005825.1	nad1	ND1	NADH dehydrogenase subunit 1	956	318
+mito00726	mito	Thylamys_elegans	NC_005825.1	nad2	ND2	NADH dehydrogenase subunit 2	1044	347
+mito00727	mito	Thylamys_elegans	NC_005825.1	cox1	COX1	cytochrome c oxidase subunit I	1542	513
+mito00728	mito	Thylamys_elegans	NC_005825.1	cox2	COX2	cytochrome c oxidase subunit II	685	228
+mito00729	mito	Thylamys_elegans	NC_005825.1	atp8	ATP8	ATP synthase F0 subunit 8	210	69
+mito00730	mito	Thylamys_elegans	NC_005825.1	atp6	ATP6	ATP synthase F0 subunit 6	680	226
+mito00731	mito	Thylamys_elegans	NC_005825.1	cox3	COX3	cytochrome c oxidase subunit III	784	261
+mito00732	mito	Thylamys_elegans	NC_005825.1	nad3	ND3	NADH dehydrogenase subunit 3	351	116
+mito00733	mito	Thylamys_elegans	NC_005825.1	nad4l	ND4L	NADH dehydrogenase subunit 4L	297	98
+mito00734	mito	Thylamys_elegans	NC_005825.1	nad4	ND4	NADH dehydrogenase subunit 4	1378	459
+mito00735	mito	Thylamys_elegans	NC_005825.1	nad5	ND5	NADH dehydrogenase subunit 5	1806	601
+mito00736	mito	Thylamys_elegans	NC_005825.1	nad6	ND6	NADH dehydrogenase subunit 6	501	166
+mito00737	mito	Thylamys_elegans	NC_005825.1	cob	CYTB	cytochrome b	1149	382
+mito00738	mito	Ulva_dactylifera	NC_086800.1	cox1	cox1	cytochrome c oxidase subunit 1	1593	530
+mito00739	mito	Ulva_dactylifera	NC_086800.1	orf285	orf285	hypothetical protein	858	285
+mito00740	mito	Ulva_dactylifera	NC_086800.1	orf257	orf257	hypothetical protein	774	257
+mito00741	mito	Ulva_dactylifera	NC_086800.1	orf308	orf308	hypothetical protein	927	308
+mito00742	mito	Ulva_dactylifera	NC_086800.1	rps14	rps14	ribosomal protein S14	615	204
+mito00743	mito	Ulva_dactylifera	NC_086800.1	rps2	rps2	ribosomal protein S2	2157	718
+mito00744	mito	Ulva_dactylifera	NC_086800.1	orf488	orf488	hypothetical protein	1467	488
+mito00745	mito	Ulva_dactylifera	NC_086800.1	atp6	atp6	ATP synthase subunit a	747	248
+mito00746	mito	Ulva_dactylifera	NC_086800.1	nad7	nad7	NADH-ubiquinone oxidoreductase 49 kDa subunit	1230	409
+mito00747	mito	Ulva_dactylifera	NC_086800.1	atp4	atp4	ATP synthase subunit 4	300	99
+mito00748	mito	Ulva_dactylifera	NC_086800.1	nad2	nad2	NADH-ubiquinone oxidoreductase subunit 2	2022	673
+mito00749	mito	Ulva_dactylifera	NC_086800.1	nad6	nad6	NADH-ubiquinone oxidoreductase subunit 6	636	211
+mito00750	mito	Ulva_dactylifera	NC_086800.1	rpl5	rpl5	ribosomal protein L5	639	212
+mito00751	mito	Ulva_dactylifera	NC_086800.1	orf309	orf309	hypothetical protein	930	309
+mito00752	mito	Ulva_dactylifera	NC_086800.1	rps13	rps13	ribosomal protein S13	402	133
+mito00753	mito	Ulva_dactylifera	NC_086800.1	atp8	atp8	ATP synthase FO subunit 8	465	154
+mito00754	mito	Ulva_dactylifera	NC_086800.1	atp9	atp9	ATP synthate subunit 9	228	75
+mito00755	mito	Ulva_dactylifera	NC_086800.1	cob	cob	cytochrome b	1203	400
+mito00756	mito	Ulva_dactylifera	NC_086800.1	cox3	cox3	cytochrome c oxidase subunit 3	786	261
+mito00757	mito	Ulva_dactylifera	NC_086800.1	orf240	orf240	hypothetical protein	723	240
+mito00758	mito	Ulva_dactylifera	NC_086800.1	rpl14	rpl14	ribsomal protein L14	462	153
+mito00759	mito	Ulva_dactylifera	NC_086800.1	nad4l	nad4L	NADH-ubiquinone oxidoreductase subunit 4L	396	131
+mito00760	mito	Ulva_dactylifera	NC_086800.1	rps3	rps3	ribosomal protein S3	870	289
+mito00761	mito	Ulva_dactylifera	NC_086800.1	nad4	nad4	NADH-ubiquinone oxidoreductase subunit 4	1533	510
+mito00762	mito	Ulva_dactylifera	NC_086800.1	atp1	atp1	ATP synthase subunit alpha	1623	540
+mito00763	mito	Ulva_dactylifera	NC_086800.1	nad3	nad3	NADH-ubiquinone oxidoreductase subunit 3	354	117
+mito00764	mito	Ulva_dactylifera	NC_086800.1	orf576	orf576	hypothetical protein	1722	573
+mito00765	mito	Ulva_dactylifera	NC_086800.1	rps11	rps11	ribosomal protein S11	420	139
+mito00766	mito	Ulva_dactylifera	NC_086800.1	rps19	rps19	ribosomal protein S19	252	83
+mito00767	mito	Ulva_dactylifera	NC_086800.1	rps4	rps4	ribosomal protein S4	717	238
+mito00768	mito	Ulva_dactylifera	NC_086800.1	rpl16	rpl16	ribosomal protein L16	732	243
+mito00769	mito	Ulva_dactylifera	NC_086800.1	nad5	nad5	NADH-ubiquinone oxidoreductase subunit 5	2076	691
+mito00770	mito	Ulva_dactylifera	NC_086800.1	cox2	cox2	cytochrome c oxidase subunit 2	822	273
+mito00771	mito	Ulva_dactylifera	NC_086800.1	nad1	nad1	NADH-ubiquinone oxidoreductase subunit 1	972	323
+mito00772	mito	Ulva_dactylifera	NC_086800.1	rps12	rps12	ribosomal protein S12	369	122
+mito00773	mito	Ulva_dactylifera	NC_086800.1	rps10	rps10	ribosomal protein S10	807	268
+mito00774	mito	Zygnema_cf.	NC_088772.1	rps7	rps7	ribosomal protein S7	390	129
+mito00775	mito	Zygnema_cf.	NC_088772.1	rps12	rps12	ribosomal protein S12	381	126
+mito00776	mito	Zygnema_cf.	NC_088772.1	nad2	nad2	NADH-ubiquinone oxidoreductase subunit 2	1491	496
+mito00777	mito	Zygnema_cf.	NC_088772.1	nad4	nad4	NADH dehydrogenase subunit 4L	1482	493
+mito00778	mito	Zygnema_cf.	NC_088772.1	matr	matR	maturase-related	1830	609
+mito00779	mito	Zygnema_cf.	NC_088772.1	nad5	nad5	NADH dehydrogenase subunit 5	2010	669
+mito00780	mito	Zygnema_cf.	NC_088772.1	rpl10	rpl10	ribosomal protein L10	822	273
+mito00781	mito	Zygnema_cf.	NC_088772.1	sdh3	sdh3	succinate dehydrogenase subunit 3	396	131
+mito00782	mito	Zygnema_cf.	NC_088772.1	sdh4	sdh4	succinate dehydrogenase-ubiquinone-cytochrome b small subunit	258	85
+mito00783	mito	Zygnema_cf.	NC_088772.1	yejr	yejR	cytochrome c biogenesis CcmF N-terminal-like protein	2172	723
+mito00784	mito	Zygnema_cf.	NC_088772.1	atp4	atp4	ATP synthase subunit 4	552	183
+mito00785	mito	Zygnema_cf.	NC_088772.1	atp8	atp8	ATP-synthase protein 8	507	168
+mito00786	mito	Zygnema_cf.	NC_088772.1	rps1	rps1	ribosomal protein S1	552	183
+mito00787	mito	Zygnema_cf.	NC_088772.1	rps2	rps2	ribosomal protein S2	1011	336
+mito00788	mito	Zygnema_cf.	NC_088772.1	yejv	yejV	cytochrome b biosynthesis	624	207
+mito00789	mito	Zygnema_cf.	NC_088772.1	yeju	yejU	cytochrome c biosynthesis ccmC-like	714	237
+mito00790	mito	Zygnema_cf.	NC_088772.1	nad9	nad9	NADH dehydrogenase subunit 9	582	193
+mito00791	mito	Zygnema_cf.	NC_088772.1	atp1	atp1	ATPase subunit 1	1527	508
+mito00792	mito	Zygnema_cf.	NC_088772.1	nad3	nad3	NADH dehydrogenase subunit 3	354	117
+mito00793	mito	Zygnema_cf.	NC_088772.1	atp6	atp6	ATPase subunit 6	759	252
+mito00794	mito	Zygnema_cf.	NC_088772.1	nad6	nad6	NADH dehydrogenase subunit 6	606	201
+mito00795	mito	Zygnema_cf.	NC_088772.1	cox2	cox2	cytochrome c oxidase subunit 2	756	251
+mito00796	mito	Zygnema_cf.	NC_088772.1	cox3	cox3	cytochrome c oxidase subunit 3	795	264
+mito00797	mito	Zygnema_cf.	NC_088772.1	nad1	nad1	NADH dehydrogenase subunit 1	987	328
+mito00798	mito	Zygnema_cf.	NC_088772.1	cob	cob	cytochrome b	1179	392
+mito00799	mito	Zygnema_cf.	NC_088772.1	rps4	rps4	ribosomal protein S4	582	193
+mito00800	mito	Zygnema_cf.	NC_088772.1	mttb	mttB	Sec-independent protein translocase protein	768	255
+mito00801	mito	Zygnema_cf.	NC_088772.1	cox1	cox1	cytochrome c oxidase subunit 1	1560	519
+mito00802	mito	Zygnema_cf.	NC_088772.1	nad4l	nad4L	NADH dehydrogenase subunit 4L	303	100
+mito00803	mito	Zygnema_cf.	NC_088772.1	atp9	atp9	ATPase subunit 9	222	73
+mito00804	mito	Zygnema_cf.	NC_088772.1	rps11	rps11	ribosomal protein S11	351	116
+mito00805	mito	Zygnema_cf.	NC_088772.1	rps13	rps13	ribosomal protein S13	366	121
+mito00806	mito	Zygnema_cf.	NC_088772.1	rpl6	rpl6	ribosomal protein L6	306	101
+mito00807	mito	Zygnema_cf.	NC_088772.1	rps14	rps14	ribosomal protein S14	300	99
+mito00808	mito	Zygnema_cf.	NC_088772.1	rpl5	rpl5	ribosomal protein L5	555	184
+mito00809	mito	Zygnema_cf.	NC_088772.1	rpl16	rpl16	ribosomal protein L16	408	135
+mito00810	mito	Zygnema_cf.	NC_088772.1	rps3	rps3	ribosomal protein S3	579	192
+mito00811	mito	Zygnema_cf.	NC_088772.1	rps19	rps19	ribosomal protein S19	273	90
+mito00812	mito	Zygnema_cf.	NC_088772.1	rpl2	rpl2	ribosomal protein L2	1110	369
+mito00813	mito	Zygnema_cf.	NC_088772.1	rps10	rps10	ribosomal protein S10	357	118
+mito00814	mito	Zygnema_cf.	NC_088772.1	nad7	nad7	NADH dehydrogenase subunit 7	1179	392
