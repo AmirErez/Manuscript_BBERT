@@ -10,9 +10,12 @@ LOGS_DIR="${PROJECT_DIR}/logs"
 # Existing synthetic paired-end mixed-read datasets and result directories.
 MIXED_READS_DIR="/cs/usr/stavperez/sp/InSilicoSeq/dataset_unique_genus/output_reads_mix_256_orgs"
 
+# Repository data files.
+DATA_DIR="${PROJECT_DIR}/data"
+
 # Source metadata used to recover the true domain of each simulated read.
-BACTERIAL_METADATA_CSV="/cs/usr/stavperez/sp/genomes_new/genomes_bacteria_unique_genus.csv"
-EUKARYOTIC_METADATA_CSV="/cs/usr/stavperez/sp/genomes_new/genomes_eukaryotes_unique_genus.csv"
+BACTERIAL_METADATA_CSV="${DATA_DIR}/genomes_bacteria_unique_genus.csv"
+EUKARYOTIC_METADATA_CSV="${DATA_DIR}/genomes_eukaryotes_unique_genus.csv"
 
 # New-BBERT environment and cache.
 PYTHON_ENV_ACTIVATE="/cs/usr/stavperez/sp/BBERT_new/bbert_venv_new/bin/activate"

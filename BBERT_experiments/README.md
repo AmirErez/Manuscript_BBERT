@@ -9,14 +9,20 @@ with source truth, confusion type, and CDS metadata.
 
 ```text
 Manuscript_BBERT/
+├── data/
+│   ├── genomes_bacteria_unique_genus.csv
+│   └── genomes_eukaryotes_unique_genus.csv
+├── scripts/
+│   ├── split_paired_fastq_by_bbert_predictions.py
+│   └── annotate_bbert_read_pairs_with_truth_and_cds.py
+├── assembly_analysis/
+├── go_term_analysis/
+├── logs/
 ├── shared_bbert_processing.config.sh
 ├── 01_run_bbert_inference.sh
 ├── 02_split_paired_reads_by_bbert.sh
 ├── 03_annotate_bbert_read_pairs_with_truth_and_cds.sh
-├── scripts/
-│   ├── split_paired_fastq_by_bbert_predictions.py
-│   └── annotate_bbert_read_pairs_with_truth_and_cds.py
-└── logs/
+└── README.md
 ```
 
 ## Inputs
@@ -27,13 +33,6 @@ For datasets 1-4 and 128 organisms per domain:
 /cs/usr/stavperez/sp/InSilicoSeq/dataset_unique_genus/output_reads_mix_256_orgs/
   mix_${DS}_128bact_128euk_R1.fastq
   mix_${DS}_128bact_128euk_R2.fastq
-```
-
-The source-label annotation also uses:
-
-```text
-/cs/usr/stavperez/sp/genomes_new/genomes_bacteria_unique_genus.csv
-/cs/usr/stavperez/sp/genomes_new/genomes_eukaryotes_unique_genus.csv
 ```
 
 All paths and thresholds are defined once in
