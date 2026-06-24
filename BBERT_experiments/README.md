@@ -17,6 +17,7 @@ Manuscript_BBERT/
 │   └── annotate_bbert_read_pairs_with_truth_and_cds.py
 ├── assembly_analysis/
 ├── go_term_analysis/
+├── plasmid_and_coding_noncoding_analysis/
 ├── logs/
 ├── shared_bbert_processing.config.sh
 ├── 01_run_bbert_inference.sh
