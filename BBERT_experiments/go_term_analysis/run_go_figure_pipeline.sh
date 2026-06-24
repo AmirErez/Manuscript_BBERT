@@ -24,6 +24,7 @@ BACTERIA_STATISTICS="${BACTERIA_RESULTS_DIR}/go_enrichment_statistics_tp_fn.csv"
 BACTERIA_SUMMARY="${BACTERIA_RESULTS_DIR}/go_enrichment_summary_tp_fn.csv"
 BACTERIA_TOP_TERMS="${BACTERIA_RESULTS_DIR}/go_enrichment_top_terms_tp_fn.csv"
 BACTERIA_TABLE="${BACTERIA_RESULTS_DIR}/Table_S9_bacteria_TP_FN_GO_enrichment.csv"
+BACTERIA_TABLE_PANELS_DIR="${BACTERIA_RESULTS_DIR}/Table_S9_bacteria_TP_FN_panels"
 BACTERIA_PANELS_DIR="${BACTERIA_FIGURES_DIR}/separate_panels"
 
 EUKARYOTE_COUNTS="${EUKARYOTE_DATA_DIR}/go_term_counts_tn_fp.csv"
@@ -34,6 +35,7 @@ EUKARYOTE_STATISTICS="${EUKARYOTE_RESULTS_DIR}/go_enrichment_statistics_tn_fp.cs
 EUKARYOTE_SUMMARY="${EUKARYOTE_RESULTS_DIR}/go_enrichment_summary_tn_fp.csv"
 EUKARYOTE_TOP_TERMS="${EUKARYOTE_RESULTS_DIR}/go_enrichment_top_terms_tn_fp.csv"
 EUKARYOTE_TABLE="${EUKARYOTE_RESULTS_DIR}/Table_S9_eukaryote_TN_FP_GO_enrichment.csv"
+EUKARYOTE_TABLE_PANELS_DIR="${EUKARYOTE_RESULTS_DIR}/Table_S9_eukaryote_TN_FP_panels"
 EUKARYOTE_PANELS_DIR="${EUKARYOTE_FIGURES_DIR}/separate_panels"
 
 validate_result_inputs() {
@@ -129,6 +131,7 @@ run_step_3_statistics() {
     --summary-output "${BACTERIA_SUMMARY}" \
     --top-output "${BACTERIA_TOP_TERMS}" \
     --table-output "${BACTERIA_TABLE}" \
+    --panel-tables-dir "${BACTERIA_TABLE_PANELS_DIR}" \
     --fdr-threshold "${FDR_THRESHOLD}" \
     --fold-change-threshold "${LOG2_FOLD_CHANGE_THRESHOLD}" \
     --pseudocount "${FOLD_CHANGE_PSEUDOCOUNT}" \
@@ -142,6 +145,7 @@ run_step_3_statistics() {
     --summary-output "${EUKARYOTE_SUMMARY}" \
     --top-output "${EUKARYOTE_TOP_TERMS}" \
     --table-output "${EUKARYOTE_TABLE}" \
+    --panel-tables-dir "${EUKARYOTE_TABLE_PANELS_DIR}" \
     --fdr-threshold "${FDR_THRESHOLD}" \
     --fold-change-threshold "${LOG2_FOLD_CHANGE_THRESHOLD}" \
     --pseudocount "${FOLD_CHANGE_PSEUDOCOUNT}" \
