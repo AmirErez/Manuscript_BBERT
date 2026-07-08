@@ -1,0 +1,6 @@
+/sci/backup/ofinkel/moshea/Efrat_Metagenomes_Novogene/carR_BBERT_assembly_v2/bin_collection/selected_bins/binette_bin1.fa
+/sci/backup/ofinkel/moshea/Efrat_Metagenomes_Novogene/carR_BBERT_assembly_v2/bin_collection/selected_bins/binette_bin2.fa
+/sci/backup/ofinkel/moshea/Efrat_Metagenomes_Novogene/carR_BBERT_assembly_v2/bin_collection/selected_bins/binette_bin3.fa
+/sci/backup/ofinkel/moshea/Efrat_Metagenomes_Novogene/carR_BBERT_assembly_v2/bin_collection/selected_bins/binette_bin4.fa
+/sci/backup/ofinkel/moshea/Efrat_Metagenomes_Novogene/carR_BBERT_assembly_v2/bin_collection/selected_bins/binette_bin5.fa
+/sci/backup/ofinkel/moshea/Efrat_Metagenomes_Novogene/carR_BBERT_assembly_v2/bin_collection/selected_bins/binette_bin6.fa

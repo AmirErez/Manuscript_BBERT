@@ -1,0 +1,11 @@
+pipeline,metric,value
+Standard,n_contigs,1412013
+Standard,total_length_bp,577557167
+Standard,largest_contig_bp,394992
+Standard,GC_pct,40.44
+Standard,N50_bp,904
+BBERT,n_contigs,605995
+BBERT,total_length_bp,222359333
+BBERT,largest_contig_bp,338026
+BBERT,GC_pct,58.45
+BBERT,N50_bp,1834

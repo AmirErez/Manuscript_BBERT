@@ -1,0 +1,14 @@
+{
+  "id": "blastx_full_sensitive",
+  "acc": "SRR26457891",
+  "threads": 128,
+  "wall_sec": 177952.0,
+  "cpu_pct": 9535,
+  "core_hours": 6327.182,
+  "peak_RAM_GB": 48.48,
+  "n_query": 503242750,
+  "n_mapped": 144197210,
+  "mapped_frac": 0.2865,
+  "n_KO": 9982,
+  "total_norm": 2036.0
+}

@@ -1,0 +1,16 @@
+user_genome,classification,closest_genome_reference,closest_genome_ani,closest_genome_af,classification_method,pipeline,taxon_label
+binette_bin1,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Caulobacteraceae;g__;s__,,,,taxonomic novelty determined using RED,Standard,Caulobacteraceae (novel)
+binette_bin2,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Bradyrhizobium;s__Bradyrhizobium algeriense,GCF_036924595.1,95.94,0.767,ani_screen,Standard,Bradyrhizobium algeriense
+binette_bin3,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Bradyrhizobium;s__Bradyrhizobium sp036924515,GCF_036924515.1,95.94,0.83,ani_screen,Standard,Bradyrhizobium sp036924515
+binette_bin4,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Piscinibacter;s__,,,,taxonomic classification defined by topology and ANI,Standard,Piscinibacter sp.
+binette_bin5,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Cellvibrionaceae;g__Cellvibrio;s__Cellvibrio sp000263355,GCF_008806955.1,98.08,0.721,ani_screen,Standard,Cellvibrio sp000263355
+binette_bin6,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Neorhizobium;s__,,,,taxonomic classification fully defined by topology,Standard,Neorhizobium sp.
+binette_bin7,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Allorhizobium;s__Allorhizobium sp002855515,GCF_002855515.1,95.68,0.557,ani_screen,Standard,Allorhizobium sp002855515
+binette_bin8,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylophilus;s__,,,,taxonomic classification defined by topology and ANI,Standard,Methylophilus sp.
+binette_bin9,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylophilus;s__,,,,taxonomic classification defined by topology and ANI,Standard,Methylophilus sp.
+binette_bin1,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Caulobacteraceae;g__;s__,,,,taxonomic novelty determined using RED,BBERT,Caulobacteraceae (novel)
+binette_bin2,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Bradyrhizobium;s__Bradyrhizobium algeriense,GCF_036924595.1,95.7,0.761,ani_screen,BBERT,Bradyrhizobium algeriense
+binette_bin3,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Bradyrhizobium;s__Bradyrhizobium sp036924515,GCF_036924515.1,95.8,0.763,ani_screen,BBERT,Bradyrhizobium sp036924515
+binette_bin4,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Piscinibacter;s__,,,,taxonomic classification defined by topology and ANI,BBERT,Piscinibacter sp.
+binette_bin5,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Cellvibrionaceae;g__Cellvibrio;s__Cellvibrio sp000263355,GCF_008806955.1,98.08,0.783,ani_screen,BBERT,Cellvibrio sp000263355
+binette_bin6,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Neorhizobium;s__,,,,taxonomic classification fully defined by topology,BBERT,Neorhizobium sp.

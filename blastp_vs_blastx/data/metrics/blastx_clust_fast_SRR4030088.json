@@ -1,0 +1,14 @@
+{
+  "id": "blastx_clust_fast",
+  "acc": "SRR4030088",
+  "threads": 128,
+  "wall_sec": 829.9,
+  "cpu_pct": 3904,
+  "core_hours": 29.507,
+  "peak_RAM_GB": 41.24,
+  "n_query": 50692486,
+  "n_mapped": 15108586,
+  "mapped_frac": 0.298,
+  "n_KO": 9170,
+  "total_norm": 2275.8
+}

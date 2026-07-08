@@ -1,0 +1,14 @@
+{
+  "id": "full_sensitive",
+  "acc": "SRR6202521",
+  "threads": 128,
+  "wall_sec": 5657.0,
+  "cpu_pct": 7871,
+  "core_hours": 201.138,
+  "peak_RAM_GB": 74.98,
+  "n_query": 71639374,
+  "n_mapped": 15178142,
+  "mapped_frac": 0.2119,
+  "n_KO": 9464,
+  "total_norm": 2362.1
+}

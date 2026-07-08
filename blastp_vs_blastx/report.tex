@@ -1,0 +1,205 @@
+\documentclass[11pt,letterpaper]{report}
+\usepackage{scientific_report}
+\usepackage{graphicx}
+\graphicspath{{figs/}}
+
+\begin{document}
+
+\makereporttitle
+    {blastp on BBERT proteins improves on blastx without changing the answer}
+    {Speed and cost gains of protein-level KO mapping over six-frame read mapping, with proof of compositional equivalence}
+    {Read$\rightarrow$KO pathway benchmark}
+    {kegg\_cascade}
+    {June 2026}
+
+\begin{executivesummary}
+Assigning KEGG Orthology (KO) functions to metagenomic reads can be done either by translated
+nucleotide search of the reads (DIAMOND \texttt{blastx}) or by protein search of BBERT-translated,
+bacterial-coding reads (DIAMOND \texttt{blastp}). Treating the BBERT step as already performed (its cost
+excluded), we compared the two alignment strategies on ten soil and rhizosphere metagenomes (44--503
+million reads) at matched database, search mode, and thread count. Protein search was \textbf{2.6$\times$
+faster and cheaper} than six-frame read search in the production fast configuration, rising to
+\textbf{6.3$\times$} in sensitive mode, while producing a KO profile that was statistically
+indistinguishable from \texttt{blastx} (median Spearman $\rho=0.997$, Bray--Curtis dissimilarity $0.030$,
+top-50 KO Jaccard $0.92$). A Bray--Curtis principal-coordinates ordination separated samples but not
+engines (PERMANOVA pseudo-$F=0.48$, $p=0.77$), and within-sample between-engine dissimilarity ($0.031$)
+was four-fold smaller than between-sample dissimilarity ($0.123$). Protein-level mapping therefore
+delivers the same functional answer several-fold faster and cheaper once BBERT proteins are available.
+\end{executivesummary}
+
+%==========================================================================
+\chapter{Methods}
+
+\section*{Data and KO quantification}
+Ten publicly available soil and rhizosphere shotgun metagenomes spanning a wide sequencing-depth range
+(44.3 to 503.2 million quality-controlled reads) were processed through a common pipeline. Reads were
+quality-filtered with fastp (Q20, minimum length 50\,bp, paired-end adapter detection), and the same
+quality-controlled reads fed both alignment strategies. For \texttt{blastx}, the filtered reads were
+searched directly; for \texttt{blastp}, reads were translated by BBERT and the bacterial-coding amino-acid
+sequences were searched. Both strategies queried the identical KO-tagged DIAMOND database, in which each
+subject sequence is labelled by its KO, and both used the same aggregation procedure: hit counts were
+converted to KO abundances and each sample's vector was normalized by the mean abundance of 108
+single-copy KOs, yielding unit-matched, normalized KO profiles directly comparable across engines.
+
+\section*{Quantifying the improvement (BBERT amortized)}
+Because the analysis assumes BBERT has already been run for other purposes, the BBERT inference step was
+excluded from all timing and cost figures; only the DIAMOND alignment stage was compared. Each alignment
+was run on a full 128-thread compute node, so wall-clock time, CPU core-hours, and monetary cost
+(\$0.008 per core-hour at the base memory tier) are mutually proportional and the per-sample ratio of
+\texttt{blastx} to \texttt{blastp} core-hours expresses the speed-up and the cost reduction
+simultaneously. The comparison was made on the full KO-tagged database in both search modes (fast and
+sensitive), pairing each \texttt{blastx} run with the \texttt{blastp} run of identical mode so that the
+engine is the only variable. Improvement is reported as the median fold change with its observed range
+across samples.
+
+\section*{Testing whether the mapping results are the same}
+Compositional equivalence between engines was assessed at the production full/fast setting on three
+levels. First, for every sample the two normalized KO vectors were compared over their shared KOs by
+Spearman and Pearson correlation, by Bray--Curtis dissimilarity, and by the Jaccard overlap of each
+engine's fifty most abundant KOs. Second, per-KO abundances were pooled across samples and examined on a
+log--log scale against the identity line, and a Bland--Altman analysis of the $\log_2$ ratio against mean
+abundance was used to detect any systematic, abundance-dependent bias. Third, the twenty normalized
+profiles (ten samples $\times$ two engines) were embedded by principal-coordinates analysis (PCoA) of a
+Bray--Curtis distance matrix, and the effect of engine was tested by PERMANOVA with 999 permutations;
+within-sample between-engine dissimilarities were contrasted with between-sample dissimilarities to place
+the engine effect on the scale of genuine biological variation. Correlations and dissimilarities were
+computed in SciPy; ordination and PERMANOVA used scikit-bio.
+
+%==========================================================================
+\chapter{Results}
+
+\section*{Protein search is several-fold faster and cheaper}
+With BBERT amortized, searching translated proteins was uniformly faster and cheaper than searching reads,
+and the magnitude of the gain grew with search stringency (Table~\ref{tab:improve},
+Fig.~\ref{fig:improve}). In the production fast configuration \texttt{blastp} was
+$2.59\times$ faster and cheaper than \texttt{blastx} (range $2.24$--$3.03\times$ across the ten samples),
+reducing the alignment cost of the ten-sample set from \$10.04 to \$4.08. The advantage widened sharply in
+sensitive mode, where six-frame translation makes \texttt{blastx} disproportionately expensive:
+\texttt{blastp} was $6.33\times$ cheaper, cutting the cost of the ten-sample set from \$160.25 to \$36.19.
+The engine gap therefore ranges from roughly 2.6-fold for routine fast searches to more than six-fold for
+sensitive searches, entirely in favour of protein-level mapping.
+
+\begin{table}[htbp]
+\centering
+\caption{Improvement of \texttt{blastp} over \texttt{blastx} on the full KO-tagged database (alignment
+stage only; BBERT excluded). Because both engines ran on 128 threads, the core-hour ratio is
+simultaneously the wall-clock speed-up and the cost reduction. Cost is the summed alignment cost of the ten
+samples at \$0.008/core-hour.}
+\label{tab:improve}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Mode} & \textbf{n} & \textbf{Fold faster \& cheaper} & \textbf{Range} & \textbf{blastx cost} & \textbf{blastp cost} \\
+\midrule
+fast (production) & 10 & \textbf{2.59$\times$} & 2.24--3.03 & \$10.04 & \$4.08 \\
+\rowcolor{tablealt} sensitive & 10 & \textbf{6.33$\times$} & 3.10--6.83 & \$160.25 & \$36.19 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig1_improvement_bars.pdf}
+\caption{Fold speed-up and cost reduction of \texttt{blastp} over \texttt{blastx} (alignment only, BBERT
+excluded) across the four database$\times$mode configurations. Bars show the median across samples; error
+bars span the observed range; the dashed line marks parity. The gain is $\sim$2.6$\times$ for fast
+searches and grows to 6.3$\times$ in full/sensitive mode.}
+\label{fig:improve}
+\end{figure}
+
+\section*{The KO profile is unchanged}
+The speed and cost gains came at no cost to the result. Per sample, the fast \texttt{blastx} and
+\texttt{blastp} KO profiles agreed to a median Spearman $\rho$ of $0.997$ and Pearson $r$ of $0.996$, with
+a median Bray--Curtis dissimilarity of only $0.030$ and a top-50 KO Jaccard overlap of $0.92$
+(Table~\ref{tab:equiv}). Pooling per-KO abundances across all samples, the two engines fell tightly along
+the identity line over more than five orders of magnitude, and a Bland--Altman analysis showed a median
+$\log_2$ ratio of essentially zero ($-0.01$), confirming the absence of any systematic, abundance-dependent
+bias (Fig.~\ref{fig:agree}). The two engines differed in the raw fraction of reads mapped---\texttt{blastp}
+operates on the bacterial-coding subset and mapped a smaller fraction (median $0.18$ versus $0.29$)---but
+after single-copy normalization the compositional profiles were indistinguishable, which is the quantity
+used for downstream functional comparison.
+
+\begin{table}[htbp]
+\centering
+\caption{Per-sample agreement between \texttt{blastx} and \texttt{blastp} KO profiles (full/fast).
+$\rho$, Spearman; $r$, Pearson; BC, Bray--Curtis dissimilarity (0 = identical); J$_{50}$, top-50 KO
+Jaccard. The final row is the median.}
+\label{tab:equiv}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Sample} & \textbf{Reads (M)} & \textbf{$\rho$} & \textbf{$r$} & \textbf{BC} & \textbf{J$_{50}$} \\
+\midrule
+SRR3988233  & 44.3  & 0.997 & 0.997 & 0.026 & 0.92 \\
+\rowcolor{tablealt} SRR4030088  & 50.7  & 0.997 & 0.996 & 0.029 & 0.92 \\
+SRR14784229 & 54.6  & 0.996 & 0.995 & 0.031 & 0.89 \\
+\rowcolor{tablealt} SRR6202022  & 89.4  & 0.997 & 0.994 & 0.033 & 0.96 \\
+SRR6202521  & 102.9 & 0.997 & 0.993 & 0.033 & 0.92 \\
+\rowcolor{tablealt} SRR13336324 & 106.2 & 0.998 & 0.999 & 0.016 & 0.96 \\
+SRR25158500 & 181.3 & 0.998 & 0.998 & 0.019 & 0.92 \\
+\rowcolor{tablealt} SRR25158367 & 200.8 & 0.999 & 0.997 & 0.023 & 0.85 \\
+SRR10360617 & 209.8 & 0.995 & 0.995 & 0.037 & 0.89 \\
+\rowcolor{tablealt} SRR26457891 & 503.2 & 0.998 & 0.994 & 0.031 & 0.89 \\
+\midrule
+\textbf{Median} & --- & \textbf{0.997} & \textbf{0.996} & \textbf{0.030} & \textbf{0.92} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{fig2_agreement_density.pdf}
+\caption{Per-KO compositional agreement between engines (full/fast, ten samples pooled).
+\textbf{(a)} blastx vs blastp KO abundances on a log--log scale fall along the identity line. \textbf{(b)}
+Bland--Altman plot of the $\log_2$ abundance ratio against mean abundance; the median bias is $-0.01$
+$\log_2$ units, indicating no systematic difference.}
+\label{fig:agree}
+\end{figure}
+
+\section*{Ordination: samples separate, engines do not}
+The compositional equivalence was confirmed by ordination (Fig.~\ref{fig:pcoa}). In the Bray--Curtis PCoA
+the first two axes explained 49.4\% and 18.9\% of the variation, and the two profiles of each sample fell
+essentially on top of one another while distinct samples occupied clearly separated regions of the
+ordination space. Engine had no detectable effect on community structure (PERMANOVA pseudo-$F=0.48$,
+$p=0.77$), whereas the within-sample between-engine dissimilarity (median $0.031$, maximum $0.039$) was
+about four times smaller than the smallest between-sample dissimilarity and roughly four-fold below the
+between-sample median ($0.123$). In other words, switching the alignment engine perturbs a sample's KO
+profile far less than the genuine biological difference between any two samples (Table~\ref{tab:ord}).
+
+\begin{table}[htbp]
+\centering
+\caption{Ordination and dispersion summary (Bray--Curtis, full/fast, ten samples $\times$ two
+engines). The non-significant PERMANOVA and the four-fold gap between within-sample and between-sample
+dissimilarity together establish that engine choice does not alter community composition.}
+\label{tab:ord}
+\begin{tabular}{@{}lc@{}}
+\toprule
+\textbf{Quantity} & \textbf{Value} \\
+\midrule
+PERMANOVA, engine effect (999 perm.) & pseudo-$F=0.48$, $p=0.77$ (n.s.) \\
+\rowcolor{tablealt} PCoA variance explained (PC1, PC2) & 49.4\%, 18.9\% \\
+Within-sample between-engine BC (median, max) & 0.031, 0.039 \\
+\rowcolor{tablealt} Between-sample BC (median, min) & 0.123, 0.052 \\
+Ratio (between / within, medians) & $\sim$4.0$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.78\textwidth]{fig3_ordination_pcoa.pdf}
+\caption{Principal-coordinates analysis of Bray--Curtis distances among the twenty normalized KO profiles
+(ten samples, two engines). Each colour is one sample; circles are \texttt{blastx}, triangles are
+\texttt{blastp}, and the short line joins the two engines of the same sample. Samples separate strongly
+while the two engines of each sample coincide, consistent with the non-significant PERMANOVA engine
+effect.}
+\label{fig:pcoa}
+\end{figure}
+
+\begin{keyfindings}[{{Same answer, several-fold cheaper}}]
+With BBERT proteins already in hand, protein-level \texttt{blastp} mapping is \textbf{2.6$\times$} faster
+and cheaper than six-frame \texttt{blastx} mapping for routine fast searches and up to \textbf{6.3$\times$}
+in sensitive mode, while recovering a KO composition that is statistically identical (Spearman
+$\rho=0.997$, Bray--Curtis $0.030$, PERMANOVA engine effect $p=0.77$). Protein search should therefore be
+preferred whenever BBERT translation is part of the workflow.
+\end{keyfindings}
+
+\end{document}

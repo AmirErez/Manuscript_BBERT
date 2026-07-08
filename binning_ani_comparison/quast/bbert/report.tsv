@@ -1,0 +1,23 @@
+Assembly	BBERT
+# contigs (>= 0 bp)	605995
+# contigs (>= 1000 bp)	15618
+# contigs (>= 5000 bp)	1530
+# contigs (>= 10000 bp)	696
+# contigs (>= 25000 bp)	192
+# contigs (>= 50000 bp)	52
+Total length (>= 0 bp)	222359333
+Total length (>= 1000 bp)	48703434
+Total length (>= 5000 bp)	23363406
+Total length (>= 10000 bp)	17564741
+Total length (>= 25000 bp)	9765593
+Total length (>= 50000 bp)	4902416
+# contigs	51950
+Largest contig	338026
+Total length	72736459
+GC (%)	58.45
+N50	1834
+N90	583
+auN	15226.2
+L50	6219
+L90	38419
+# N's per 100 kbp	26.32

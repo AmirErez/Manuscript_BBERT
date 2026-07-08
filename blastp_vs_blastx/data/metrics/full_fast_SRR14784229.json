@@ -1,0 +1,14 @@
+{
+  "id": "full_fast",
+  "acc": "SRR14784229",
+  "threads": 128,
+  "wall_sec": 456.1,
+  "cpu_pct": 5668,
+  "core_hours": 16.218,
+  "peak_RAM_GB": 38.96,
+  "n_query": 38214655,
+  "n_mapped": 6328141,
+  "mapped_frac": 0.1656,
+  "n_KO": 8759,
+  "total_norm": 2187.6
+}

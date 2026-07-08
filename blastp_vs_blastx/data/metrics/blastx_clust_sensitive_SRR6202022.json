@@ -1,0 +1,14 @@
+{
+  "id": "blastx_clust_sensitive",
+  "acc": "SRR6202022",
+  "threads": 128,
+  "wall_sec": 12070.0,
+  "cpu_pct": 9309,
+  "core_hours": 429.156,
+  "peak_RAM_GB": 45.21,
+  "n_query": 89398290,
+  "n_mapped": 30194848,
+  "mapped_frac": 0.3378,
+  "n_KO": 9809,
+  "total_norm": 2642.7
+}

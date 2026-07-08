@@ -1,0 +1,534 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{scientific_report}
+\usepackage{float}
+\usepackage{microtype}
+
+% ── Document metadata ────────────────────────────────────────────────────────
+\title{Effect of BBERT Host-Read Filtering on Metagenomic Assembly and Binning Quality}
+\author{Moshea Laboratory}
+\date{\today}
+
+\begin{document}
+
+% ── Title page ───────────────────────────────────────────────────────────────
+\makereporttitle
+    {Effect of BBERT Host-Read Filtering on\\ Metagenomic Assembly and Binning Quality}
+    {Comparison of Standard vs.\ BBERT-Filtered Coassembly --- carR Treatment,\\ Efrat Legume Root Nodule Metagenomes}
+    {Moshea Laboratory}
+    {Weizmann Institute of Science / Ben-Gurion University of the Negev}
+    {\today}
+
+\tableofcontents
+\newpage
+
+% ============================================================================
+\section{Introduction}
+% ============================================================================
+
+Legume root nodules are specialised organs that house nitrogen-fixing bacteria in
+intimate symbiosis with the host plant. Metagenomic sequencing of nodule tissue
+captures the genomic content of this microbial community alongside the plant host,
+which constitutes the vast majority of biological material in the sample. The carR
+treatment examined here refers to a specific condition applied to legume plants whose
+root nodules were harvested and subjected to shotgun metagenomic sequencing as part
+of the Efrat dataset (Novogene platform). Four replicate samples were collected
+(carR\_1, carR\_5, carR\_9, carR\_10), providing biological replication for the
+community-level comparisons performed in this report.
+
+Metagenomic assembly of host-rich samples is complicated by the large fraction of
+plant-derived reads that co-assemble with bacterial sequences, producing fragmented,
+chimeric, or inflated assemblies. These artefacts propagate downstream into the
+binning step, where metagenome-assembled genomes (MAGs) may exhibit elevated
+contamination and reduced completeness due to the inclusion of spurious plant
+contigs. Removing host reads prior to assembly is therefore an important
+preprocessing strategy in host-associated metagenomics.
+
+\href{https://github.com/AmirErez/BBERT}{BBERT} (Bacterial Bead-level Enrichment for
+RNA Transcript) is a computational tool that leverages a machine-learning model
+trained on bacterial sequence features to classify reads as bacterial or non-bacterial,
+retaining only those with bacterial signal for downstream analysis. By filtering plant
+host reads before assembly, BBERT aims to reduce assembly complexity, improve contig
+contiguity, and ultimately recover higher-quality MAGs. This report presents a
+systematic comparison of two pipelines applied to the same carR samples: a standard
+coassembly without host-read filtering, and a BBERT-filtered coassembly. The
+comparison spans assembly statistics, MAG quality (completeness and contamination),
+MAG taxonomy, and pairwise average nucleotide identity (ANI) between taxonomically
+matched MAGs.
+
+% ============================================================================
+\section{Methods}
+% ============================================================================
+
+\begin{methodology}[Pipeline Summary]
+\textbf{Pipeline A -- Standard:} SPAdes coassembly of all four carR samples
+$\to$ parallel binning with MetaBAT2, MaxBin2, CONCOCT, SemiBin, and COMEBin
+$\to$ Binette consensus refinement $\to$ CheckM2 quality assessment (via Binette)
+$\to$ GTDB-Tk (r220) taxonomy.\\[4pt]
+\textbf{Pipeline B -- BBERT:} BBERT host-read filtering $\to$ SPAdes coassembly
+$\to$ same binning, refinement, quality, and taxonomy steps as Pipeline A.
+\end{methodology}
+
+Raw paired-end reads from four carR samples (carR\_1, carR\_5, carR\_9, carR\_10)
+were processed by two independent pipelines. In the standard pipeline, trimmed reads
+were co-assembled directly using SPAdes (metagenome mode). In the BBERT pipeline,
+reads were first passed through BBERT host-read filtering to retain only reads
+predicted to be of bacterial origin; the filtered reads were then co-assembled with
+SPAdes using identical parameters. Both assemblies used the scaffolds output file as
+the final assembly product.
+
+For both pipelines, contigs were binned using five complementary tools: MetaBAT2,
+MaxBin2, CONCOCT, SemiBin, and COMEBin. Coverage profiles were computed by mapping
+sample reads back to the coassembly with Bowtie2. The Binette consensus binning
+framework was applied to consolidate and dereference the five tool-specific bin sets
+into a final collection of non-redundant MAGs, selecting the highest-quality bin
+for each genomic cluster. MAG quality (completeness and contamination) was estimated
+using CheckM2 as implemented within Binette. Taxonomic classification of all final
+MAGs was performed using GTDB-Tk (database release 220) via ANI screening against
+NCBI reference genomes.
+
+Assembly quality statistics were computed using QUAST (v5) applied to the
+scaffolds FASTA file from each pipeline. Pairwise average nucleotide identity (ANI)
+between taxonomically matched MAGs was computed using FastANI (v1.34) in all-versus-all
+mode, with the non-BBERT bins as queries and the BBERT bins as references. Only pairs
+whose taxonomy matched at the genus or species level (as determined by GTDB-Tk) were
+retained in the final ANI comparison. Three standard-pipeline bins ---
+\textit{Allorhizobium} sp002855515 and two \textit{Methylophilus} bins, all of low
+quality --- had no taxonomic counterpart in the BBERT pipeline and were therefore
+absent from the matched-pair ANI comparison, leaving six matched pairs.
+
+% ============================================================================
+\section{Results}
+% ============================================================================
+
+\subsection{Assembly Statistics}
+
+BBERT host-read filtering produced a dramatically smaller and more contiguous assembly
+than the standard approach (Figure~\ref{fig:assembly}). The standard coassembly
+yielded a total assembly length of 577.6~Mbp distributed across 1,412,013 contigs
+(N50 = 904~bp), whereas the BBERT-filtered coassembly yielded 222.4~Mbp across
+605,995 contigs (N50 = 1,834~bp). This corresponds to a 61.5\% reduction in total
+assembly length, a 57.1\% reduction in contig count, and a 102.9\% improvement in N50.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../figures/fig1_assembly_stats.png}
+    \caption{\textbf{Assembly statistics of the standard and BBERT-filtered coassemblies
+    for the carR treatment.} Four assembly metrics are compared for the standard pipeline
+    (blue, no host-read filtering) and the BBERT-filtered pipeline (orange). \textbf{(A)} Total
+    assembly length in megabase pairs (Mbp): the sum of all scaffold lengths. A larger
+    value in metagenomics can reflect host-derived or chimeric contigs, not just greater
+    microbial diversity. \textbf{(B)} Number of contigs ($\times 10^3$): a measure of assembly
+    fragmentation; fewer contigs at comparable or greater coverage implies a more
+    contiguous assembly. \textbf{(C)} N50 in kilobase pairs (kbp): the scaffold length
+    such that 50\% of the total assembly is contained in scaffolds of this length or
+    longer; a higher N50 indicates a more contiguous assembly. \textbf{(D)} Length of the
+    single largest scaffold in kbp. Numerical values are annotated above each bar.
+    The reduction from 577.6~Mbp to 222.4~Mbp (61.5\%), improvement in N50 from
+    904~bp to 1,834~bp, and decrease in contig count from 1,412,013 to 605,995 collectively
+    indicate that BBERT successfully removed the majority of plant-derived reads prior
+    to assembly.}
+    \label{fig:assembly}
+\end{figure}
+
+A further indicator of host-read removal is the shift in assembly GC content from
+40.44\% in the standard assembly to 58.45\% in the BBERT assembly. Legume genomic DNA
+typically has a GC content of approximately 35--42\%, closely matching the 40.44\% of
+the standard assembly and suggesting that plant reads constituted a substantial
+fraction of the assembled sequence. By contrast, bacteria belonging to the order
+Rhizobiales, which dominate root nodule communities, typically have GC contents of
+60--67\%; the 58.45\% GC content of the BBERT assembly is consistent with a
+predominantly bacterial sequence composition. Taken together, these assembly statistics
+indicate that BBERT effectively enriched for bacterial reads and substantially reduced
+the host-derived sequence burden.
+
+\begin{keyfindings}[Assembly: Key Findings]
+The BBERT-filtered coassembly is 61.5\% smaller (577.6~Mbp $\to$ 222.4~Mbp),
+has 57.1\% fewer contigs, and a 102.9\% higher N50 than the standard assembly.
+The GC content shift from 40.44\% to 58.45\% is diagnostic of successful plant
+host-read removal, consistent with the known GC content of legume (\textasciitilde40\%)
+and Rhizobiales (\textasciitilde62\%) genomes.
+\end{keyfindings}
+
+\subsection{Assembly Runtime and Computational Cost}
+
+In this analysis only the BBERT arm was recomputed (with the updated BBERT release);
+the standard arm was not re-run under matched conditions, so a head-to-head runtime
+and peak-memory comparison is not reported here. For the record, the updated
+BBERT-filtered coassembly completed in 9~h~31~min with a peak memory of
+$\approx$180~GB (SPAdes v4.2.0, metaSPAdes mode, 32~threads), inclusive of read
+merging and \texttt{repair.sh} synchronisation. Because input size and node/thread
+configuration differ from the original standard run, this wall-clock figure is not
+directly comparable to the standard arm and should not be read as a runtime regression
+or improvement. A controlled efficiency comparison would require re-running both arms
+under identical hardware, thread, and software conditions.
+
+\subsection{MAG Quality Overview}
+
+The standard pipeline recovered nine final MAGs and the BBERT-filtered pipeline
+recovered six (Figure~\ref{fig:quality_scatter}; Table~\ref{tab:quality}).
+Applying MIMAG high-quality thresholds (completeness $\geq$90\% and contamination
+$\leq$5\%), two MAGs met the criterion in each pipeline:
+the \textit{Caulobacteraceae} (novel genus/species) and \textit{Bradyrhizobium algeriense}
+bins. The three MAGs recovered only by the standard pipeline ---
+\textit{Allorhizobium} sp002855515 and the two \textit{Methylophilus} bins --- were all
+low quality (completeness $\approx$51--54\%, contamination $>$7\%); BBERT did not
+recover a corresponding bin for any of them. The remaining bins ranged from medium to
+low quality in both pipelines.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{../figures/fig2_mag_quality.png}
+    \caption{\textbf{Completeness vs.\ contamination of all MAGs from both pipelines.}
+    Each point represents one metagenome-assembled genome (MAG) from the standard
+    (blue, $n=9$) or BBERT-filtered (orange, $n=6$) pipeline. Completeness
+    (\textit{x}-axis) and contamination (\textit{y}-axis) were estimated by CheckM2
+    (executed within the Binette framework). The vertical dashed grey line marks the
+    MIMAG high-quality completeness threshold of 90\%; the horizontal dashed red line
+    marks the contamination threshold of 5\%. MAGs positioned to the right of and below
+    both dashed lines (bottom-right quadrant) satisfy MIMAG high-quality criteria.
+    Points positioned to the upper-right indicate high completeness but elevated
+    contamination (potential chimeric bins), while points in the lower-left indicate
+    low completeness. The overall distribution of points is broadly similar between
+    the two pipelines, with both recovering two high-quality MAGs. For specific quality
+    values and taxonomy, see Table~\ref{tab:quality}.}
+    \label{fig:quality_scatter}
+\end{figure}
+
+The most notable difference in quality between pipelines appears for the
+\textit{Cellvibrio} bin. It showed substantially reduced contamination in the BBERT
+pipeline (1.48\%) compared to the standard pipeline (7.41\%), albeit with a
+corresponding decrease in completeness (76.39\% vs.\ 85.64\%), suggesting that some
+\textit{Cellvibrio}-mapping reads shared with the plant genome were removed by BBERT.
+The \textit{Methylophilus} lineage and \textit{Allorhizobium} sp002855515 were
+recovered only by the standard pipeline --- in each case as low-quality bins
+(\textit{Methylophilus} bin8: 51.26\% completeness / 7.04\% contamination; bin9:
+51.72\% / 8.56\%; \textit{Allorhizobium}: 54.14\% / 7.51\%). BBERT did not yield a
+bin for either lineage. The loss of these three low-quality, low-completeness bins
+following host-read filtering most likely reflects the removal of borderline contigs
+(some plant-associated) that had allowed marginal, contaminated bins to form in the
+standard assembly, rather than loss of genuine high-confidence genomes.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrc@{\hspace{8pt}}rrrc@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{Standard Pipeline (9 MAGs)}}
+& \multicolumn{4}{c}{\textbf{BBERT-filtered Pipeline (6 MAGs)}} \\
+\cmidrule(r){2-5}\cmidrule(l){6-9}
+\textbf{Taxon (GTDB-Tk)} &
+  \textbf{Comp.\ (\%)} & \textbf{Cont.\ (\%)} & \textbf{Size (Mbp)} & \textbf{Quality} &
+  \textbf{Comp.\ (\%)} & \textbf{Cont.\ (\%)} & \textbf{Size (Mbp)} & \textbf{Quality} \\
+\midrule
+\textit{Caulobacteraceae} (novel)
+  & 100.00 & 0.02 & 3.56 & \qualityhigh
+  & 100.00 & 0.11 & 3.61 & \qualityhigh \\
+\rowcolor{tablealt}
+\textit{Bradyrhizobium algeriense}
+  &  99.32 & 2.73 & 9.02 & \qualityhigh
+  &  98.50 & 1.63 & 9.22 & \qualityhigh \\
+\textit{Bradyrhizobium} sp036924515
+  &  85.93 & 0.02 & 6.32 & \qualitymedium
+  &  82.05 & 0.66 & 6.45 & \qualitymedium \\
+\rowcolor{tablealt}
+\textit{Piscinibacter} sp.
+  &  82.79 & 0.76 & 4.28 & \qualitymedium
+  &  80.68 & 1.54 & 4.34 & \qualitymedium \\
+\textit{Cellvibrio} sp000263355
+  &  85.64 & 7.41 & 9.36 & \qualitymedium
+  &  76.39 & 1.48 & 3.90 & \qualitymedium \\
+\rowcolor{tablealt}
+\textit{Neorhizobium} sp.
+  &  77.25 & 3.92 & 4.42 & \qualitymedium
+  &  70.13 & 3.41 & 3.30 & \qualitymedium \\
+\midrule
+\textcolor{criticalred}{\textit{Allorhizobium} sp002855515}
+  & \textcolor{criticalred}{54.14} & \textcolor{criticalred}{7.51}
+  & \textcolor{criticalred}{3.28} & \qualitylow
+  & \textcolor{criticalred}{---} & \textcolor{criticalred}{---}
+  & \textcolor{criticalred}{---} & \\
+\rowcolor{tablealt}
+\textcolor{criticalred}{\textit{Methylophilus} sp.\ (bin~8)}
+  & \textcolor{criticalred}{51.26} & \textcolor{criticalred}{7.04}
+  & \textcolor{criticalred}{1.70} & \qualitylow
+  & \textcolor{criticalred}{---} & \textcolor{criticalred}{---}
+  & \textcolor{criticalred}{---} & \\
+\textcolor{criticalred}{\textit{Methylophilus} sp.\ (bin~9)}
+  & \textcolor{criticalred}{51.72} & \textcolor{criticalred}{8.56}
+  & \textcolor{criticalred}{1.54} & \qualitylow
+  & \textcolor{criticalred}{---} & \textcolor{criticalred}{---}
+  & \textcolor{criticalred}{---} & \\
+\bottomrule
+\end{tabular}%
+}
+\caption{\textbf{Quality metrics and taxonomy of all MAGs from both pipelines, shown
+side by side.}
+Completeness and contamination were estimated by CheckM2 (via Binette). GTDB-Tk r220
+classification is abbreviated to genus and species where assigned; novel taxa are labelled
+``sp.''\ or ``(novel)''. HQ = high quality ($\geq$90\% completeness and $\leq$5\%
+contamination); MQ = medium quality ($\geq$50\% and $\leq$10\% contamination). Genome size
+is reported in megabase pairs (Mbp). The three standard-only bins (rows below the divider)
+were absent from the BBERT-filtered pipeline; their values and taxon names are shown in
+\textcolor{criticalred}{red} to indicate low-quality status.}
+\label{tab:quality}
+\end{table}
+
+\subsection{Quality of Taxonomically Matched MAG Pairs}
+
+To directly compare the effect of BBERT on MAG quality for each organism recovered
+by both pipelines, six taxonomically matched pairs were identified and their
+completeness and contamination compared side by side (Figure~\ref{fig:matched}).
+The \textit{Allorhizobium} and \textit{Methylophilus} bins are absent from this
+comparison because the BBERT pipeline did not recover a corresponding MAG for them.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../figures/fig3_matched_quality.png}
+    \caption{\textbf{Completeness and contamination of taxonomically matched MAG pairs.}
+    For each taxon recovered by both pipelines, paired bars compare the standard (blue)
+    and BBERT-filtered (orange) MAG. \textbf{(A)} Completeness (\%): the dashed grey
+    line marks the MIMAG high-quality threshold of 90\%. \textbf{(B)} Contamination
+    (\%): the dashed red line marks the 5\% threshold. Taxon names on the
+    \textit{x}-axis are abbreviated (e.g.\ \textit{B.} for \textit{Bradyrhizobium}).
+    Six pairs are shown; the \textit{Allorhizobium} and \textit{Methylophilus} bins,
+    recovered only by the standard pipeline, have no BBERT counterpart and are not shown.
+    Numerical values are annotated above each bar. This figure enables direct
+    visual identification of organisms for which BBERT improved or reduced MAG quality.}
+    \label{fig:matched}
+\end{figure}
+
+The comparison reveals a nuanced picture. For the two high-quality bins --- the
+\textit{Caulobacteraceae} and \textit{Bradyrhizobium algeriense} MAGs --- both
+pipelines achieved completeness above 95\%, though the standard pipeline recovered
+comparable completeness (100.00\% vs.\ 100.00\% for \textit{Caulobacteraceae};
+99.32\% vs.\ 98.50\% for \textit{B.\ algeriense}). Contamination was low in
+both cases: the standard \textit{Caulobacteraceae} bin had 0.02\% contamination
+compared to 0.11\% in the BBERT bin, while for \textit{B.\ algeriense} BBERT lowered
+contamination (2.73\% standard vs.\ 1.63\% BBERT). For the
+\textit{Cellvibrio} bin, BBERT dramatically reduced contamination from 7.41\% to
+1.48\%, accompanied by a drop in completeness from 85.64\% to 76.39\%, suggesting
+that some \textit{Cellvibrio}-mapping reads were shared with the plant genome and
+removed by BBERT. The \textit{Neorhizobium} bin showed decreases in both
+completeness (77.25\% $\to$ 70.13\%) and contamination (3.92\% $\to$ 3.41\%) under
+BBERT. Across the six matched pairs BBERT tended to reduce contamination, in several
+cases at a modest cost to completeness.
+
+\subsection{Average Nucleotide Identity Between Matched MAGs}
+
+To verify that taxonomically matched MAGs from the two pipelines represent the same
+bacterial organisms (not assembly artefacts), pairwise ANI was computed between all
+six matched pairs using FastANI (Figure~\ref{fig:ani}; Table~\ref{tab:ani}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{../figures/fig4_ani.png}
+    \caption{\textbf{Average Nucleotide Identity (ANI) between taxonomically matched
+    MAG pairs.} Each horizontal bar shows the pairwise ANI computed by FastANI (v1.34)
+    between the standard pipeline MAG (query) and the BBERT-filtered pipeline MAG
+    (reference), for the six taxonomically matched pairs. Bars are sorted by
+    ascending ANI. The dashed red vertical line marks 95\% ANI, the conventional
+    species-level boundary: values above this threshold confirm that the two bins
+    represent the same bacterial species in both assemblies. Values substantially below
+    95\% would indicate structural divergence arising from assembly artefacts,
+    differential contig inclusion, or contamination. Numerical ANI values are annotated
+    at the end of each bar. All six pairs exceed 99\% ANI, confirming that matched
+    bins are highly concordant across pipelines despite differences in assembly strategy.}
+    \label{fig:ani}
+\end{figure}
+
+All six matched pairs yielded ANI values exceeding 99\%, ranging from 99.43\%
+(\textit{Bradyrhizobium} sp036924515) to 99.98\% (\textit{Caulobacteraceae}).
+These values far exceed the 95\% species-level threshold and confirm that each
+matched pair represents the same bacterial organism in both assemblies.
+The concordance is particularly notable for the \textit{Bradyrhizobium algeriense}
+pair (99.78\%, 2346 of 2661 fragments matched), where the large number of matched
+fragments provides high confidence in the ANI estimate. Lower-completeness BBERT bins
+(e.g.\ \textit{Cellvibrio}, \textit{Neorhizobium}) show reduced alignment fractions
+but retain $>$99\% ANI, indicating that the shared sequence is essentially identical.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Pairwise FastANI results for the six taxonomically matched MAG
+pairs.} Query = standard pipeline bin; reference = BBERT-filtered pipeline bin.
+``Matched fragments'' is the number of 3~kbp query fragments with a mapping in the
+reference genome; ``Total fragments'' is the total number of 3~kbp fragments in the
+query. The alignment fraction (matched/total) reflects genome coverage overlap
+between the two bins.}
+\label{tab:ani}
+\small
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+\textbf{Taxon} & \textbf{ANI (\%)} & \textbf{Matched / Total} & \textbf{Alignment fraction} \\
+\midrule
+\textit{Caulobacteraceae} (novel)         & 99.98 & 1104 / 1132 & 97.5\% \\
+\rowcolor{tablealt}
+\textit{Bradyrhizobium algeriense}        & 99.78 & 2346 / 2661 & 88.2\% \\
+\textit{Bradyrhizobium} sp036924515       & 99.43 & 1383 / 1671 & 82.8\% \\
+\rowcolor{tablealt}
+\textit{Piscinibacter} sp.               & 99.83 &  282 /  365 & 77.3\% \\
+\textit{Cellvibrio} sp000263355           & 99.52 &  286 /  566 & 50.5\% \\
+\rowcolor{tablealt}
+\textit{Neorhizobium} sp.                & 99.45 &  218 /  484 & 45.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The alignment fractions varied substantially across pairs (45.0--97.5\%), reflecting
+genuine differences in genome completeness and overlap between the two bins rather
+than sequence divergence. The lower alignment fractions for \textit{Neorhizobium}
+(45.0\%) and \textit{Cellvibrio} (50.5\%) are consistent with the reduced
+completeness of these MAGs in the BBERT pipeline, meaning a smaller fraction of the
+standard-pipeline bin found a corresponding region in the less complete BBERT bin.
+Critically, the high ANI values ($>$99\%) across all pairs demonstrate that the
+sequence that \textit{is} shared between matched bins is essentially identical,
+confirming a single underlying population in both assemblies.
+
+\subsection{Comprehensive Summary Figure}
+
+Figure~\ref{fig:summary} presents an integrated view of all five result
+dimensions in a single multi-panel layout. Panels~A and~B summarise the
+computational and assembly-level outcomes; Panels~C and~D provide MAG-level
+overviews including quality-tier composition; Panel~E displays the complete
+pairwise ANI matrix across all Standard and BBERT bins as a colour-coded heatmap.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../figures/fig5_summary.pdf}
+    \caption{\textbf{Comprehensive summary of all comparison results between the
+    standard and BBERT-filtered coassembly pipelines (carR treatment).}
+    \textbf{(A)} Assembly runtime and peak RAM. \emph{Note:} these bars reflect the
+    original matched-conditions run; in the present analysis only the BBERT arm was
+    recomputed (under different node/thread settings), so panel~A is not an updated
+    head-to-head measurement and should be read as indicative only (see the
+    ``Assembly Runtime and Computational Cost'' subsection).
+    \textbf{(B)} Three key assembly quality metrics: total assembly length (Mbp),
+    N50 (kbp), and total contig count ($\times 10^3$); standard pipeline in blue,
+    BBERT-filtered in orange (Okabe-Ito palette, accessible to all forms of
+    colour-blindness).
+    \textbf{(C)} Completeness vs.\ contamination scatter plot for all MAGs
+    ($n = 9$ standard, $n = 6$ BBERT) estimated by CheckM2 via Binette. The
+    dashed grey vertical line marks 90\% completeness and the dashed red horizontal
+    line marks 5\% contamination (MIMAG high-quality criteria); MAGs in the
+    lower-right quadrant (high completeness, low contamination) are high quality.
+    \textbf{(D)} Stacked bar chart of MAG quality-tier counts per pipeline: HQ
+    (high quality: $\geq$90\% complete and $\leq$5\% contamination, green), MQ
+    (medium quality: $\geq$50\% complete and $\leq$10\% contamination, sky blue),
+    and LQ (low quality, red). Both pipelines contain two HQ MAGs.
+    \textbf{(E)} Full pairwise FastANI heatmap: all 9 standard-pipeline bins
+    (rows) vs.\ all 6 BBERT-filtered bins (columns). Colour encodes ANI (\%)
+    on a yellow--orange--red scale (colour bar at right); grey cells indicate bin
+    pairs for which FastANI detected no shared sequence above the default
+    threshold ($<$80\% ANI). Numerical ANI values are annotated in each
+    coloured cell. The six taxonomically matched pairs appear as high-ANI cells
+    along the diagonal; the three standard-only bins (\textit{Allorhizobium} and the
+    two \textit{Methylophilus} bins) have no high-ANI BBERT counterpart. The red tick
+    on the colour bar marks the 95\% ANI species boundary; faint off-diagonal cells
+    between the two closely related \textit{Bradyrhizobium} bins reflect
+    cross-recruitment just below the species-level boundary.}
+    \label{fig:summary}
+\end{figure}
+
+% ============================================================================
+\section{Discussion}
+% ============================================================================
+
+The results of this comparison demonstrate that BBERT host-read filtering has a
+large and beneficial effect on the carR coassembly statistics, but a more modest
+and mixed impact on the quality of the recovered MAGs. The 61.5\% reduction in
+total assembly length, the near-doubling of N50 (904 $\to$ 1,834~bp), and the
+GC content shift from 40.44\% to 58.45\% together provide strong evidence that the
+standard coassembly incorporated a substantial proportion of plant-derived sequences
+--- likely from the legume host whose nodules were sampled. The BBERT-filtered
+assembly is therefore a more faithful representation of the bacterial metagenome,
+even if it remains highly fragmented in absolute terms (N50 $\approx$1.8~kbp
+is still below the typical threshold needed for high-quality binning).
+(The input-size reduction is also expected to lower assembly runtime and memory, but
+because only the BBERT arm was recomputed here under different conditions, no
+controlled head-to-head efficiency comparison is reported; see the Runtime subsection.)
+
+Despite the dramatically improved assembly, the number of recovered MAGs did not
+increase (9 standard vs.\ 6 BBERT) and the number of high-quality MAGs was the same
+in both pipelines (2 per pipeline). This suggests that the dominant bottleneck for
+MAG recovery quality in this system is not the presence of host reads per se, but
+rather the inherent complexity or low coverage of the microbial community members
+with poor bin quality. The two high-quality MAGs --- the \textit{Caulobacteraceae}
+novel genus and \textit{Bradyrhizobium algeriense} --- were recovered at $\geq$98\%
+completeness in both pipelines, indicating robustness of binning for the most
+abundant community members. The three bins recovered only by the standard pipeline
+(\textit{Allorhizobium} and two \textit{Methylophilus} bins) were all low quality
+(completeness $\approx$51--54\%, contamination $>$7\%); their absence from the BBERT
+output reflects the removal of marginal, partly plant-associated contigs rather than
+the loss of high-confidence genomes.
+
+The most biologically significant organisms in these nodule metagenomes are the
+nitrogen-fixing rhizobial symbionts: \textit{Bradyrhizobium algeriense},
+\textit{Bradyrhizobium} sp036924515, and \textit{Neorhizobium}. For
+\textit{B.\ algeriense}, BBERT reduced contamination
+from 2.73\% to 1.63\% with only a modest decrease in completeness (99.32\%
+$\to$ 98.50\%), suggesting a net improvement in bin purity with minimal cost to
+genome recovery. For \textit{B.} sp036924515, completeness decreased from 85.93\%
+to 82.05\% while contamination remained low in both cases (0.02\% and 0.66\%).
+This slight decrease in completeness may indicate that some \textit{Bradyrhizobium}
+reads shared with the host plant (e.g.\ horizontal gene transfer loci or
+shared repetitive elements) were removed by BBERT, reducing apparent completeness.
+The \textit{Neorhizobium} bin was recovered at medium quality by both pipelines
+(completeness 77.25\% $\to$ 70.13\% under BBERT), while \textit{Allorhizobium} ---
+a low-quality standard bin --- was not recovered by BBERT at all.
+
+The \textit{Cellvibrio} bin represents an interesting case where BBERT's impact was
+the most dramatic: contamination was reduced from 7.41\% to 1.48\% while
+completeness dropped from 85.64\% to 76.39\%. \textit{Cellvibrio} species are
+known to encode cellulose-degrading enzyme sets that share structural homology
+with plant cell wall components; it is plausible that reads from plant-encoded
+carbohydrate-active enzyme loci were misclassified as \textit{Cellvibrio}-like and
+included in the standard bin, inflating both coverage and apparent contamination.
+BBERT's removal of these plant-derived reads led to a purer but smaller bin.
+
+The near-perfect ANI ($>$99\%) between all six matched pairs confirms that both
+pipelines capture the same bacterial populations, lending confidence to direct
+comparisons of quality metrics. The varying alignment fractions (45.0--97.5\%)
+are fully explained by differences in bin completeness and do not indicate sequence
+divergence; the ANI signal itself is highly consistent.
+
+\begin{limitations}[Study Limitations]
+Several limitations should be considered when interpreting these results.
+First, the N50 of both assemblies remains low ($<$2~kbp), indicating that
+short-read coassembly of root nodule metagenomes is fundamentally challenged by
+the complexity and repetitiveness of the underlying communities, regardless of
+host-read filtering. Second, the completeness values reported by CheckM2 are
+estimates based on conserved single-copy gene sets and may underestimate true
+completeness for organisms with reduced or rapidly evolving genomes. Third, the
+BBERT model was trained on a specific bacterial dataset and may not perfectly
+classify reads from all taxa in root nodule communities; over-aggressive filtering
+could explain the completeness decreases observed for some bins. Fourth, this
+comparison is based on a single treatment condition (carR) with four replicate
+samples, and results may differ for other treatments or sequencing depths.
+\end{limitations}
+
+% ============================================================================
+\section{Conclusion}
+% ============================================================================
+
+BBERT host-read filtering produced a substantially cleaner and more contiguous
+coassembly for carR root nodule metagenomes:
+total assembly length fell by 61.5\%, N50 improved by 102.9\% (904 $\to$ 1,834~bp),
+and the GC content shifted from 40.44\% to 58.45\%, together confirming effective
+removal of plant-derived reads. However, these gains in assembly
+quality did not translate into a higher number of high-quality MAGs or consistent
+improvements in completeness and contamination across all taxa: the BBERT pipeline
+recovered six MAGs versus nine for the standard pipeline, the three additional
+standard bins all being low quality. Both pipelines
+recovered the same two high-quality MAGs (\textit{Caulobacteraceae} novel genus and
+\textit{Bradyrhizobium algeriense}), and all six matched MAG pairs displayed
+$>$99\% ANI, demonstrating that both pipelines recover the same organisms.
+The most consistent benefit of BBERT was contamination reduction for specific
+bins, particularly \textit{Cellvibrio} and \textit{B.\ algeriense}, at modest
+cost to completeness. We recommend the use of BBERT for future root nodule
+metagenomic sequencing experiments, particularly when assembly quality and bin
+purity are the primary goals, while noting that improving MAG completeness for
+lower-abundance taxa will likely require additional sequencing depth or long-read
+approaches.
+
+\end{document}

@@ -33,7 +33,7 @@ Copied here from `Revision/Figures/Fig4/`; runs stand-alone.
 - Input: `compare_bbert.tsv`.
 - **Produces:** `compare_bbert_histograms.{png,svg,pdf}` → **Fig 4, panel b**.
   (Fig 4 panel c, the before/after ordination SVG, is a standalone graphic with
-  no plotting script — see `NOT_HANDLED.md`.)
+  no plotting script — see `family_before_after_ordination/`.)
 
 ### `plot_model_metrics/`
 Classifier performance comparison (accuracy, precision, recall, AUROC) across 10
@@ -59,7 +59,7 @@ sub-analyses below. See `BBERT_experiments/README.md` for full details.
     `panel_b_inset_full_only_coverage_ranking`, `panel_c_gap_scatter`,
     `panel_d_mismatch_scatter`, `panel_legend_only` (PNG/PDF/SVG)
     → **Fig 6, panels a–d + legend**. (The binning / ANI panels of Fig 6 are
-    external — see `NOT_HANDLED.md`.)
+    produced separately — see `binning_ani_comparison/`.)
   - Step 06 (`plot_selected_organism_alignment_windows.py`) **produces**
     the `legacy_window_*.pdf` per-organism alignment windows → **Fig S4**.
   - Step 04 (`compare_genome_coverage_and_errors.py`) generates the per-organism
@@ -95,6 +95,31 @@ checks overlap with the Parks single-copy-marker set.
 - **Produces:** `organelle_euk_bbert_bact_fraction.{pdf,svg,png}` → **Fig S8**
   (5 panels).
 
+### `family_before_after_ordination/`
+Family-level community-composition ordination before vs. after BBERT filtering.
+Standalone graphic — **no plotting script**.
+- **Produces:** `BBERT_family_before_after_ordination_c.svg` → **Fig 4, panel c**.
+
+### `blastp_vs_blastx/`
+KO profiling of reads by DIAMOND `blastx` (six-frame read search) vs. `blastp`
+(search of BBERT-translated bacterial-coding reads) on ten soil/rhizosphere
+metagenomes: protein search is several-fold faster/cheaper at a statistically
+indistinguishable KO answer.
+- Script: `analyze.py`.
+- Inputs: `data/metrics/*.json` (timing/cost), `data/out/*/*_normalized.tsv` (normalized KO vectors).
+- **Produces:** `figs/fig1_improvement_bars`, `figs/fig2_agreement_density`,
+  `figs/fig3_ordination_pcoa` (PDF/PNG) → **Fig 5**; plus `results.json`, `equivalence.tsv`.
+
+### `binning_ani_comparison/`
+Standard vs. BBERT-filtered coassembly of the carR legume root-nodule
+metagenomes — assembly stats, MAG quality (Binette/CheckM2), GTDB-Tk taxonomy,
+and fastANI between matched MAGs.
+- Scripts: `scripts/01`–`06` (+ `07_finalize_v2.sbatch`); table via `report/export_table1.py`.
+- Inputs: `data/*.csv`, `quast/*/report.tsv`, `fastani/ani_results.txt`.
+- **Produces:** `figures/fig1_assembly_stats`, `fig2_mag_quality`, `fig3_matched_quality`,
+  `fig4_ani`, `fig5_summary` → **Fig 6 (binning/ANI panels)**; `report/table1_mag_quality.*`
+  (MAG-quality / binning table). External collaborator `moshe_*` files pending.
+
 
 ## Figures and tables handled by this code
 
@@ -104,7 +129,10 @@ checks overlap with the Parks single-copy-marker set.
 | **Fig 3** (model metric comparison) | `plot_model_metrics/` |
 | **Fig 4a** (bases before/after BBERT) | `plot_prokbases/` |
 | **Fig 4b** (classification-category histograms) | `compare_bbert/` |
+| **Fig 4c** (family before/after ordination) | `family_before_after_ordination/` |
+| **Fig 5** (blastp-vs-blastx improvement / agreement / PCoA) | `blastp_vs_blastx/` |
 | **Fig 6 a–d + legend** (coverage/gap/mismatch/histogram/ranking) | `BBERT_experiments/assembly_analysis/` (step 05) |
+| **Fig 6 binning/ANI panels + MAG-quality table** | `binning_ani_comparison/` |
 | **Fig S2** (prok/euk fracs, default PFP) | `compare_singlem_kraken/` |
 | **Fig S4** (alignment windows) | `BBERT_experiments/assembly_analysis/` (step 06) |
 | **Fig S5** (coding vs noncoding FNR) | `BBERT_experiments/plasmid_and_coding_noncoding_analysis/` (04) |

@@ -1,0 +1,14 @@
+{
+  "id": "blastx_full_fast",
+  "acc": "SRR6202022",
+  "threads": 128,
+  "wall_sec": 1939.0,
+  "cpu_pct": 4690,
+  "core_hours": 68.944,
+  "peak_RAM_GB": 42.16,
+  "n_query": 89398290,
+  "n_mapped": 24048023,
+  "mapped_frac": 0.269,
+  "n_KO": 9448,
+  "total_norm": 2340.1
+}

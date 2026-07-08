@@ -1,0 +1,16 @@
+name,origin,is_original,original_name,completeness,contamination,score,checkm2_model,size,N50,coding_density,contig_count,pipeline
+binette_bin1,binette,False,binette_bin1,100.0,0.02,99.96,Gradient Boost (General Model),3555749,126067,0.9025,101,Standard
+binette_bin2,binette,False,binette_bin2,99.32,2.73,93.86,Neural Network (Specific Model),9018450,29832,0.8444,663,Standard
+binette_bin3,binette,False,binette_bin3,85.93,0.02,85.89,Neural Network (Specific Model),6319716,12938,0.8585,852,Standard
+binette_bin4,binette,False,binette_bin4,82.79,0.76,81.27,Gradient Boost (General Model),4283448,2227,0.9126,2053,Standard
+binette_bin5,binette,False,binette_bin5,85.64,7.41,70.82,Gradient Boost (General Model),9364715,1939,0.5093,4493,Standard
+binette_bin6,binette,False,binette_bin6,77.25,3.92,69.41,Neural Network (Specific Model),4419089,2658,0.8876,1888,Standard
+binette_bin7,binette,False,binette_bin7,54.14,7.51,39.12,Gradient Boost (General Model),3281792,1417,0.9018,2219,Standard
+binette_bin8,binette,False,binette_bin8,51.26,7.04,37.18,Neural Network (Specific Model),1700679,2115,0.914,791,Standard
+binette_bin9,binette,False,binette_bin9,51.72,8.56,34.6,Gradient Boost (General Model),1543179,1226,0.9011,1259,Standard
+binette_bin1,binette,False,binette_bin1,100.0,0.11,99.78,Gradient Boost (General Model),3608457,115668,0.9014,119,BBERT
+binette_bin2,binette,False,binette_bin2,98.5,1.63,95.24,Neural Network (Specific Model),9222308,19484,0.8462,967,BBERT
+binette_bin3,binette,False,binette_bin3,82.05,0.66,80.73,Neural Network (Specific Model),6454419,12725,0.8571,774,BBERT
+binette_bin4,binette,False,binette_bin4,80.68,1.54,77.6,Gradient Boost (General Model),4340832,2268,0.932,2074,BBERT
+binette_bin5,binette,False,binette_bin5,76.39,1.48,73.43,Neural Network (Specific Model),3900954,2634,0.9013,1638,BBERT
+binette_bin6,binette,False,binette_bin6,70.13,3.41,63.31,Neural Network (Specific Model),3297355,2125,0.9147,1658,BBERT

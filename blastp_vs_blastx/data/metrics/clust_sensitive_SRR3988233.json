@@ -1,0 +1,14 @@
+{
+  "id": "clust_sensitive",
+  "acc": "SRR3988233",
+  "threads": 128,
+  "wall_sec": 1525.7,
+  "cpu_pct": 8144,
+  "core_hours": 54.249,
+  "peak_RAM_GB": 58.76,
+  "n_query": 33987110,
+  "n_mapped": 7447186,
+  "mapped_frac": 0.2191,
+  "n_KO": 9336,
+  "total_norm": 2284.1
+}

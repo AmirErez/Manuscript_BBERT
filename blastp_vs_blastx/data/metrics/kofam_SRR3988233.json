@@ -1,0 +1,14 @@
+{
+  "id": "kofam",
+  "acc": "SRR3988233",
+  "threads": 4,
+  "wall_sec": 215046.9,
+  "cpu_pct": null,
+  "core_hours": 238.941,
+  "peak_RAM_GB": 0.06,
+  "n_query": 5000000,
+  "n_mapped": 859407,
+  "mapped_frac": 0.1719,
+  "n_KO": 8520,
+  "total_norm": 2451.3
+}

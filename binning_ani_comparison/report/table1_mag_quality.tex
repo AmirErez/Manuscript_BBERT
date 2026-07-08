@@ -1,0 +1,68 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{array}
+
+\definecolor{tablealt}{RGB}{248, 250, 252}
+\definecolor{darkgreen}{RGB}{0, 128, 96}
+\definecolor{cautionorange}{RGB}{255, 140, 66}
+\definecolor{criticalred}{RGB}{198, 40, 40}
+\newcommand{\qualityhigh}{\textbf{\textcolor{darkgreen}{HIGH}}}
+\newcommand{\qualitymedium}{\textbf{\textcolor{cautionorange}{MEDIUM}}}
+\newcommand{\qualitylow}{\textbf{\textcolor{criticalred}{LOW}}}
+
+\begin{document}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrc@{\hspace{8pt}}rrrc@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{Standard Pipeline (9 MAGs)}}
+& \multicolumn{4}{c}{\textbf{BBERT-filtered Pipeline (6 MAGs)}} \\
+\cmidrule(r){2-5}\cmidrule(l){6-9}
+\textbf{Taxon (GTDB-Tk)} &
+  \textbf{Comp.\ (\%)} & \textbf{Cont.\ (\%)} & \textbf{Size (Mbp)} & \textbf{Quality} &
+  \textbf{Comp.\ (\%)} & \textbf{Cont.\ (\%)} & \textbf{Size (Mbp)} & \textbf{Quality} \\
+\midrule
+\textit{Caulobacteraceae} (novel)
+  & 100.00 & 0.02 & 3.56 & \qualityhigh
+  & 100.00 & 0.11 & 3.61 & \qualityhigh \\
+\rowcolor{tablealt}
+\textit{Bradyrhizobium algeriense}
+  &  99.32 & 2.73 & 9.02 & \qualityhigh
+  &  98.50 & 1.63 & 9.22 & \qualityhigh \\
+\textit{Bradyrhizobium} sp036924515
+  &  85.93 & 0.02 & 6.32 & \qualitymedium
+  &  82.05 & 0.66 & 6.45 & \qualitymedium \\
+\rowcolor{tablealt}
+\textit{Piscinibacter} sp.
+  &  82.79 & 0.76 & 4.28 & \qualitymedium
+  &  80.68 & 1.54 & 4.34 & \qualitymedium \\
+\textit{Cellvibrio} sp000263355
+  &  85.64 & 7.41 & 9.36 & \qualitymedium
+  &  76.39 & 1.48 & 3.90 & \qualitymedium \\
+\rowcolor{tablealt}
+\textit{Neorhizobium} sp.
+  &  77.25 & 3.92 & 4.42 & \qualitymedium
+  &  70.13 & 3.41 & 3.30 & \qualitymedium \\
+\midrule
+\textcolor{criticalred}{\textit{Allorhizobium} sp002855515}
+  & \textcolor{criticalred}{54.14} & \textcolor{criticalred}{7.51}
+  & \textcolor{criticalred}{3.28} & \qualitylow
+  & \textcolor{criticalred}{---} & \textcolor{criticalred}{---}
+  & \textcolor{criticalred}{---} & \\
+\rowcolor{tablealt}
+\textcolor{criticalred}{\textit{Methylophilus} sp.\ (bin~8)}
+  & \textcolor{criticalred}{51.26} & \textcolor{criticalred}{7.04}
+  & \textcolor{criticalred}{1.70} & \qualitylow
+  & \textcolor{criticalred}{---} & \textcolor{criticalred}{---}
+  & \textcolor{criticalred}{---} & \\
+\textcolor{criticalred}{\textit{Methylophilus} sp.\ (bin~9)}
+  & \textcolor{criticalred}{51.72} & \textcolor{criticalred}{8.56}
+  & \textcolor{criticalred}{1.54} & \qualitylow
+  & \textcolor{criticalred}{---} & \textcolor{criticalred}{---}
+  & \textcolor{criticalred}{---} & \\
+\bottomrule
+\end{tabular}
+\end{document}
